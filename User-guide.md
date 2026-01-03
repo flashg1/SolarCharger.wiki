@@ -40,6 +40,7 @@ generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
 The "Charge" switch shows whether charging is in progress.
 
 <img width="491" height="545" alt="image" src="https://github.com/user-attachments/assets/41e1ba87-4bbc-47af-bc1b-a2a55a65983c" />
+
 ```
 type: entities
 entities:
@@ -57,7 +58,7 @@ show_header_toggle: false
 ```
 
 ### Dashboard EV charge limit 7 days schedule
-Install Lovelace [card-mod](https://github.com/thomasloven/lovelace-card-mod) card to remove left margins for icon and name in order to fit time into 2-column Grid card.  (Note that your HA login profile has configuration for time format, ie. either 24 or 12 hour time format.)
+Remove left margins for icon and name in order to fit time into 2-column Grid card.  (Note that your HA login profile has configuration for time format, ie. either 24 or 12 hour time format.)
 
 ![image](https://github.com/user-attachments/assets/0352b5ba-7190-451a-b5a9-ad76781ff5f1)
 ```
