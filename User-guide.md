@@ -35,50 +35,24 @@ generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
 ```
 
 ### Dashboard EV solar charger control
-The running instance count shows whether the automation is running or not.
-
-![image](https://github.com/user-attachments/assets/57a4e821-68b1-4925-b320-437470ae3e8b)
-```
-type: entities
-entities:
-  - type: attribute
-    entity: automation.[YourEvName]_solar_charger_automation
-    attribute: current
-    name: Running instance count
-  - type: attribute
-    entity: automation.[YourEvName]_solar_charger_automation
-    attribute: last_triggered
-    name: Last triggered
-  - entity: input_button.[YourEvName]_start_solar_charger
-  - entity: binary_sensor.charger
-  - entity: button.wake_up
-  - entity: button.force_data_update
-  - entity: device_tracker.location_tracker
-  - entity: binary_sensor.charging
-  - entity: number.charging_amps
-  - entity: sensor.range
-  - entity: sensor.battery
-  - entity: number.charge_limit
-  - entity: sensor.time_charge_complete
-  - entity: lock.charge_port_latch
-title: Tesla solar charger
-show_header_toggle: true
-```
 
 ### Dashboard EV charge control
-![image](https://github.com/user-attachments/assets/9b0b91c7-9cd5-4ebe-8d4f-75d48793086a)
+The "Charge" switch shows whether charging is in progress.
+
+<img width="491" height="545" alt="image" src="https://github.com/user-attachments/assets/41e1ba87-4bbc-47af-bc1b-a2a55a65983c" />
 ```
 type: entities
 entities:
-  - entity: input_boolean.[YourEvName]_secondary_power_source
-  - entity: input_number.[YourEvName]_charger_minimum_current
-  - entity: input_number.[YourEvName]_power_offset
-  - entity: input_boolean.[YourEvName]_stop_charging
-  - entity: input_boolean.[YourEvName]_set_daily_charge_limit
-  - entity: input_boolean.[YourEvName]_adjust_charge_limit_based_on_weather
-  - entity: input_datetime.[YourEvName]_next_charge_time_trigger
-  - entity: input_button.[YourEvName]_charge_limit_restore_defaults
-title: Charge control
+  - entity: switch.solarcharger_tesla_custom_tesla23m3_charge
+  - entity: binary_sensor.charger
+  - entity: switch.solarcharger_tesla_custom_tesla23m3_fast_charge_mode
+  - entity: datetime.solarcharger_tesla_custom_tesla23m3_next_charge_time
+  - entity: switch.solarcharger_tesla_custom_tesla23m3_schedule_charge
+  - entity: switch.solarcharger_tesla_custom_tesla23m3_plugin_trigger
+  - entity: switch.solarcharger_tesla_custom_tesla23m3_sun_trigger
+  - entity: number.solarcharger_tesla_custom_tesla23m3_charger_allocated_power
+  - entity: button.solarcharger_global_defaults_reset_charge_limit_and_time
+title: Tesla23m3
 show_header_toggle: false
 ```
 
@@ -92,7 +66,7 @@ type: grid
 cards:
   - type: entities
     entities:
-      - entity: input_number.[YourEvName]_charge_limit_monday
+      - entity: number.solarcharger_global_defaults_charge_limit_monday
         name: Monday
         card_mod:
           style:
@@ -104,7 +78,7 @@ cards:
                 .info {
                   margin-left:0 !important;
                 }      
-      - entity: input_number.[YourEvName]_charge_limit_tuesday
+      - entity: number.solarcharger_global_defaults_charge_limit_tuesday
         name: Tuesday
         card_mod:
           style:
@@ -116,7 +90,7 @@ cards:
                 .info {
                   margin-left:0 !important;
                 }      
-      - entity: input_number.[YourEvName]_charge_limit_wednesday
+      - entity: number.solarcharger_global_defaults_charge_limit_wednesday
         name: Wednesday
         card_mod:
           style:
@@ -128,7 +102,7 @@ cards:
                 .info {
                   margin-left:0 !important;
                 }      
-      - entity: input_number.[YourEvName]_charge_limit_thursday
+      - entity: number.solarcharger_global_defaults_charge_limit_thursday
         name: Thursday
         card_mod:
           style:
@@ -140,7 +114,7 @@ cards:
                 .info {
                   margin-left:0 !important;
                 }      
-      - entity: input_number.[YourEvName]_charge_limit_friday
+      - entity: number.solarcharger_global_defaults_charge_limit_friday
         name: Friday
         card_mod:
           style:
@@ -152,7 +126,7 @@ cards:
                 .info {
                   margin-left:0 !important;
                 }      
-      - entity: input_number.[YourEvName]_charge_limit_saturday
+      - entity: number.solarcharger_global_defaults_charge_limit_saturday
         name: Saturday
         card_mod:
           style:
@@ -164,7 +138,7 @@ cards:
                 .info {
                   margin-left:0 !important;
                 }      
-      - entity: input_number.[YourEvName]_charge_limit_sunday
+      - entity: number.solarcharger_global_defaults_charge_limit_sunday
         name: Sunday
         card_mod:
           style:
@@ -180,7 +154,7 @@ cards:
     title: Limit
   - type: entities
     entities:
-      - entity: input_datetime.[YourEvName]_charge_completion_time_monday
+      - entity: time.solarcharger_global_defaults_charge_endtime_monday
         name: Monday
         card_mod:
           style:
@@ -198,7 +172,7 @@ cards:
                 .info {
                   margin-left:0 !important;
                 }      
-      - entity: input_datetime.[YourEvName]_charge_completion_time_tuesday
+      - entity: time.solarcharger_global_defaults_charge_endtime_tuesday
         name: Tuesday
         card_mod:
           style:
@@ -216,7 +190,7 @@ cards:
                 .info {
                   margin-left:0 !important;
                 }      
-      - entity: input_datetime.[YourEvName]_charge_completion_time_wednesday
+      - entity: time.solarcharger_global_defaults_charge_endtime_wednesday
         name: Wednesday
         card_mod:
           style:
@@ -234,7 +208,7 @@ cards:
                 .info {
                   margin-left:0 !important;
                 }      
-      - entity: input_datetime.[YourEvName]_charge_completion_time_thursday
+      - entity: time.solarcharger_global_defaults_charge_endtime_thursday
         name: Thursday
         card_mod:
           style:
@@ -252,7 +226,7 @@ cards:
                 .info {
                   margin-left:0 !important;
                 }      
-      - entity: input_datetime.[YourEvName]_charge_completion_time_friday
+      - entity: time.solarcharger_global_defaults_charge_endtime_friday
         name: Friday
         card_mod:
           style:
@@ -270,7 +244,7 @@ cards:
                 .info {
                   margin-left:0 !important;
                 }      
-      - entity: input_datetime.[YourEvName]_charge_completion_time_saturday
+      - entity: time.solarcharger_global_defaults_charge_endtime_saturday
         name: Saturday
         card_mod:
           style:
@@ -288,7 +262,7 @@ cards:
                 .info {
                   margin-left:0 !important;
                 }      
-      - entity: input_datetime.[YourEvName]_charge_completion_time_sunday
+      - entity: time.solarcharger_global_defaults_charge_endtime_sunday
         name: Sunday
         card_mod:
           style:
@@ -309,7 +283,7 @@ cards:
     show_header_toggle: true
     title: End time
 columns: 2
-title: Charge schedule
+title: SolarCharger
 ```
 
 
