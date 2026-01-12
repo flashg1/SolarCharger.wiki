@@ -36,40 +36,7 @@ See [note](https://github.com/flashg1/evSolarCharger/discussions/11#discussionco
 
 
 ## How to determine battery maximum charge speed?
-To determine battery maximum charge speed in charge level percentage rise per hour, calculate how long it takes for the charge level to increase by one percent when charging battery using maximum current.  Do it a few times to get an average.
-
-Suggest to get the required data using trace file from an actual charging session.  See below for sample output and calculation.  Use nowTime and e_batteryLevel values to determine duration required to increase battery level by one percent.  Before starting the session, toggle on charge from grid and set minimum charge current to your maximum charge current value.
-```
-egrep debug_newStates [trace file]
-
-            "debug_newStates": "nowTime = 2025-05-04 13:02:59.515611+10:00\ne_stopCharger = off\ne_useSecondaryPowerSource = off\ne_sunElevation = 37.78\ne_evHomeState = home\ne_chargerConnectState = on\ne_chargerSwitch = on\ne_chargerChargeState = on\ne_evBatteryLevel = 55\ne_evChargeLimit = 60",
-.
-.
-            "debug_newStates": "nowTime = 2025-05-04 13:13:12.930801+10:00\ne_stopCharger = off\ne_useSecondaryPowerSource = off\ne_sunElevation = 36.82\ne_evHomeState = home\ne_chargerConnectState = on\ne_chargerSwitch = on\ne_chargerChargeState = on\ne_evBatteryLevel = 56\ne_evChargeLimit = 60"
-.
-.
-            "debug_newStates": "nowTime = 2025-05-04 13:22:33.603566+10:00\ne_stopCharger = off\ne_useSecondaryPowerSource = off\ne_sunElevation = 36.1\ne_evHomeState = home\ne_chargerConnectState = on\ne_chargerSwitch = on\ne_chargerChargeState = on\ne_evBatteryLevel = 57\ne_evChargeLimit = 60"
-```
-Example maximum charge speed calculation for 15A maximum charge current:
-```
-{% set time1 = '2025-05-04 13:02:59.515611+10:00' %}
-{% set time2 = '2025-05-04 13:13:12.930801+10:00' %}
-{% set time3 = '2025-05-04 13:22:33.603566+10:00' %}
-{% set speed1 = 60 * 60 / (time2 | as_timestamp - time1 | as_timestamp) %}
-{% set speed2 = 60 * 60 / (time3 | as_timestamp - time2 | as_timestamp) %}
-{% set avSpeed = (speed1 + speed2) / 2 %}
-Battery maximum charge speed to 56% = {{ speed1 }} percent/hour
-Battery maximum charge speed to 57% = {{ speed2 }} percent/hour
-Average battery maximum charge speed = {{ avSpeed }} percent/hour
-onePercentChargeDuration: {{ 60 * 60 / avSpeed }} seconds
-
-Result:
-Battery maximum charge speed to 56% = 5.868781958446128 percent/hour
-Battery maximum charge speed to 57% = 6.420857627877997 percent/hour
-Average battery maximum charge speed = 6.144819793162062 percent/hour
-onePercentChargeDuration: 585.8593288620228 seconds
-```
-Note: Trace file only records the last 20 iterations.  See [here](https://github.com/flashg1/evSolarCharger/wiki/Debugging#how-to-debug-the-automation-if-something-is-not-right) on how to get the trace file.
+To determine battery maximum charge speed in charge level percentage rise per hour, see [Calibrate max charge speed](https://github.com/flashg1/SolarCharger/wiki/User-guide#calibrate-max-charge-speed)
 
 
 ## Tesla Fleet API charging status not up-to-date
