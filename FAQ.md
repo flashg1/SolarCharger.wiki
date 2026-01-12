@@ -11,8 +11,8 @@ installation [note](https://shankarkumarasamy.blog/2024/01/28/tesla-developer-ap
 Similar suggestion from this [thread](https://github.com/flashg1/TeslaSolarCharger/issues/22#issuecomment-2475996057).
 See [note](https://github.com/pkuehnel/TeslaSolarCharger#install-and-setup-ble-api) from pkuehnel on Bluetooth device placement.  Try [SolarCharger](https://github.com/flashg1/SolarCharger), select Tesla BLE device.
 
-## evSolarCharger exits with charger not ready when using "Tesla BLE MQTT API"
-Set "Wait status update" to 25 seconds if using "Tesla BLE MQTT API".
+## Charger not ready when using "Tesla BLE MQTT" device
+Set "Wait update HA" to 25 seconds if using "Tesla BLE MQTT" device.
 
 ## How to change Tesla Fleet API update frequency?
 See [vehicle sleep](https://www.home-assistant.io/integrations/tesla_fleet/#vehicle-sleep) for [polling](https://www.home-assistant.io/common-tasks/general/#defining-a-custom-polling-interval) and [cost](https://alerts.home-assistant.io/alerts/tesla_fleet/).  See [suggestion](https://github.com/flashg1/evSolarCharger/wiki/Configuration#tesla-fleet-api-charging-status-not-up-to-date).
