@@ -18,25 +18,6 @@ Turn on fast charge mode.  Do not confuse power offset with charger minimum curr
 "Charger minimum current" and "Power offset" can be number helpers or template sensors that can be used to control charger power consumption according to time-of-use tariff, free charging period, etc.
 
 
-## Charge control API selection
-By selecting a specific API, eg. "Tesla Fleet API", you are telling the Blueprint to use Tesla Fleet API entity names. Therefore whatever API entity names you entered in the Blueprint will be ignored.
-
-For example, for the "Charger on/off switch" below, the Tesla Fleet API entity name is automatically set to "switch.[CarName_]charge". You cannot override the entity name unless you select "User custom API".
-
-```
-Charger on/off switch
-Switch to turn charger on or off. Config is automatically defined for the selected API unless it is marked as Not defined.
-
-Tesla Custom: switch.[CarName_]charger
-Tesla Fleet: switch.[CarName_]charge
-Tesla BLE: switch.tesla_ble_[vin]_charger
-OCPP: switch.[ChargerName]_charge_control
-User custom: Not defined
-```
-
-To verify whether the API is working with this Blueprint, I suggest to try first with your Tesla UMC mobile charger.
-
-
 ## HA Tessie integration
 HA [Tessie](https://www.home-assistant.io/integrations/tessie) and [Tesla Fleet](https://www.home-assistant.io/integrations/tesla_fleet/) APIs seemed to be using the same entity names.  So if you are using Tessie integration, you should be able to select "Tesla Fleet API" as the charge control API in the Blueprint.  See this [discussion](https://github.com/flashg1/evSolarCharger/discussions/12) for more info.
 
