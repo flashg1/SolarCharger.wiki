@@ -382,33 +382,6 @@ Possible work-arounds:
 Please see [this](https://github.com/alandtse/tesla/wiki/Polling-policy) for more info.
 
 
-## How to create a button in HA for manually starting the automation?
-
-Create the button, eg.
-```
-  - entity: input_button.[YourEvName]_start_solar_charger
-```
-
-Create automation for the button, eg.
-```
-alias: [YourEvName] start solar charger automation
-description: Start [YourEvName] solar charger on button press.
-triggers:
-  - trigger: state
-    entity_id:
-      - input_button.[YourEvName]_start_solar_charger
-conditions: []
-actions:
-  - action: automation.trigger
-    metadata: {}
-    data:
-      skip_condition: true
-    target:
-      entity_id: automation.[YourEvName]_solar_charger_automation
-mode: single
-```
-
-
 ## Use "Ping" to detect car and trigger automation to get latest status
 Install the "Ping (ICMP)" integration, and then configure it to ping the static IP address (don't use the host name since HA can take up to 10 minutes to resolve the host name) of your car.  The first ping response will trigger the following automation to wake up car and force update HA on latest status.  Car will respond to ping as long as car is awake.
 ```
