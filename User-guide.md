@@ -37,7 +37,7 @@ generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
 ### Charge control
 The "Charge" switch shows whether charging is in progress.
 
-<img width="496" height="370" alt="image" src="https://github.com/user-attachments/assets/94d1efcc-e71b-4ba1-8250-e8d4a3443661" />
+<img width="496" height="420" alt="image" src="https://github.com/user-attachments/assets/35505ce6-9027-4e8a-be97-60581d2f0c90" />
 
 ```
 type: entities
@@ -52,6 +52,8 @@ entities:
     name: Next charge time
   - entity: number.solarcharger_tesla_custom_tesla23m3_charger_power_allocation_weight
     name: Power allocation weight
+  - entity: button.solarcharger_global_defaults_reset_charge_limit_and_time
+    name: Reset charge limit and time
 title: Tesla23m3 control
 show_header_toggle: false
 ```
