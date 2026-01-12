@@ -35,7 +35,18 @@ generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
 ```
 
 ### Charge control
-The "Charge" switch shows whether charging is in progress.
+
+#### Allocated power
+Allocated power = Net power * (Allocation weight / Total weight)
+
+#### Charge
+Switch on to start charging, and switch off to stop charging.  The "Charge" switch shows whether charging is in progress.
+
+#### Fast charge mode
+Charge at max current.  Default is to charge using surplus solar electricity.
+
+#### Next charge time
+Schedule time for next charge session.
 
 <img width="496" height="420" alt="image" src="https://github.com/user-attachments/assets/35505ce6-9027-4e8a-be97-60581d2f0c90" />
 
@@ -60,11 +71,26 @@ show_header_toggle: false
 
 ### Charge config
 
-#### Calibrate max charge speed
-Charges at max current until there is a 4% increase in current state of charge.  The collected data will be used to set the max charge speed (%/hour).
+#### Power allocation weight
+Used to calculate allocated power.  Value must be 1 or greater.  See above.
+
+#### Plugin trigger
+Enable or disable the act of plugging in the device to trigger the charge.
+
+#### Sun trigger
+Enable or disable the use of sunrise at start elevation to trigger the charge.
+
+#### Schedule charge
+Enable or disable the use of weekly schedule and charge limit settings.
 
 #### Poll charger update
-If the third-party integration does not have a button to poll for latest update, then switch this on to poll the third-party integration periodically if required.
+Enable this if third-party charger integration requires polling for updates and does not provide a polling button.
+
+#### Max charge speed
+This is used to calculate the time required to charge the device for just-in-time charge scheduling.
+
+#### Calibrate max charge speed
+Charges at max current until there is a 4% increase in current state of charge.  The collected data will be used to set the max charge speed (%/hour).
 
 <img width="496" height="708" alt="image" src="https://github.com/user-attachments/assets/2a5d9ca7-e893-4d96-ad18-140ac29f24ff" />
 
