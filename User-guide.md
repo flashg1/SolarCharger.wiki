@@ -58,7 +58,7 @@ show_header_toggle: false
 
 ### Charge config
 
-<img width="495" height="707" alt="image" src="https://github.com/user-attachments/assets/3adc3af8-9af1-4cf4-a668-27c952b6e05c" />
+<img width="496" height="708" alt="image" src="https://github.com/user-attachments/assets/2a5d9ca7-e893-4d96-ad18-140ac29f24ff" />
 
 ```
 type: entities
