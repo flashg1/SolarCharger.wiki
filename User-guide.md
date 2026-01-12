@@ -60,6 +60,12 @@ show_header_toggle: false
 
 ### Charge config
 
+#### Calibrate max charge speed
+Charges at max current until there is a 4% increase in current state of charge.  The collected data will be used to set the max charge speed (%/hour).
+
+#### Poll charger update
+If the third-party integration does not have a button to poll for latest update, then switch this on to poll the third-party integration periodically if required.
+
 <img width="496" height="708" alt="image" src="https://github.com/user-attachments/assets/2a5d9ca7-e893-4d96-ad18-140ac29f24ff" />
 
 ```
