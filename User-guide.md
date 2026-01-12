@@ -1,6 +1,6 @@
 ## GUI display examples
 
-### Dashboard Tesla style power card
+### Tesla style power card
 
 https://github.com/reptilex/tesla-style-solar-power-card
 
@@ -34,30 +34,62 @@ generation_entity: sensor.solar_power_production
 generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
 ```
 
-### Dashboard EV solar charger control
-
-### Dashboard EV charge control
+### Charge control
 The "Charge" switch shows whether charging is in progress.
 
-<img width="491" height="545" alt="image" src="https://github.com/user-attachments/assets/41e1ba87-4bbc-47af-bc1b-a2a55a65983c" />
+<img width="496" height="370" alt="image" src="https://github.com/user-attachments/assets/94d1efcc-e71b-4ba1-8250-e8d4a3443661" />
 
 ```
 type: entities
 entities:
-  - entity: switch.solarcharger_tesla_custom_tesla23m3_charge
-  - entity: binary_sensor.charger
-  - entity: switch.solarcharger_tesla_custom_tesla23m3_fast_charge_mode
-  - entity: datetime.solarcharger_tesla_custom_tesla23m3_next_charge_time
-  - entity: switch.solarcharger_tesla_custom_tesla23m3_schedule_charge
-  - entity: switch.solarcharger_tesla_custom_tesla23m3_plugin_trigger
-  - entity: switch.solarcharger_tesla_custom_tesla23m3_sun_trigger
   - entity: number.solarcharger_tesla_custom_tesla23m3_charger_allocated_power
-  - entity: button.solarcharger_global_defaults_reset_charge_limit_and_time
-title: Tesla23m3
+    name: Allocated power
+  - entity: switch.solarcharger_tesla_custom_tesla23m3_charge
+    name: Charge
+  - entity: switch.solarcharger_tesla_custom_tesla23m3_fast_charge_mode
+    name: Fast charge mode
+  - entity: datetime.solarcharger_tesla_custom_tesla23m3_next_charge_time
+    name: Next charge time
+  - entity: number.solarcharger_tesla_custom_tesla23m3_charger_power_allocation_weight
+    name: Power allocation weight
+title: Tesla23m3 control
 show_header_toggle: false
 ```
 
-### Dashboard EV charge limit 7 days schedule
+### Charge config
+
+<img width="495" height="707" alt="image" src="https://github.com/user-attachments/assets/3adc3af8-9af1-4cf4-a668-27c952b6e05c" />
+
+```
+type: entities
+entities:
+  - entity: number.solarcharger_tesla_custom_tesla23m3_charger_max_current
+    name: Max current
+  - entity: number.solarcharger_tesla_custom_tesla23m3_charger_min_current
+    name: Min current
+  - entity: number.solarcharger_tesla_custom_tesla23m3_charger_min_workable_current
+    name: Min workable current
+  - entity: number.solarcharger_tesla_custom_tesla23m3_chargee_max_charge_limit
+    name: Max charge limit
+  - entity: number.solarcharger_tesla_custom_tesla23m3_chargee_min_charge_limit
+    name: Min charge limit
+  - entity: switch.solarcharger_tesla_custom_tesla23m3_plugin_trigger
+    name: Plugin trigger
+  - entity: switch.solarcharger_tesla_custom_tesla23m3_sun_trigger
+    name: Sun trigger
+  - entity: switch.solarcharger_tesla_custom_tesla23m3_schedule_charge
+    name: Schedule charge
+  - entity: switch.solarcharger_tesla_custom_tesla23m3_poll_charger_update
+    name: Poll charger update
+  - entity: number.solarcharger_tesla_custom_tesla23m3_charger_max_speed
+    name: Max charge speed
+  - entity: switch.solarcharger_tesla_custom_tesla23m3_calibrate_max_charge_speed
+    name: Calibrate max charge speed
+title: Tesla23m3 config
+show_header_toggle: false
+```
+
+### Charge limit 7 days schedule
 Remove left margins for icon and name in order to fit time into 2-column Grid card.  (Note that your HA login profile has configuration for time format, ie. either 24 or 12 hour time format.)
 
 ![image](https://github.com/user-attachments/assets/0352b5ba-7190-451a-b5a9-ad76781ff5f1)
