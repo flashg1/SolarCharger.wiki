@@ -36,6 +36,8 @@ generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
 
 ### Charge control
 
+<img width="496" height="420" alt="image" src="https://github.com/user-attachments/assets/35505ce6-9027-4e8a-be97-60581d2f0c90" />
+
 #### Allocated power
 Allocated power = Net power * (Allocation weight / Total weight)
 
@@ -47,8 +49,6 @@ Charge at max current.  Default is to charge using surplus solar electricity.
 
 #### Next charge time
 Schedule time for next charge session.
-
-<img width="496" height="420" alt="image" src="https://github.com/user-attachments/assets/35505ce6-9027-4e8a-be97-60581d2f0c90" />
 
 ```
 type: entities
@@ -71,6 +71,8 @@ show_header_toggle: false
 
 ### Charge config
 
+<img width="496" height="708" alt="image" src="https://github.com/user-attachments/assets/2a5d9ca7-e893-4d96-ad18-140ac29f24ff" />
+
 #### Power allocation weight
 Used to calculate allocated power.  Value must be 1 or greater.  See above.
 
@@ -91,8 +93,6 @@ This is used to calculate the time required to charge the device for just-in-tim
 
 #### Calibrate max charge speed
 Charges at max current until there is a 4% increase in current state of charge.  The collected data will be used to set the max charge speed (%/hour).
-
-<img width="496" height="708" alt="image" src="https://github.com/user-attachments/assets/2a5d9ca7-e893-4d96-ad18-140ac29f24ff" />
 
 ```
 type: entities
