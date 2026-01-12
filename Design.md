@@ -15,7 +15,7 @@ Turn on fast charge mode.  Do not confuse power offset with charger minimum curr
 
 
 ## Programmable sensor inputs
-"Charger minimum current" and "Power offset" can be number helpers or template sensors that can be used to control charger power consumption according to time-of-use tariff, free charging period, etc.
+"Charger minimum current" and "Power offset" can be number helpers or template sensors that can be used to control charger power consumption according to time-of-use tariff, free charging period, etc.  The default entity can be overridden in "Settings > Devices & services > SolarCharger > Settings (cog wheel) > select your device > select your new entity"
 
 
 ## HA Tessie integration
