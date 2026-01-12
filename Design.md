@@ -1,5 +1,5 @@
 
-## evSolarCharger automation triggers
+## SolarCharger automation triggers
 
 By design, there are only 3 triggers that can start this automation,
 
