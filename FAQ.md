@@ -9,7 +9,7 @@ See this [thread](https://github.com/flashg1/TeslaSolarCharger/issues/18).
 Use Bluetooth Low Energy (BLE) device for local control of Tesla without cloud. See [tesla-local-control/tesla_ble_mqtt_docker](https://github.com/tesla-local-control/tesla_ble_mqtt_docker)
 installation [note](https://shankarkumarasamy.blog/2024/01/28/tesla-developer-api-guide-ble-key-pair-auth-and-vehicle-commands-part-3/).
 Similar suggestion from this [thread](https://github.com/flashg1/TeslaSolarCharger/issues/22#issuecomment-2475996057).
-See [note](https://github.com/pkuehnel/TeslaSolarCharger#install-and-setup-ble-api) from pkuehnel on Bluetooth device placement.  Try [evSolarCharger](https://github.com/flashg1/evSolarCharger), select "Tesla BLE MQTT API" and set "Wait status update" to 25 seconds.
+See [note](https://github.com/pkuehnel/TeslaSolarCharger#install-and-setup-ble-api) from pkuehnel on Bluetooth device placement.  Try [SolarCharger](https://github.com/flashg1/SolarCharger), select Tesla BLE device.
 
 ## evSolarCharger exits with charger not ready when using "Tesla BLE MQTT API"
 Set "Wait status update" to 25 seconds if using "Tesla BLE MQTT API".
