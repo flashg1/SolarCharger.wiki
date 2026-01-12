@@ -1,4 +1,4 @@
-## Different inverter brands and charger API working with evSolarCharger
+## Different inverter brands and charger API working with SolarCharger
 
 To help the community, please let people know your [inverter brand](https://github.com/flashg1/evSolarCharger/discussions/10) and [charger API](https://github.com/flashg1/evSolarCharger/discussions/8) you got working with SolarCharger.
 
