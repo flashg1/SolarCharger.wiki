@@ -11,7 +11,7 @@ This will then switch on the charger once to begin the charging process. On suns
 
 
 ## How to guarantee car has minimum charge current when there is not enough solar electricity?
-Use grid electricity by setting the charger minimum current above zero.  Do not confuse power offset with charger minimum current setting.  Power offset sets the maximum power from secondary power source (grid/battery) that can be used to charge car but is shared among all appliances of which the car charger has the lowest priority.
+Turn on fast charge mode.  Do not confuse power offset with charger minimum current setting.  Power offset sets the maximum power from secondary power source (grid/battery) that can be used to charge car but is shared among all appliances of which the car charger has the lowest priority.
 
 
 ## Programmable sensor inputs
