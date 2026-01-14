@@ -77,10 +77,10 @@ show_header_toggle: false
 Used to calculate allocated power.  Value must be 1 or greater.  See above.
 
 #### Plugin trigger
-Enable or disable the act of plugging in the device to trigger the charge.
+Enable or disable the act of plugging in the device to trigger charge.
 
 #### Sun trigger
-Enable or disable the use of sunrise at start elevation to trigger the charge.
+Enable or disable the use of sunrise start elevation to trigger charge.
 
 #### Schedule charge
 Enable or disable the use of weekly schedule and charge limit settings.
