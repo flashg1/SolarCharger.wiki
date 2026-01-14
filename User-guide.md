@@ -129,6 +129,7 @@ Remove left margins for icon and name in order to fit time into 2-column Grid ca
 Set charge end time to 00:00:00 to disable scheduling for the day.
 
 ![image](https://github.com/user-attachments/assets/0352b5ba-7190-451a-b5a9-ad76781ff5f1)
+
 ```
 square: false
 type: grid
@@ -353,52 +354,6 @@ cards:
     title: End time
 columns: 2
 title: SolarCharger
-```
-
-
-#### Create permanent scene to set charge limit defaults
-Settings > Automations and scenes > Scenes > Create scene, eg.
-```
-Name: [YourEvName]_charge_limit_defaults
-Entities:
- input_number.[YourEvName]_charge_limit_monday
- input_number.[YourEvName]_charge_limit_tuesday
- input_number.[YourEvName]_charge_limit_wednesday
- input_number.[YourEvName]_charge_limit_thursday
- input_number.[YourEvName]_charge_limit_friday
- input_number.[YourEvName]_charge_limit_saturday
- input_number.[YourEvName]_charge_limit_sunday
- input_datetime.[YourEvName]_charge_completion_time_monday
- input_datetime.[YourEvName]_charge_completion_time_tuesday
- input_datetime.[YourEvName]_charge_completion_time_wednesday
- input_datetime.[YourEvName]_charge_completion_time_thursday
- input_datetime.[YourEvName]_charge_completion_time_friday
- input_datetime.[YourEvName]_charge_completion_time_saturday
- input_datetime.[YourEvName]_charge_completion_time_sunday
-
-```
-Note: Use scene editor to modify defaults.
-
-#### Button to restore charge limit defaults
-Create the button, eg
-```
-input_button.[YourEvName]_charge_limit_restore_defaults
-```
-Create automation for the button, eg.
-```
-alias: [YourEvName] charge limit restore defaults
-description: Restore [YourEvName] charge limit defaults on button press.
-triggers:
-  - trigger: state
-    entity_id:
-      - input_button.[YourEvName]_charge_limit_restore_defaults
-conditions: []
-actions:
-  - action: scene.turn_on
-    target:
-      entity_id: scene.[YourEvName]_charge_limit_defaults
-    data: {}
-mode: single
 ```
 
 
