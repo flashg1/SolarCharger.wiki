@@ -42,7 +42,7 @@ generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
 Allocated power = Net power * (Allocation weight / Total weight)
 
 #### Charge
-Switch on to start charging, and switch off to stop charging.  The "Charge" switch shows whether charging is in progress.
+Switch on to start charging, or switch off to stop charging.
 
 #### Fast charge mode
 Charge at max current.  Default is to charge using surplus solar electricity.
