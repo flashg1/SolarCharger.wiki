@@ -126,6 +126,8 @@ show_header_toggle: false
 ### Charge limit 7 days schedule
 Remove left margins for icon and name in order to fit time into 2-column Grid card.  (Note that your HA login profile has configuration for time format, ie. either 24 or 12 hour time format.)
 
+Set charge end time to 00:00:00 to disable scheduling for the day.
+
 ![image](https://github.com/user-attachments/assets/0352b5ba-7190-451a-b5a9-ad76781ff5f1)
 ```
 square: false
