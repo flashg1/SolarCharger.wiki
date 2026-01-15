@@ -50,6 +50,9 @@ Charge at max current.  Default is to charge using surplus solar electricity.
 #### Next charge time
 Schedule time for next charge session.
 
+#### Power allocation weight
+Used to calculate allocated power.  Value must be 1 or greater.  See above.
+
 ```
 type: entities
 entities:
@@ -71,10 +74,7 @@ show_header_toggle: false
 
 ### Charge config
 
-<img width="496" height="708" alt="image" src="https://github.com/user-attachments/assets/2a5d9ca7-e893-4d96-ad18-140ac29f24ff" />
-
-#### Power allocation weight
-Used to calculate allocated power.  Value must be 1 or greater.  See above.
+<img width="411" height="577" alt="image" src="https://github.com/user-attachments/assets/e9549013-47c2-40b2-86a1-8687e0473282" />
 
 #### Plugin trigger
 Enable or disable the act of plugging in the device to trigger charge.
