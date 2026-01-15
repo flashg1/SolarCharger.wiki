@@ -76,6 +76,15 @@ show_header_toggle: false
 
 <img width="411" height="577" alt="image" src="https://github.com/user-attachments/assets/e9549013-47c2-40b2-86a1-8687e0473282" />
 
+#### Max current
+Set the charger max current if applicable.
+
+#### Min current
+Set the charger minimum current. The charge current will not fall below this value.
+
+#### Min workable current
+Specify charger minimum workable current in Ampere. If available current falls below the charger minimum workable current, the charge current will be set to 0A. OCPP charger may require the minimum workable current to be set to 6A.
+
 #### Plugin trigger
 Enable or disable the act of plugging in the device to trigger charge.
 
