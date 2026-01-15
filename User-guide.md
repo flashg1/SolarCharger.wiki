@@ -36,7 +36,7 @@ generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
 
 ### Charge control
 
-<img width="496" height="420" alt="image" src="https://github.com/user-attachments/assets/35505ce6-9027-4e8a-be97-60581d2f0c90" />
+<img width="410" height="417" alt="image" src="https://github.com/user-attachments/assets/a81c4184-0544-4285-8da8-5dad9887ee29" />
 
 #### Allocated power
 Allocated power = Net power * (Allocation weight / Total weight)
