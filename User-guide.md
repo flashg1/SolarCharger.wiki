@@ -112,10 +112,6 @@ entities:
     name: Min current
   - entity: number.solarcharger_tesla_custom_tesla23m3_charger_min_workable_current
     name: Min workable current
-  - entity: number.solarcharger_tesla_custom_tesla23m3_chargee_max_charge_limit
-    name: Max charge limit
-  - entity: number.solarcharger_tesla_custom_tesla23m3_chargee_min_charge_limit
-    name: Min charge limit
   - entity: switch.solarcharger_tesla_custom_tesla23m3_plugin_trigger
     name: Plugin trigger
   - entity: switch.solarcharger_tesla_custom_tesla23m3_sun_trigger
