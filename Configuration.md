@@ -28,9 +28,9 @@ See [note](https://github.com/flashg1/evSolarCharger/discussions/11#discussionco
 
 ## Daily car charge limit settings
 
-- If set daily car charge limit is toggled off, charge limit will be set according to the Tesla app.
-- If set daily car charge limit is toggled on and charge car based on weather is disabled, charge limit will be set according to the limit configured for the day.
-- If set daily car charge limit is toggled on and charge car based on weather is enabled, charge limit will be adjusted to the highest limit set within the rainy forecast period taking into account the car charge limit on bad weather setting.
+- If "Schedule charge" is toggled off, charge limit will be set according to the Tesla app.
+- If "Schedule charge" is toggled on and charge car based on weather is disabled, charge limit will be set according to the limit configured for the day.
+- If "Schedule charge" is toggled on and charge car based on weather is enabled, charge limit will be adjusted to the highest limit set within the rainy forecast period taking into account the car charge limit on bad weather setting.
 - Automatically adjust to a higher charge limit today if today has no charge completion time and next 3 days have higher charge limit.  The day before the highest charge limit day will be set to 5% below the highest charge limit, otherwise it will be set to (N*10)% below the highest charge limit where N is the number of days before the highest charge limit day.  The objective is to reduce charge limit difference between days to make it easier to achieve charge limit goals.
 - If charge car based on weather is enabled, daily car charge limit and weather provider settings must be configured.
 
