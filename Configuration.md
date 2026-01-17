@@ -26,6 +26,10 @@ State class: Measurement
 See [note](https://github.com/flashg1/evSolarCharger/discussions/11#discussioncomment-12910041) from @andrut1291 for 3-phase detection using Tesla Fleet API hidden entity "binary_sensor.charger_has_multiple_phases".
 
 
+## How to change default charge limit?
+Settings > Devices & services > SolarCharger > Settings (cog wheel) > Global defaults > Monday charge limit default ...
+
+
 ## Daily car charge limit settings
 
 - If "Schedule charge" is toggled off, charge limit will be set according to the Tesla app.
