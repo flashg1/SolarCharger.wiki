@@ -24,3 +24,5 @@ HA [Tessie](https://www.home-assistant.io/integrations/tessie) and [Tesla Fleet]
 
 ## Plug in your own custom API return codes!
 If you select "Add custom device" to create a custom charger, you can program your own API return codes for the connect trigger states, connected states and charging states supported by your EV or charger specific API.
+
+Don't forget to also enter the entities required to control the charger, eg. charger on/off switch, get/set charge current, etc.
