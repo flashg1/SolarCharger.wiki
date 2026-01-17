@@ -27,7 +27,7 @@ See [note](https://github.com/flashg1/evSolarCharger/discussions/11#discussionco
 
 
 ## How to change default charge limit?
-Settings > Devices & services > SolarCharger > Settings (cog wheel) > Global defaults > Monday charge limit default ...
+Settings > Devices & services > SolarCharger > Settings (cog wheel) > Global defaults > Monday charge limit default ... > Submit
 
 Press the "Reset charge limit and time" button to apply the defaults when required.
 
