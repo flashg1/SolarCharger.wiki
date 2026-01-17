@@ -368,10 +368,8 @@ The Tesla triggers and conditions are slow to update unless car is polled often.
 
 Possible work-arounds:
 
-- Run the automation manually by selecting the automation and then select "Run Actions".
 - Plug in the charger and then press the "Wake up" button follow by the "Force data update" button.
-- Create a button to manually start the automation.  See [below](https://github.com/flashg1/evSolarCharger/wiki/User-guide#how-to-create-a-button-in-ha-for-manually-starting-the-automation).
-- Install the "Ping" integration to ping car, and then run an [automation](https://github.com/flashg1/evSolarCharger/wiki/User-guide#use-ping-to-detect-car-and-trigger-automation-to-get-latest-status) to wake up car and force update HA on first ping response.
+- Install the "Ping" integration to ping car, and then run an [automation](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-trigger-automation-to-get-latest-status) to wake up car and force update HA on first ping response.
 
 Please see [this](https://github.com/alandtse/tesla/wiki/Polling-policy) for more info.
 
