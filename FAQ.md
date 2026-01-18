@@ -15,6 +15,8 @@ See [note](https://github.com/pkuehnel/TeslaSolarCharger#install-and-setup-ble-a
 Set "Wait update HA" to 25 seconds if using "Tesla BLE MQTT" device.
 
 ## How to change Tesla Fleet API update frequency?
+Please try turning on the "Poll charger update" switch.
+
 See [vehicle sleep](https://www.home-assistant.io/integrations/tesla_fleet/#vehicle-sleep) for [polling](https://www.home-assistant.io/common-tasks/general/#defining-a-custom-polling-interval) and [cost](https://alerts.home-assistant.io/alerts/tesla_fleet/).  See [suggestion](https://github.com/flashg1/evSolarCharger/wiki/Configuration#tesla-fleet-api-charging-status-not-up-to-date).
 
 ## How to change Enphase update frequency?
