@@ -46,9 +46,11 @@ To determine battery maximum charge speed in charge level percentage rise per ho
 
 
 ## Tesla Fleet API charging status not up-to-date
-I am not using Tesla Fleet API, so I am not sure what configuration is required for Tesla Fleet API to work with evSolarCharger.  I suspect charging status might not be up-to-date during the charging process.  If so, I suggest to create a helper button and assign to "EV button force update Home Assistant" when configuring the Blueprint.  See [vehicle sleep](https://www.home-assistant.io/integrations/tesla_fleet/#vehicle-sleep) for [polling](https://www.home-assistant.io/common-tasks/general/#defining-a-custom-polling-interval) and [cost](https://alerts.home-assistant.io/alerts/tesla_fleet/).  Happy for any user feedback for improvement.
+Please try turning on the "Poll charger update" switch.
 
-This might not be required.  See [discussion](https://github.com/flashg1/evSolarCharger/discussions/11).
+The following is most likely not required.  See [discussion](https://github.com/flashg1/evSolarCharger/discussions/11).
+
+I am not using Tesla Fleet API, so I am not sure what configuration is required for Tesla Fleet API to work with SolarCharger.  I suspect charging status might not be up-to-date during the charging process.  See [vehicle sleep](https://www.home-assistant.io/integrations/tesla_fleet/#vehicle-sleep) for [polling](https://www.home-assistant.io/common-tasks/general/#defining-a-custom-polling-interval) and [cost](https://alerts.home-assistant.io/alerts/tesla_fleet/).  Happy for any user feedback for improvement.
 
 Create the button, eg.
 ```
