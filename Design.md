@@ -5,7 +5,7 @@ By design, there are only 3 triggers that can start this automation,
 
 - On sunrise at specified elevation.
 - When you plug in the charger.
-- Next charge time trigger set by this automation to meet tomorrow's charge end time if set.
+- Next charge time trigger set by this automation to meet today or tomorrow's charge end time if set.  Note that today's charge end time has priority.
 
 This will then switch on the charger once to begin the charging process. On sunset at specified elevation, or when it reaches the desired charge limit, it will then switch off the charger once to end the charging process.
 
