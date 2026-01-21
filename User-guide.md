@@ -101,7 +101,7 @@ Enable this if third-party charger integration requires polling for updates and 
 This is used to calculate the time required to charge the device for just-in-time charge scheduling.
 
 #### Calibrate max charge speed
-Charges at max current until there is a 4% increase in current state of charge (SOC).  The collected data will be used to set the max charge speed (%/hour).  Note that SOC sensor entity must be defined in order for this function to work.
+Charges at max current until there is a 4% increase in current state of charge (SOC).  The collected data will be used to set the max charge speed (%/hour).  Note that SOC sensor entity must be defined and its value is less than 92% in order for this function to work.
 
 ```
 type: entities
