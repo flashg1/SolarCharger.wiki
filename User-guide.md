@@ -51,7 +51,7 @@ Charge at max current.  Default is to charge using surplus solar electricity.
 Schedule time for next charge session.
 
 #### Power allocation weight
-Used to calculate allocated power.  Value must be 1 or greater.  See above.
+Used to calculate allocated power.  Power allocation weight is used when there are more than one charger and need to allocate power to each charger according to the weight.  Value must be 1 or greater.  See above for formula.
 
 ```
 type: entities
@@ -129,7 +129,9 @@ show_header_toggle: false
 ```
 
 ### Charge limit 7 days schedule
-Remove left margins for icon and name in order to fit time into 2-column Grid card.  (Note that your HA login profile has configuration for time format, ie. either 24 or 12 hour time format.)
+Removed left margins for icon and name in order to fit time into 2-column Grid card.  (Note that your HA login profile has configuration for time format, ie. either 24 or 12 hour time format.)
+
+The charge limit and end time combination define the time the car needs to be ready with the specified SOC. To use this function, you need to enable "Schedule charge".
 
 Set charge end time to 00:00:00 (ie. 12:00:00 AM) to disable scheduling for the day.
 
