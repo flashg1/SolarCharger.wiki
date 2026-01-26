@@ -133,9 +133,11 @@ The charge limit and end time combination define the time the car needs to be re
 
 Set charge end time to 00:00:00 (ie. 12:00:00 AM) to disable scheduling for the day.
 
-Removed left margins for icon and name in order to fit time into 2-column Grid card.  (Note that your HA login profile has configuration for time format, ie. either 24 or 12 hour time format.)
+Note that your HA login profile has configuration for time format, ie. either 24 or 12 hour time format.
 
 ![image](https://github.com/user-attachments/assets/0352b5ba-7190-451a-b5a9-ad76781ff5f1)
+
+Removed left margins for icon and name in order to fit time into 2-column Grid card. 
 
 ```
 square: false
