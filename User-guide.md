@@ -92,7 +92,7 @@ Enable or disable the act of plugging in the device to trigger charge.
 Enable or disable the use of sunrise start elevation to trigger charge.
 
 #### Schedule charge
-Enable or disable the use of weekly schedule and charge limit settings.
+Enable or disable the use of weekly schedule and charge limit settings.  If disabled, the charger will use existing charge limit already set for the device.
 
 #### Poll charger update
 Enable this if third-party charger integration requires polling for updates and does not provide a polling button.
