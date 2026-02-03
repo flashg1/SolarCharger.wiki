@@ -104,7 +104,7 @@ This is used to calculate the time required to charge the device for just-in-tim
 Charges at max current until there is a 4% increase in current state of charge (SOC).  The collected data will be used to set the max charge speed (%/hour).  Note that SOC sensor entity must be defined and its starting value must be less than 92% in order for this function to work.
 
 #### Reduce charge limit difference
-Look ahead to reduce charge limit difference between days.  Automatically charge more today if today has no charge end time and next 3 days have much higher charge limit.
+Look ahead to reduce charge limit difference between days.  Automatically charge more today if today has no charge end time and next 3 days have much higher charge limit.  See [Daily car charge limit settings](https://github.com/flashg1/SolarCharger/wiki/Configuration#daily-car-charge-limit-settings).
 
 ```
 type: entities
