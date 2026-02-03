@@ -68,6 +68,8 @@ entities:
     name: Power allocation weight
   - entity: button.solarcharger_global_defaults_reset_charge_limit_and_time
     name: Reset charge limit and time
+  - entity: switch.solarcharger_global_defaults_reduce_charge_limit_difference
+    name: Reduce charge limit difference
 title: Tesla23m3 control
 show_header_toggle: false
 ```
