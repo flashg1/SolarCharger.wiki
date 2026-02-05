@@ -74,7 +74,7 @@ show_header_toggle: false
 
 ### Charge config
 
-<img width="411" height="577" alt="image" src="https://github.com/user-attachments/assets/e9549013-47c2-40b2-86a1-8687e0473282" />
+<img width="410" height="626" alt="image" src="https://github.com/user-attachments/assets/53e25d1d-24af-42d9-804b-a87cb0061e66" />
 
 #### Max current
 Set the charger max current if applicable.
@@ -94,6 +94,9 @@ Enable or disable the use of sunrise start elevation to trigger charge.
 #### Schedule charge
 Enable or disable the use of weekly schedule and charge limit settings.  If disabled, the charger will use existing charge limit already set for the device.
 
+#### Reduce charge limit difference
+Look ahead to reduce charge limit difference between days.  Automatically charge more today if today has no charge end time and next 3 days have much higher charge limit.  See [Daily car charge limit settings](https://github.com/flashg1/SolarCharger/wiki/Configuration#daily-car-charge-limit-settings).
+
 #### Poll charger update
 Enable this if third-party charger integration requires polling for updates and does not provide a polling button.
 
@@ -102,9 +105,6 @@ This is used to calculate the time required to charge the device for just-in-tim
 
 #### Calibrate max charge speed
 Charges at max current until there is a 4% increase in current state of charge (SOC).  The collected data will be used to set the max charge speed (%/hour).  Note that SOC sensor entity must be defined and its starting value must be less than 92% in order for this function to work.
-
-#### Reduce charge limit difference
-Look ahead to reduce charge limit difference between days.  Automatically charge more today if today has no charge end time and next 3 days have much higher charge limit.  See [Daily car charge limit settings](https://github.com/flashg1/SolarCharger/wiki/Configuration#daily-car-charge-limit-settings).
 
 ```
 type: entities
@@ -121,14 +121,14 @@ entities:
     name: Sun trigger
   - entity: switch.solarcharger_tesla_custom_tesla23m3_schedule_charge
     name: Schedule charge
+  - entity: switch.solarcharger_global_defaults_reduce_charge_limit_difference
+    name: Reduce charge limit difference
   - entity: switch.solarcharger_tesla_custom_tesla23m3_poll_charger_update
     name: Poll charger update
   - entity: number.solarcharger_tesla_custom_tesla23m3_charger_max_speed
     name: Max charge speed
   - entity: switch.solarcharger_tesla_custom_tesla23m3_calibrate_max_charge_speed
     name: Calibrate max charge speed
-  - entity: switch.solarcharger_global_defaults_reduce_charge_limit_difference
-    name: Reduce charge limit difference
 title: Tesla23m3 config
 show_header_toggle: false
 ```
