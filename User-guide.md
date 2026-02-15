@@ -134,7 +134,7 @@ show_header_toggle: false
 ```
 
 ### Charge limit 7 days schedule
-The charge limit and end time combination define the time the car needs to be ready with the specified SOC. To use this function, please enable "Schedule charge".
+The charge limit and end time combination define the time the car needs to be ready with the specified SOC. To use this function, please enable "Schedule charge".  Note that SOC sensor is required to estimate the charge start time if charge end time is set.
 
 Set charge end time to 00:00:00 (ie. 12:00:00 AM) to disable scheduling for the day.
 
