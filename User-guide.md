@@ -136,10 +136,10 @@ show_header_toggle: false
 ### OCPP specific config
 
 #### Charge profile ID (default=1)
-Set the profile ID to use to set the charge current.  Default is 1.  If the ID clash
+Set the profile ID used to set the charge current.  Default is 1.  If the charger fails to set the charge current, you might consider using a different charge profile ID or changing the stack level.  You might also consider clearing all existing charge profiles in the charger provided it is possible for you to recreate those profiles.
 
 #### Charge profile stack level (default=0)
-Set the stack level (priority) to use for the charge profile in case you required it to work with existing profiles.  Set to -1 to use the maximum stack level (highest priority).
+Set the stack level (priority) of the charge profile in case it is required to work with existing charge profiles.  Set to -1 to use the maximum stack level (highest priority).
 
 ### Charge limit 7 days schedule
 The charge limit and end time combination define the time the car needs to be ready with the specified SOC. To use this function, please enable "Schedule charge".  Note that SOC sensor is required to estimate the charge start time if charge end time is set.
