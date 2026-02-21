@@ -133,6 +133,14 @@ title: Tesla23m3 config
 show_header_toggle: false
 ```
 
+### OCPP specific config
+
+#### Charge profile ID (default=1)
+Set the profile ID to use to set the charge current.  Default is 1.  If the ID clash
+
+#### Charge profile stack level (default=0)
+Set the stack level (priority) to use for the charge profile in case you required it to work with existing profiles.  Set to -1 to use the maximum stack level (highest priority).
+
 ### Charge limit 7 days schedule
 The charge limit and end time combination define the time the car needs to be ready with the specified SOC. To use this function, please enable "Schedule charge".  Note that SOC sensor is required to estimate the charge start time if charge end time is set.
 
