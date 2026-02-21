@@ -136,7 +136,7 @@ show_header_toggle: false
 ### OCPP specific config
 
 #### Charge profile ID (default=1)
-Set the profile ID used to set the charge current.  Default is 1.  If the charger fails to set the charge current, you might consider using a different charge profile ID or changing the stack level.  You might also consider clearing all existing charge profiles in the charger provided it is possible for you to recreate those profiles.
+Set the profile ID used to set the charge current.  Default is 1.  If the charger fails to set the charge current, you might consider using a different charge profile ID or changing the stack level.  You might also consider clearing all existing charge profiles in the charger provided it is possible for you to recreate those profiles in case you need them again.
 
 #### Charge profile stack level (default=0)
 Set the stack level (priority) of the charge profile in case it is required to work with existing charge profiles.  Set to -1 to use the maximum stack level (highest priority).
