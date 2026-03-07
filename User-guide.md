@@ -77,7 +77,7 @@ show_header_toggle: false
 <img width="410" height="626" alt="image" src="https://github.com/user-attachments/assets/53e25d1d-24af-42d9-804b-a87cb0061e66" />
 
 #### Max current
-Set the charger max current if applicable.
+Set the charger max current if available.
 
 #### Min current
 Set the charger minimum current. The charge current will not fall below this value.
