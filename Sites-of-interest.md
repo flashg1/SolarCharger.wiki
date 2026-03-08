@@ -16,6 +16,8 @@
 
 * LeoAlioth's [Dynamic_OCPP_EVSE](https://github.com/LeoAlioth/Dynamic_OCPP_EVSE)
 
+* [lewei50]'s [iammeter-simulator](https://github.com/lewei50/iammeter-simulator)
+
 * jonasbkarlsson's [ev_smart_charging](https://github.com/jonasbkarlsson/ev_smart_charging)
 
 * dirkgroenen's [hass-evse-load-balancer](https://github.com/dirkgroenen/hass-evse-load-balancer)
