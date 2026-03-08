@@ -1,6 +1,6 @@
 
 ## Which inverter brand and charger API you are using with SolarCharger?
-To help the community, please let people know your [inverter brand](https://github.com/flashg1/evSolarCharger/discussions/10) and [charger API](https://github.com/flashg1/SolarCharger/discussions/8) you got working with SolarCharger.
+To help the community, please let people know your [inverter brand](https://github.com/flashg1/SolarCharger/discussions/9) and [charger API](https://github.com/flashg1/SolarCharger/discussions/8) you got working with SolarCharger.
 
 ## Interesting discussion from PVi1 on 3 phase charger voltage
 See this [thread](https://github.com/flashg1/TeslaSolarCharger/issues/18).
