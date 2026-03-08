@@ -6,11 +6,19 @@
 
 * Energy Management for Home Assistant [emhass](https://github.com/davidusb-geek/emhass)
 
+* PedroKTFC's [ESPHome Tesla BLE](https://github.com/PedroKTFC/esphome-tesla-ble)
+
 * yoziru's [ESPHome Tesla BLE](https://github.com/yoziru/esphome-tesla-ble)
 
 * wimaha's [TeslaBleHttpProxy](https://github.com/wimaha/TeslaBleHttpProxy)
 
-* Charge HQ [app](https://chargehq.net/)
+* lbbrhzn's [OCPP](https://github.com/lbbrhzn/ocpp)
+
+* LeoAlioth's [Dynamic_OCPP_EVSE](https://github.com/LeoAlioth/Dynamic_OCPP_EVSE)
+
+* jonasbkarlsson's [ev_smart_charging](https://github.com/jonasbkarlsson/ev_smart_charging)
+
+* dirkgroenen's [hass-evse-load-balancer](https://github.com/dirkgroenen/hass-evse-load-balancer)
 
 * InventoCasa's Home Assistant [PV Excess Control](https://github.com/InventoCasa/ha-advanced-blueprints)
 
@@ -21,4 +29,6 @@
 * vk2him's HA [addon](https://github.com/vk2him/Enphase-Envoy-mqtt-json) to increase Enphase update frequency
 
 * briancmpbll's [home_assistant_custom_envoy](https://github.com/briancmpbll/home_assistant_custom_envoy)
+
+* Charge HQ [app](https://chargehq.net/)
 
