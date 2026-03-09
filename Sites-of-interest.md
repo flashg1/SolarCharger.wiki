@@ -4,7 +4,7 @@
 
 * evcc [source](https://github.com/evcc-io/evcc), [doc](https://docs.evcc.io/en/docs/Home) and integration with [vehicles](https://docs.evcc.io/en/docs/devices/vehicles).
 
-* Energy Management for Home Assistant [emhass](https://github.com/davidusb-geek/emhass)
+* davidusb-geek's Energy Management for Home Assistant [emhass](https://github.com/davidusb-geek/emhass)
 
 * PedroKTFC's [ESPHome Tesla BLE](https://github.com/PedroKTFC/esphome-tesla-ble)
 
