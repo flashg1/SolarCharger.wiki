@@ -22,6 +22,10 @@
 
 * dirkgroenen's [hass-evse-load-balancer](https://github.com/dirkgroenen/hass-evse-load-balancer)
 
+* antbald's [ha-ev-smart-charger](https://github.com/antbald/ha-ev-smart-charger)
+
+* hanwg's [sg-bus-arrivals](https://github.com/hanwg/sg-bus-arrivals)
+
 * InventoCasa's Home Assistant [PV Excess Control](https://github.com/InventoCasa/ha-advanced-blueprints)
 
 * jmcollin78's [Solar Optimizer](https://github.com/jmcollin78/solar_optimizer)
