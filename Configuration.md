@@ -87,3 +87,5 @@ Settings > Devices and services > Integration tab > Solar Charger > 3-dots next 
 
 To re-add the integration:
 Settings > Devices and services > Integration tab > Add integration > Search for "SolarCharger"
+
+Redo any config customisation that you need.
