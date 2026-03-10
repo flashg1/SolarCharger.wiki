@@ -23,7 +23,7 @@ Device class: Voltage
 State class: Measurement
 ```
 
-See [note](https://github.com/flashg1/evSolarCharger/discussions/11#discussioncomment-12910041) from @andrut1291 for 3-phase detection using Tesla Fleet API hidden entity "binary_sensor.charger_has_multiple_phases".
+See [note](https://github.com/flashg1/evSolarCharger/discussions/11#discussioncomment-12910041) from @andrut1291 for 3-phase detection using Tesla Fleet API hidden entity "binary_sensor.charger_has_multiple_phases".  And also this [discussion](https://github.com/flashg1/evSolarCharger/discussions/14).
 
 
 ## How to change daily charge limit defaults?
