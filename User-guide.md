@@ -74,7 +74,7 @@ show_header_toggle: false
 
 ### Charge config
 
-<img width="410" height="626" alt="image" src="https://github.com/user-attachments/assets/53e25d1d-24af-42d9-804b-a87cb0061e66" />
+<img width="497" height="678" alt="image" src="https://github.com/user-attachments/assets/019a54b6-e971-4d5c-b044-20aac9b819f0" />
 
 #### Max current
 Set the charger max current if available.
@@ -84,6 +84,9 @@ Set the charger minimum current. The charge current will not fall below this val
 
 #### Min workable current
 Specify charger minimum workable current in Ampere. If available current falls below the charger minimum workable current, the charge current will be set to 0A. OCPP charger may require the minimum workable current to be set to 6A.
+
+#### Presence trigger
+Enable or disable the use of ping ICMP entity to detect presence of device and update HA with latest data.
 
 #### Plugin trigger
 Enable or disable the act of plugging in the device to trigger charge.
