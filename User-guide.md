@@ -86,7 +86,7 @@ Set the charger minimum current. The charge current will not fall below this val
 Specify charger minimum workable current in Ampere. If available current falls below the charger minimum workable current, the charge current will be set to 0A. OCPP charger may require the minimum workable current to be set to 6A.
 
 #### Presence trigger
-Enable or disable the use of ping ICMP entity to detect presence of device and update HA with latest data.
+Enable or disable the use of ping ICMP entity to detect presence of device and update HA with latest data.  Device presence sensor must be defined in local device settings (cog wheel).
 
 #### Plugin trigger
 Enable or disable the act of plugging in the device to trigger charge.
@@ -118,6 +118,8 @@ entities:
     name: Min current
   - entity: number.solarcharger_tesla_custom_tesla23m3_charger_min_workable_current
     name: Min workable current
+  - entity: switch.solarcharger_tesla_custom_tesla23m3_presence_trigger
+    name: Presence trigger
   - entity: switch.solarcharger_tesla_custom_tesla23m3_plugin_trigger
     name: Plugin trigger
   - entity: switch.solarcharger_tesla_custom_tesla23m3_sun_trigger
