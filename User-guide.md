@@ -397,7 +397,7 @@ Please see [this](https://github.com/alandtse/tesla/wiki/Polling-policy) for mor
 
 
 ## Use "Ping" to detect car and update HA to get latest status
-Install the "Ping (ICMP)" integration, and then configure it to ping the static IP address (don't use the host name since HA can take up to 10 minutes to resolve the host name) of your car.  Assign the ping entity to "Device presence sensor (Ping ICMP)" in local device settings (cog wheel), and turn on "Presence trigger" in local device config.  The first ping response will wake up car and force update HA on latest status.  Car will respond to ping as long as car is awake.  It will retry 15 times to update HA to see if the charger is switched on, sleeping 60 seconds before each retry.
+Install the "Ping (ICMP)" integration, and then configure it to ping the static IP address of your car.  Don't use the car host name since HA can take up to 10 minutes to resolve the host name.  Assign the ping entity to "Device presence sensor (Ping ICMP)" in local device settings (cog wheel), and turn on "Presence trigger" in local device config.  The first ping response will wake up car and force update HA on latest status.  Car will respond to ping as long as car is awake.  It will only retry 15 times to update HA to see if the charger is connected and switched on, sleeping 60 seconds before each retry.
 
 The following automation is no longer required and is here for your information only.  It has been replaced by the "Presence trigger".
 ```
