@@ -391,13 +391,15 @@ The Tesla triggers and conditions are slow to update unless car is polled often.
 Possible work-arounds:
 
 - Plug in the charger and then press the "Wake up" button follow by the "Force data update" button.
-- Install the "Ping" integration to ping car, and then run an [automation](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-trigger-automation-to-get-latest-status) to wake up car and force update HA on first ping response.
+- Install the "Ping" integration to ping car, and assign the ping entity to "Device presence sensor (Ping ICMP)" in local device settings (cog wheel).  Turn on "Presence trigger" in local device config to wake up car and force update HA on first ping response.
 
 Please see [this](https://github.com/alandtse/tesla/wiki/Polling-policy) for more info.
 
 
-## Use "Ping" to detect car and trigger automation to get latest status
-Install the "Ping (ICMP)" integration, and then configure it to ping the static IP address (don't use the host name since HA can take up to 10 minutes to resolve the host name) of your car.  The first ping response will trigger the following automation to wake up car and force update HA on latest status.  Car will respond to ping as long as car is awake.
+## Use "Ping" to detect car and update HA to get latest status
+Install the "Ping (ICMP)" integration, and then configure it to ping the static IP address (don't use the host name since HA can take up to 10 minutes to resolve the host name) of your car.  Assign the ping entity to "Device presence sensor (Ping ICMP)" in local device settings (cog wheel), and turn on "Presence trigger" in local device config.  The first ping response will wake up car and force update HA on latest status.  Car will respond to ping as long as car is awake.  It will retry 15 times to update HA to see if the charger is switched on, sleeping 60 seconds before each retry.
+
+The following automation is no longer required and is here for your information only.  It has been replaced by the "Presence trigger".
 ```
 alias: [YourEvName] presence update
 description: "Wake up car and force update HA if charger is plugged in within 15 minutes of first ping response."
