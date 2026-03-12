@@ -93,7 +93,7 @@ Settings > Devices and services > Integration tab > Add integration > Search for
 Redo any config customisation that you need.
 
 
-## How to reconfigure the net power and wait net power update interval?
+## How to reconfigure net power and wait net power update interval?
 
 Settings > Devices & services > SolarCharger > 3-dots next to cog wheel > Reconfigure
 
