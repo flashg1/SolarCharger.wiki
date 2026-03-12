@@ -97,3 +97,9 @@ Redo any config customisation that you need.
 
 Settings > Devices & services > SolarCharger > 3-dots next to cog wheel > Reconfigure
 
+
+## Default waiting times after specific action
+
+<img width="327" height="391" alt="image" src="https://github.com/user-attachments/assets/3bffbcfa-33cf-48d5-b1a1-1d73666a4ac4" />
+
+
