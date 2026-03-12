@@ -7,3 +7,5 @@
 
 ## How to download a different version of SolarCharger?
 HACS > SolarCharger > Top right 3 dots > Redownload > Select the version
+
+Once downloaded, please restart HA for it to take effect.
