@@ -92,7 +92,7 @@ Enable or disable the use of ping ICMP entity to detect presence of device and u
 Enable or disable the act of plugging in the device to trigger charge.
 
 #### Sun trigger
-Enable or disable the use of sunrise start elevation to trigger charge.
+Enable or disable the use of sunrise start elevation to trigger charge. The start and end elevations are defined in global defaults.
 
 #### Schedule charge
 Enable or disable the use of weekly schedule and charge limit settings.  If disabled, the charger will use existing charge limit already set for the device.
