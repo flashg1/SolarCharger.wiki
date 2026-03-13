@@ -98,11 +98,6 @@ Redo any config customisation that you need.
 Settings > Devices & services > SolarCharger > 3-dots next to cog wheel > Reconfigure
 
 
-## Default waiting times after specific action
-
-<img width="327" height="391" alt="image" src="https://github.com/user-attachments/assets/3bffbcfa-33cf-48d5-b1a1-1d73666a4ac4" />
-
-
 ## What if I changed my default charger name?
 
 A corresponding change is required in SolarCharger, eg. if the MQTT switch entity is,
@@ -116,3 +111,8 @@ Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select you
 * Scroll down to set "Charger name" > Submit
 
 Once submitted, check again to make sure there are no red boxes.
+
+
+## Default waiting times after specific action
+
+<img width="327" height="391" alt="image" src="https://github.com/user-attachments/assets/3bffbcfa-33cf-48d5-b1a1-1d73666a4ac4" />
