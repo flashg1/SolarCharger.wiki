@@ -80,7 +80,7 @@ mode: single
 Set the power allocation weight for each device.  Power is allocated according to the weight.  The default weight is 1.
 
 
-## How to delete and re-add the SolarCharger integration
+## How to delete and re-add the SolarCharger integration?
 
 To delete the integration:
 
