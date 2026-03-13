@@ -89,7 +89,7 @@ Specify charger minimum workable current in Ampere. If available current falls b
 Enable or disable the use of ping ICMP entity to detect presence of device and update HA with latest data.  Device presence sensor must be defined in local device settings (cog wheel). See [instructions](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-update-ha-to-get-latest-status).
 
 #### Plugin trigger
-Enable or disable the act of plugging in the device to trigger charge.
+Enable or disable the act of plugging in the device to trigger start of charge session.
 
 #### Sun trigger
 Enable or disable the use of sunrise start elevation to trigger charge. The start and end elevations are defined in global defaults.
