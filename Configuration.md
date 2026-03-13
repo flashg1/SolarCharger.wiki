@@ -112,7 +112,7 @@ A corresponding change is required in SolarCharger, eg. if the MQTT switch entit
 There is an option to change the "tesla_ble_[vin]" part, and replace with the new name.
 
 Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your device >
-* Scroll down to the bottom and you should see red boxes indicating problem with invalid entities.
-* Scroll to set "Charger name" > Submit
+* Scroll down to near bottom and you should see red boxes indicating problem with invalid entities.
+* Scroll down to set "Charger name" > Submit
 
 Once submitted, check again to make sure there are no red boxes.
