@@ -51,6 +51,8 @@ Device class: Current
 State class: Measurement
 ```
 
+The user is responsible for turning on SolarCharger.
+
 
 ## How to change daily charge limit defaults?
 Settings > Devices & services > SolarCharger > Settings (cog wheel) > Global defaults > Monday charge limit default ... > Submit
