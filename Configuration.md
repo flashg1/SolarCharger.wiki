@@ -26,8 +26,8 @@ State class: Measurement
 See [note](https://github.com/flashg1/evSolarCharger/discussions/11#discussioncomment-12910041) from @andrut1291 for 3-phase detection using Tesla Fleet API hidden entity "binary_sensor.charger_has_multiple_phases".  And also this [discussion](https://github.com/flashg1/evSolarCharger/discussions/14).
 
 
-## Create time-based minimum current sensor
-To charge at maximum current between specific times, create template sensor and use it to override the "Charger min current" entity in your charger, ie.
+## To charge at maximum current between specific times
+To charge at maximum current between specific times, template a time-based minimum current sensor and use it to override the "Charger min current" entity in your charger, ie.
 
 Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your charger > Override "Charger min current" with template sensor > Submit
 
