@@ -39,7 +39,7 @@ State template:
 {% elif '00:00' <= t < '01:00' %}
   {{ states('number.solarcharger_tesla_custom_tesla23m3_charger_max_current') }}
 {% else %}
-  {{ 1 }}
+  {{ states('number.solarcharger_tesla_custom_tesla23m3_charger_min_current') }}
 {% endif %}
 
 Unit of measurement: A
