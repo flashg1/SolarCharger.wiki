@@ -26,6 +26,28 @@ State class: Measurement
 See [note](https://github.com/flashg1/evSolarCharger/discussions/11#discussioncomment-12910041) from @andrut1291 for 3-phase detection using Tesla Fleet API hidden entity "binary_sensor.charger_has_multiple_phases".  And also this [discussion](https://github.com/flashg1/evSolarCharger/discussions/14).
 
 
+## Create time-based minimum current sensor
+To charge at maximum current between 23:00 and 01:00, program the minimum current between those times, eg. for charger using alandtse's integration,
+```
+Settings > Devices & services > Helpers > Create helper > Template > Template a sensor >
+Name: Charger time-based min current
+State template:
+
+{% set t = now().strftime('%H:%M') %}
+{% if '23:00' <= t < '24:00' %}
+  {{ states('number.solarcharger_tesla_custom_tesla23m3_charger_max_current') }}
+{% elif '00:00' <= t < '01:00' %}
+  {{ states('number.solarcharger_tesla_custom_tesla23m3_charger_max_current') }}
+{% else %}
+  {{ 1 }}
+{% endif %}
+
+Unit of measurement: A
+Device class: Current
+State class: Measurement
+```
+
+
 ## How to change daily charge limit defaults?
 Settings > Devices & services > SolarCharger > Settings (cog wheel) > Global defaults > Monday charge limit default ... > Submit
 
