@@ -30,7 +30,7 @@ See [note](https://github.com/flashg1/evSolarCharger/discussions/11#discussionco
 To charge at maximum current between 23:00 and 01:00, program the minimum current between those times, eg. for charger using alandtse's integration,
 ```
 Settings > Devices & services > Helpers > Create helper > Template > Template a sensor >
-Name: Charger time-based min current
+Name: Tesla23m3 time-based min current
 State template:
 
 {% set t = now().strftime('%H:%M') %}
