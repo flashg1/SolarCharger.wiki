@@ -48,7 +48,7 @@ Switch on to start charging, or switch off to stop charging.
 Charge at max current.  Default is to charge using surplus solar electricity.
 
 #### Next charge time
-Use in conjunction with "Schedule charge" to schedule time for next charge session.  This is used internally by SolarCharger to set the next charge session start time to achieve just in time SOC set by the charge limit and end time.
+Use in conjunction with "Schedule charge" to schedule time for next charge session.  This is used internally by SolarCharger to set the next charge session start time to achieve just in time SOC set by the charge limit and end time.  See [here](https://github.com/flashg1/SolarCharger/wiki/User-guide#charge-limit-7-days-schedule).
 
 #### Power allocation weight
 Used to calculate allocated power.  Power allocation weight is used when there are more than one charger and need to allocate power to each charger according to the weight.  Value must be 1 or greater.  See above for formula.
@@ -95,7 +95,7 @@ Enable or disable the act of plugging in the charger to trigger start of charge 
 Enable or disable the use of sunrise start elevation to trigger start of charge session. The start and end elevations are defined in global defaults.
 
 #### Schedule charge
-Enable or disable the use of weekly schedule and charge limit settings.  If disabled, the charger will use existing charge limit already set for the device.
+Enable or disable the use of weekly schedule and charge limit settings.  If disabled, the charger will use existing charge limit already set for the device.  See [here](https://github.com/flashg1/SolarCharger/wiki/User-guide#charge-limit-7-days-schedule).
 
 #### Reduce charge limit difference
 Look ahead to reduce charge limit difference between days.  Automatically charge more today if today has no charge end time and next 3 days have much higher charge limit.  See [Daily car charge limit settings](https://github.com/flashg1/SolarCharger/wiki/Configuration#daily-car-charge-limit-settings).
