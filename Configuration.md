@@ -51,7 +51,7 @@ Device class: Current
 State class: Measurement
 ```
 
-The user is responsible for turning on SolarCharger.
+The user is responsible for turning on SolarCharger.  If all triggers are turned off (ie. Plugin trigger, Sun trigger, Schedule charge), user can now program their own automation to start and stop charger without interference from SolarCharger.
 
 
 ## How to change daily charge limit defaults?
