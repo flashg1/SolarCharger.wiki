@@ -27,7 +27,7 @@ See [note](https://github.com/flashg1/evSolarCharger/discussions/11#discussionco
 
 
 ## Create time-based minimum current sensor
-To charge at maximum current between specific times, create template sensor and use it to override the "Charger min current" entity, ie.
+To charge at maximum current between specific times, create template sensor and use it to override the "Charger min current" entity in your charger, ie.
 
 Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your charger > Override "Charger min current" with template sensor > Submit
 
