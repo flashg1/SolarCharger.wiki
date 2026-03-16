@@ -39,7 +39,10 @@ generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
 <img width="410" height="417" alt="image" src="https://github.com/user-attachments/assets/a81c4184-0544-4285-8da8-5dad9887ee29" />
 
 #### Allocated power
+Used internally by SolarCharger.
+```
 Allocated power = Net power * (Allocation weight / Total weight)
+```
 
 #### Charge
 Switch on to start charging, or switch off to stop charging.
