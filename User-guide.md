@@ -95,7 +95,7 @@ Enable or disable the act of plugging in the charger to trigger start of charge 
 Enable or disable the use of sunrise start elevation to trigger start of charge session, and sunset end elevation trigger to stop the session. If disabled, SolarCharger will run irrespective of time once started until charge limit is reached. The start and end elevations are defined in global defaults.
 
 #### Schedule charge
-Enable or disable the use of weekly schedule and charge limit settings.  If disabled, the charger will use existing charge limit already set for the device.  See [here](https://github.com/flashg1/SolarCharger/wiki/User-guide#charge-limit-7-days-schedule).
+Enable or disable the use of weekly schedule and charge limit settings.  This is used in conjunction with "Plug-in trigger" and "Sun trigger" to set charge limit and schedule charge according to weekly schedule.  If disabled, the charger will use existing charge limit already set for the device.  See [here](https://github.com/flashg1/SolarCharger/wiki/User-guide#charge-limit-7-days-schedule).
 
 #### Reduce charge limit difference
 Look ahead to reduce charge limit difference between days.  Automatically charge more today if today has no charge end time and next 3 days have much higher charge limit.  See [Daily car charge limit settings](https://github.com/flashg1/SolarCharger/wiki/Configuration#daily-car-charge-limit-settings).
