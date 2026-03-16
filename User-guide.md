@@ -48,7 +48,7 @@ Switch on to start charging, or switch off to stop charging.
 Charge at max current.  Default is to charge using surplus solar electricity.
 
 #### Next charge time
-Use in conjunction with "Schedule charge" to schedule time for next charge session.  This is used internally by SolarCharger to set the next charge session start time to achieve just-in-time SOC set by the charge limit and end time.  See [here](https://github.com/flashg1/SolarCharger/wiki/User-guide#charge-limit-7-days-schedule).
+Use in conjunction with "Schedule charge" to schedule time for next charge session.  This is used internally by SolarCharger to set the next charge session start time to achieve just-in-time SOC set by the charge limit and end time.  See [weekly charge schedule](https://github.com/flashg1/SolarCharger/wiki/User-guide#charge-limit-7-days-schedule).
 
 #### Power allocation weight
 Used to calculate allocated power.  Power allocation weight is used when there are more than one charger and need to allocate power to each charger according to the weight.  Value must be 1 or greater.  See above for formula.
@@ -86,7 +86,7 @@ Set the charger minimum current. The charge current will not fall below this val
 Specify charger minimum workable current in Ampere. If available current falls below the charger minimum workable current, the charge current will be set to 0A. OCPP charger may require the minimum workable current to be set to 6A.
 
 #### Presence trigger
-Enable or disable the use of ping ICMP entity to detect presence of device and update HA with latest data.  Device presence sensor must be defined in local device settings (cog wheel). See [instructions](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-update-ha-to-get-latest-status).
+Enable or disable the use of ping ICMP entity to detect presence of device and update HA with latest data.  Device presence sensor must be defined in local device settings (cog wheel). See [setup instructions](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-update-ha-to-get-latest-status).
 
 #### Plugin trigger
 Enable or disable the act of plugging in the charger to trigger start of charge session.
@@ -95,7 +95,7 @@ Enable or disable the act of plugging in the charger to trigger start of charge 
 Enable or disable the use of sunrise start elevation to trigger start of charge session, and sunset end elevation trigger to stop the session. If disabled, SolarCharger will run irrespective of time of day once started until charge limit is reached. The start and end elevations are defined in global defaults.
 
 #### Schedule charge
-Enable or disable the use of weekly schedule and charge limit settings.  This is used in conjunction with "Plug-in trigger" and "Sun trigger" to set charge limit and schedule charge according to weekly schedule.  If disabled, the charger will use existing charge limit already set for the device, and charges from solar only unless "Fast charger mode" is set.  See [here](https://github.com/flashg1/SolarCharger/wiki/User-guide#charge-limit-7-days-schedule).
+Enable or disable the use of weekly schedule and charge limit settings.  This is used in conjunction with "Plug-in trigger" and "Sun trigger" to set charge limit and schedule charge according to weekly schedule.  If disabled, the charger will use existing charge limit already set for the device, and charges from solar only unless "Fast charger mode" is set.  See [weekly charge schedule](https://github.com/flashg1/SolarCharger/wiki/User-guide#charge-limit-7-days-schedule).
 
 #### Reduce charge limit difference
 Look ahead to reduce charge limit difference between days.  Automatically charge more today if today has no charge end time and next 3 days have much higher charge limit.  See [Daily car charge limit settings](https://github.com/flashg1/SolarCharger/wiki/Configuration#daily-car-charge-limit-settings).
