@@ -83,7 +83,7 @@ show_header_toggle: false
 Set the charger max current if available.
 
 #### Min current
-Set the charger minimum current. The charge current will not fall below this value. Entity can be overridden in Settings (cog wheel). See [example](https://github.com/flashg1/SolarCharger/wiki/Configuration#to-charge-at-maximum-current-between-specific-times).
+Set the charger minimum current. The charge current will not fall below this value. Entity can be overridden in Settings (cog wheel), please see [example](https://github.com/flashg1/SolarCharger/wiki/Configuration#to-charge-at-maximum-current-between-specific-times).
 
 #### Min workable current
 Specify charger minimum workable current in Ampere. If available current falls below the charger minimum workable current, the charge current will be set to 0A. OCPP charger may require the minimum workable current to be set to 6A.
