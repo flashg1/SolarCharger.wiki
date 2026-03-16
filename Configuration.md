@@ -1,6 +1,6 @@
 ## Different inverter brands and charger API working with SolarCharger
 
-To help the community, please let people know your [inverter brand](https://github.com/flashg1/evSolarCharger/discussions/10) and [charger API](https://github.com/flashg1/evSolarCharger/discussions/8) you got working with SolarCharger.
+To help the community, please let people know your [inverter brand](https://github.com/flashg1/SolarCharger/discussions/10) and [charger API](https://github.com/flashg1/SolarCharger/discussions/8) you got working with SolarCharger.
 
 
 ## How to set up home location in HA?
