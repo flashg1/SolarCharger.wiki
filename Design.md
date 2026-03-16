@@ -23,6 +23,8 @@ Turn on fast charge mode.  Do not confuse power offset with charger minimum curr
 
 Settings > Devices & services > SolarCharger > Settings (cog wheel) > select your device > select your new entity
 
+See [example](https://github.com/flashg1/SolarCharger/wiki/Configuration#to-charge-at-maximum-current-between-specific-times).
+
 
 ## HA Tessie integration
 HA [Tessie](https://www.home-assistant.io/integrations/tessie) and [Tesla Fleet](https://www.home-assistant.io/integrations/tesla_fleet/) APIs seemed to be using the same entity names.  See this [discussion](https://github.com/flashg1/evSolarCharger/discussions/12) for more info.
