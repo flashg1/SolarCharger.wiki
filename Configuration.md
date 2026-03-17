@@ -74,7 +74,7 @@ To determine battery maximum charge speed in charge level percentage rise per ho
 
 
 ## Tesla Fleet API charging status not up-to-date
-Please try turning on the "Poll charger update" switch.
+Please try turning on the "Poll charger update" switch and test again to see if it makes a difference.
 
 The following is most likely not required.  See [discussion](https://github.com/flashg1/evSolarCharger/discussions/11).
 
