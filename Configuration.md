@@ -141,7 +141,7 @@ Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select you
 Once submitted, check again to make sure there are no red boxes.
 
 
-## PedroKTFC's ESPHome Tesla BLE plug-in sensor is not working
+## PedroKTFC's ESPHome Tesla BLE plug-in trigger is not working
 
 Please use esphome-tesla-ble v2026.2.1 or above, and then enable following hidden sensor,
 ```
