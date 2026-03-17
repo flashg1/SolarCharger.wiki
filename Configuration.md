@@ -143,7 +143,7 @@ Once submitted, check again to make sure there are no red boxes.
 
 ## PedroKTFC's ESPHome Tesla BLE plug-in sensor is not working
 
-Please use esphome-tesla-ble v2026.2.1 or above, and then un-hide the following sensor,
+Please use esphome-tesla-ble v2026.2.1 or above, and then enable following hidden sensor,
 ```
 sensor.[name]_charge_port_latch_state
 ```
