@@ -136,7 +136,7 @@ There is an option to change the "tesla_ble_[vin]" part, and replace with the ne
 
 Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your device >
 * Scroll down to near bottom and you should see red boxes indicating problem with invalid entities.
-* Scroll down to set "Charger name" > Submit
+* Scroll to and set "Charger name" > Submit
 
 Once submitted, check again to make sure there are no red boxes.
 
