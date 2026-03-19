@@ -152,7 +152,9 @@ Set the stack level (priority) of the charge profile in case it is required to w
 ### Charge limit 7 days schedule
 The charge limit and end time combination define the time the car needs to be ready with the specified SOC. To use this function, please enable "Schedule charge".  Note that SOC sensor is required to estimate the charge start time if charge end time is set.
 
-Set charge end time to 00:00:00 (ie. 12:00:00 AM) to disable scheduling for the day.
+If charge end time is set to a value other than midnight, SolarCharger will try to achieve SOC set by the charge limit using surplus solar first unless there is not enough time, in which case it will charge at maximum current.
+
+Set charge end time to 00:00:00 (ie. 12:00:00 AM) to disable scheduling for the day, in which case SolarCharger will try to achieve SOC set by the charge limit using surplus solar only.
 
 Note that your HA login profile has configuration for time format, ie. either 24 or 12 hour time format.
 
