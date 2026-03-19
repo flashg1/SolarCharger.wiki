@@ -154,7 +154,7 @@ The charge limit and end time combination define the time the car needs to be re
 
 If charge end time is set to a value other than midnight, SolarCharger will try to achieve SOC set by the charge limit using surplus solar first unless there is not enough time, in which case it will charge at maximum current to reach charge limit. Max charge speed must have been [calibrated](https://github.com/flashg1/SolarCharger/wiki/User-guide#calibrate-max-charge-speed) in order for this to work.
 
-Set charge end time to 00:00:00 (ie. 12:00:00 AM) to disable scheduling for the day, in which case SolarCharger will aim for the charge limit using surplus solar only without guarantee of reaching charge limit.
+Set charge end time to midnight (ie. 12:00:00 AM) to disable scheduling for the day, in which case SolarCharger will aim for the charge limit using surplus solar only without guarantee of reaching charge limit.
 
 Note that your HA login profile has configuration for time format, ie. either 24 or 12 hour time format.
 
