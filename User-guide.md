@@ -252,6 +252,18 @@ cards:
                 .info {
                   margin-left:0 !important;
                 }      
+      - entity: button.solarcharger_global_defaults_reset_charge_limit_and_time
+        name: Reset charge limit and time
+        card_mod:
+          style:
+            hui-generic-entity-row:
+              $: |
+                state-badge {
+                  display: none;
+                }
+                .info {
+                  margin-left:0 !important;
+                }      
     show_header_toggle: false
     title: Limit
   - type: entities
