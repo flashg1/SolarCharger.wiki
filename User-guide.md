@@ -69,8 +69,6 @@ entities:
     name: Next charge time
   - entity: number.solarcharger_tesla_custom_tesla23m3_charger_power_allocation_weight
     name: Power allocation weight
-  - entity: button.solarcharger_global_defaults_reset_charge_limit_and_time
-    name: Reset charge limit and time
 title: Tesla23m3 control
 show_header_toggle: false
 ```
@@ -158,7 +156,7 @@ Set charge end time to midnight (ie. 12:00:00 AM) to disable scheduling for the 
 
 Note that your HA login profile has configuration for time format, ie. either 24 or 12 hour time format.
 
-![image](https://github.com/user-attachments/assets/0352b5ba-7190-451a-b5a9-ad76781ff5f1)
+<img width="494" height="609" alt="image" src="https://github.com/user-attachments/assets/80d56104-1946-4b95-b639-83ffea8ae0cf" />
 
 Removed left margins for icon and name in order to fit time into 2-column Grid card. 
 
