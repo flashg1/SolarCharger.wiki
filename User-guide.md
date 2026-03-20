@@ -397,7 +397,7 @@ cards:
     show_header_toggle: true
     title: End time
 columns: 2
-title: SolarCharger
+title: Charge schedule
 ```
 
 
