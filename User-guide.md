@@ -36,7 +36,7 @@ generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
 
 ### Charge control
 
-<img width="410" height="417" alt="image" src="https://github.com/user-attachments/assets/a81c4184-0544-4285-8da8-5dad9887ee29" />
+<img width="494" height="359" alt="image" src="https://github.com/user-attachments/assets/ca1a3bd1-3f7d-4e15-ad2b-c80ee3d37465" />
 
 #### Allocated power
 Used internally by SolarCharger.
