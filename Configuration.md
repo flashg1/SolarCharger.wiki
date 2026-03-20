@@ -141,6 +141,12 @@ Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select you
 Once submitted, check again to make sure there are no red boxes.
 
 
+## How to check if I am using the correct entity named?
+
+Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your device >
+* Scroll down to near bottom to see if there are red boxes indicating problem with invalid entities.  If there are red boxes, see [this]() if you have renamed your charger, or [this]() if charger created unexpected entity names.
+
+
 ## PedroKTFC's ESPHome Tesla BLE plug-in trigger is not working
 
 Please use esphome-tesla-ble v2026.2.1 or above, and then enable following hidden sensor,
