@@ -1,4 +1,4 @@
-Welcome to the SolarCharger wiki !
+Welcome to the SolarCharger wiki !  (Click on "Pages" below.)
 
 Please read the design section to understand how SolarCharger is supposed to work.
 
