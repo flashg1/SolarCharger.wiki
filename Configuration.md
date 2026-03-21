@@ -145,11 +145,11 @@ Once submitted, check again to make sure there are no red boxes.
 
 Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your device >
 
-Scroll down to near bottom to see if there are red boxes indicating problem with invalid entities.
+* Scroll down to near bottom to see if there are red boxes indicating problem with invalid entities.
 
-If there are red boxes, see [this](https://github.com/flashg1/SolarCharger/wiki/Configuration#what-if-i-changed-my-default-charger-name) if you have renamed your charger.
+* If there are red boxes, see [this](https://github.com/flashg1/SolarCharger/wiki/Configuration#what-if-i-changed-my-default-charger-name) if you have renamed your charger.
 
-If there are no red boxes but boxes showing entities from incorrect integration, see [this](https://github.com/flashg1/SolarCharger/wiki/FAQ#should-i-install-tesla-fleet-tessie-and-teslemetry-all-at-once-on-the-same-ha-instance).
+* If there are no red boxes but boxes showing entities from incorrect integration, see [this](https://github.com/flashg1/SolarCharger/wiki/FAQ#should-i-install-tesla-fleet-tessie-and-teslemetry-all-at-once-on-the-same-ha-instance).
 
 
 ## PedroKTFC's ESPHome Tesla BLE plug-in trigger is not working
