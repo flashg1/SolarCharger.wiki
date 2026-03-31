@@ -53,6 +53,8 @@ State class: Measurement
 
 The user is responsible for turning on SolarCharger if the required trigger is turned off.  If all triggers are turned off (ie. Plugin trigger, Sun trigger, Schedule charge), user can now program their own automation to start and stop charge without interference from SolarCharger trying to start or stop the charging process.
 
+Starting 1/July/2026 for households with smart meters in NSW and South East Queensland, the proposed free period is from 11am to 2pm.  See [Reference](https://www.solarquotes.com.au/blog/regulator-details-solar-sharer-offer/).
+
 
 ## How to change daily charge limit defaults?
 Settings > Devices & services > SolarCharger > Settings (cog wheel) > Global defaults > Monday charge limit default ... > Submit
