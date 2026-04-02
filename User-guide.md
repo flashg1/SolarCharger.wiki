@@ -89,6 +89,12 @@ Specify charger minimum workable current in Ampere. If available current falls b
 #### Power monitor duration
 Uses 10-minute moving average to determine whether or not to pause charging when available current is below minimum workable current, or resume charging when available current is above minimum workable current. Charger is switched off when paused.  Default is 10 minutes.  Set 0 minutes to disable this function.
 
+This function is automatically disabled when any of the following conditions are true.
+- "Fast charge mode" is on.
+- "Calibrate max charge speed" is on.
+- "Min current" is equal to "Max current".
+- Charge schedule has charge end time set.
+
 #### Presence trigger
 Enable or disable the use of ping ICMP entity to detect presence of device and update HA with latest data.  Device presence sensor must be defined in local device settings (cog wheel). See [setup instructions](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-update-ha-to-get-latest-status).
 
