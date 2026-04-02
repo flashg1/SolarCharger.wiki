@@ -87,7 +87,7 @@ Set the charger minimum current. The charge current will not fall below this val
 Specify charger minimum workable current in Ampere. If available current falls below the charger minimum workable current, the charge current will be set to 0A. OCPP charger may require the minimum workable current to be set to 6A.
 
 #### Power monitor duration
-Uses 10-minute moving average to determine whether or not to pause charging when available current is below minimum workable current, or resume charging when available current is above minimum workable current. Charger is switched off when in paused state.  Default is 10 minutes.  Set 0 minutes to disable this function.
+Uses 10-minute moving average to determine whether or not to pause charging when available current is below minimum workable current, or resume charging when available current is 10% above minimum workable current. Charger is switched off when in paused state.  Default is 10 minutes.  Set 0 minutes to disable this function.
 
 This function is automatically disabled when any of the following conditions are true.
 - "Fast charge mode" is on.
