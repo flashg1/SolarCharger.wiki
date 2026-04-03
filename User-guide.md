@@ -65,16 +65,20 @@ Power consumed by charger.
 ```
 type: entities
 entities:
-  - entity: number.solarcharger_tesla_custom_tesla23m3_charger_allocated_power
-    name: Allocated power
   - entity: switch.solarcharger_tesla_custom_tesla23m3_charge
     name: Charge
+  - entity: sensor.solarcharger_tesla_custom_tesla23m3_run_state
+    name: Run state
   - entity: switch.solarcharger_tesla_custom_tesla23m3_fast_charge_mode
     name: Fast charge mode
   - entity: datetime.solarcharger_tesla_custom_tesla23m3_next_charge_time
     name: Next charge time
   - entity: number.solarcharger_tesla_custom_tesla23m3_charger_power_allocation_weight
     name: Power allocation weight
+  - entity: sensor.solarcharger_tesla_custom_tesla23m3_charger_allocated_power
+    name: Allocated power
+  - entity: sensor.solarcharger_tesla_custom_tesla23m3_consumed_power
+    name: Consumed power
 title: Tesla23m3 control
 show_header_toggle: false
 ```
