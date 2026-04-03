@@ -140,6 +140,8 @@ entities:
     name: Min current
   - entity: number.solarcharger_tesla_custom_tesla23m3_charger_min_workable_current
     name: Min workable current
+  - entity: number.solarcharger_global_defaults_power_monitor_duration
+    name: Power monitor duration
   - entity: switch.solarcharger_tesla_custom_tesla23m3_presence_trigger
     name: Presence trigger
   - entity: switch.solarcharger_tesla_custom_tesla23m3_plugin_trigger
