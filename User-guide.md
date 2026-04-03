@@ -89,7 +89,7 @@ Specify charger minimum workable current in Ampere. If available current falls b
 #### Power monitor duration
 Uses 10-minute moving average to determine whether or not to pause charging when available current is below minimum workable current, or resume charging when available current is 10% above minimum workable current. Charger is switched off when in paused state.  Default is 10 minutes.  Set 0 minutes to disable this function.
 
-This fiction requires "Min workable current" to be set to a value other than zero.
+This function requires "Min workable current" to be set to a value other than zero.
 
 This function is automatically disabled when any of the following conditions are true.
 - "Fast charge mode" is on.
