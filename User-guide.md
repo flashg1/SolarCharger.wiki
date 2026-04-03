@@ -59,7 +59,7 @@ Portion of surplus power allocated to charger at moment in time.
 Allocated power = Net power * (Allocation weight / Total weight)
 ```
 
-#### Consumer power
+#### Consumed power
 Power consumed by charger.
 
 ```
