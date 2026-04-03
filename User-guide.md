@@ -36,16 +36,13 @@ generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
 
 ### Charge control
 
-<img width="494" height="359" alt="image" src="https://github.com/user-attachments/assets/ca1a3bd1-3f7d-4e15-ad2b-c80ee3d37465" />
-
-#### Allocated power
-Used internally by SolarCharger.
-```
-Allocated power = Net power * (Allocation weight / Total weight)
-```
+<img width="495" height="450" alt="image" src="https://github.com/user-attachments/assets/ffbb6181-832b-4811-a207-c49b92900554" />
 
 #### Charge
 Switch on to start charging, or switch off to stop charging.
+
+#### Run state
+Possible run states are: Initialising, Charging, Paused, Ending, Ended
 
 #### Fast charge mode
 Charge at max current.  Default is to charge using surplus solar electricity.
@@ -55,6 +52,15 @@ This is used internally by SolarCharger to set the next charge session start tim
 
 #### Power allocation weight
 Used to calculate allocated power.  Power allocation weight is used when there are more than one charger and need to allocate power to each charger according to the weight.  Value must be 1 or greater.  See above for formula.
+
+#### Allocated power
+Portion of surplus power allocated to charger at moment in time.
+```
+Allocated power = Net power * (Allocation weight / Total weight)
+```
+
+#### Consumer power
+Power consumed by charger.
 
 ```
 type: entities
