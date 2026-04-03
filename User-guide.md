@@ -85,7 +85,7 @@ show_header_toggle: false
 
 ### Charge config
 
-<img width="497" height="678" alt="image" src="https://github.com/user-attachments/assets/019a54b6-e971-4d5c-b044-20aac9b819f0" />
+<img width="493" height="736" alt="image" src="https://github.com/user-attachments/assets/da91c518-91a7-4864-8e58-3bb7daccf299" />
 
 #### Max current
 Set the charger max current if available.
