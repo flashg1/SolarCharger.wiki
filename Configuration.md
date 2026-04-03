@@ -112,6 +112,10 @@ Set the power allocation weight for each device.  Power is allocated according t
 
 ## How to delete and re-add the SolarCharger integration?
 
+**IMPORTANT NOTE**
+
+Sorry that this will remove all customised settings done via SolarCharger > Settings (cog wheel).  Please note down all your customised configs before removing the integration so that you can put back those configs later.
+
 ### To delete the integration:
 
 Settings > Devices and services > Integration tab > Solar Charger > 3-dots next to cog wheel > Delete
