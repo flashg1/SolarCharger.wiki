@@ -114,7 +114,7 @@ Set the power allocation weight for each device.  Power is allocated according t
 
 **IMPORTANT NOTE**
 
-Sorry that this will remove all customised settings done via SolarCharger > Settings (cog wheel).  Please note down all your customised configs before removing the integration so that you can put back those configs later.
+Sorry that this will remove all customised configs done via SolarCharger > Settings (cog wheel).  Please note down all your customised configs before removing the integration so that you can put back those configs later.
 
 ### To delete the integration:
 
