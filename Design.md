@@ -7,7 +7,7 @@ By design, there are only 3 triggers that can start this automation,
 - When you plug in the charger.
 - Next charge time trigger set by this automation to meet today or tomorrow's charge end time if set.  Note that today's charge end time has priority.
 
-This will then switch on the charger once to begin the charging process. On sunset at specified elevation, or when it reaches the desired charge limit, it will then switch off the charger once to end the charging process.
+This will then switch on the charger once to begin the charging process. On sunset at specified elevation, or when it reaches the desired charge limit, it will then switch off the charger once to end the charging process. Please see [power monitor duration](https://github.com/flashg1/SolarCharger/wiki/User-guide#power-monitor-duration) to determine whether or not to pause or resume charging depending on available power. Charger is switched off when in paused state.
 
 If "Sun trigger" is turned off, SolarCharger once started will continue to adjust current as long as there is surplus power (eg. from battery, wind turbine, etc.) irrespective of time of day.
 
