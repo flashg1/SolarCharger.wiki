@@ -51,7 +51,7 @@ Charge at max current.  Default is to charge using surplus solar electricity.
 This is used internally by SolarCharger to set the next charge session start time to achieve just-in-time SOC set by the charge limit and end time. It is used in conjunction with "Schedule charge" to schedule time for next charge session. See [weekly charge schedule](https://github.com/flashg1/SolarCharger/wiki/User-guide#charge-limit-7-days-schedule).
 
 #### Power allocation weight
-Used to calculate allocated power.  Power allocation weight is used when there are more than one charger and need to allocate power to each charger according to the weight.  Value must be 1 or greater.  See above for formula.
+Used to calculate allocated power.  Power allocation weight is used when there are more than one charger and need to allocate power to each charger according to the weight.  Value must be 1 or greater in order for device to participate in power allocation.  Set value to 0 to disable allocation for device.  See [allocated power](https://github.com/flashg1/SolarCharger/wiki/User-guide#allocated-power) for formula.
 
 #### Allocated power
 Portion of surplus power allocated to charger at moment in time.
