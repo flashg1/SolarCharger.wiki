@@ -431,6 +431,8 @@ title: Charge schedule
 0 = Charger stopped.  
 
 #### Share allocation
+Instance count must be equal to 1 before share allocation is considered.
+
 1 = Charger is participating in power allocation.  
 0 = Charger paused and receives theoretical power allocation as if it is participating in power allocation when in fact its share has already been distributed among non-paused chargers.  
 
