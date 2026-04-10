@@ -422,6 +422,45 @@ title: Charge schedule
 ```
 
 
+### Diagnostic
+
+<img width="377" height="322" alt="image" src="https://github.com/user-attachments/assets/a659645b-a5f8-4a34-85f4-3f734423bae8" />
+
+#### Instance count
+1 = Charger is running
+0 = Charger stopped
+
+#### Share allocation
+1 = Charger is participating in power allocation
+0 = Charger paused and receives theoretical power allocation
+
+#### Pause count
+The total number of pauses per charge session.  The number is reset at the start of each charge session.
+
+#### Average pause duration
+Average pause duration per charge session.  The number is reset at the start of each charge session.
+
+#### Last pause duration
+Last pause duration.  The number is reset at the start of each charge session.
+
+```
+type: entities
+entities:
+  - entity: sensor.solarcharger_tesla_custom_tesla23m3_instance_count
+    name: Instance count
+  - entity: sensor.solarcharger_tesla_custom_tesla23m3_share_allocation
+    name: Share allocation
+  - entity: sensor.solarcharger_tesla_custom_tesla23m3_pause_count
+    name: Pause count
+  - entity: sensor.solarcharger_tesla_custom_tesla23m3_average_pause_duration
+    name: Average pause duration
+  - entity: sensor.solarcharger_tesla_custom_tesla23m3_last_pause_duration
+    name: Last pause duration
+title: Tesla23m3 diagnostic
+```
+
+
+
 ## Automation cannot be triggered
 
 The Tesla triggers and conditions are slow to update unless car is polled often. Polling too often can drain the car battery. So might have to wait up to 15 minutes for the conditions to refresh and the triggers to work. Please see below for a number of possible work-arounds.
