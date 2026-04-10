@@ -427,12 +427,12 @@ title: Charge schedule
 <img width="377" height="322" alt="image" src="https://github.com/user-attachments/assets/a659645b-a5f8-4a34-85f4-3f734423bae8" />
 
 #### Instance count
-1 = Charger is running
-0 = Charger stopped
+1 = Charger is running  
+0 = Charger stopped  
 
 #### Share allocation
-1 = Charger is participating in power allocation
-0 = Charger paused and receives theoretical power allocation
+1 = Charger is participating in power allocation  
+0 = Charger paused and receives theoretical power allocation  
 
 #### Pause count
 The total number of pauses per charge session.  The number is reset at the start of each charge session.
