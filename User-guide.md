@@ -105,7 +105,7 @@ This function is automatically disabled when any of the following conditions are
 - "Fast charge mode" is on.
 - "Calibrate max charge speed" is on.
 - "Min current" is equal to "Max current".
-- Charge schedule has charge end time set.
+- Charge schedule has charge end time set and requires immediate start.
 
 #### Presence trigger
 Enable or disable the use of ping ICMP entity to detect presence of device and update HA with latest data.  Device presence sensor must be defined in local device settings (cog wheel). See [setup instructions](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-update-ha-to-get-latest-status).
