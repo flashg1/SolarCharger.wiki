@@ -432,7 +432,7 @@ title: Charge schedule
 
 #### Share allocation
 1 = Charger is participating in power allocation  
-0 = Charger paused and receives theoretical power allocation  
+0 = Charger paused and receives theoretical power allocation only  
 
 #### Pause count
 The total number of pauses per charge session.  The number is reset at the start of each charge session.
