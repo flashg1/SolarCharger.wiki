@@ -17,6 +17,12 @@ Set "Wait update HA" to 25 seconds if using "Tesla BLE MQTT" device.
 ## Tesla BLE MQTT device missing "Force update charge" button
 Please enable the hidden entity in device diagnostic section. It is more efficient to use "Force update charge" instead of "Force update all".  [Reference](https://github.com/tesla-local-control/tesla_ble_mqtt_docker/tree/main?tab=readme-ov-file#note-regarding-polling--reading-of-state)
 
+## PedroKTFC's ESPHome Tesla BLE plug-in trigger is not working
+Please use esphome-tesla-ble v2026.2.1 or above, and then enable following hidden sensor,
+```
+sensor.[name]_charge_port_latch_state
+```
+
 ## How to change Tesla Fleet API update frequency?
 Please try turning on the "Poll charger update" switch.
 
