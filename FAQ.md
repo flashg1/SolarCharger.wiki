@@ -14,6 +14,9 @@ See [note](https://github.com/pkuehnel/TeslaSolarCharger#install-and-setup-ble-a
 ## Charger not ready when using "Tesla BLE MQTT" device
 Set "Wait update HA" to 25 seconds if using "Tesla BLE MQTT" device.
 
+## Tesla BLE MQTT device missing "Force update charge" button
+Enable the hidden entity in device diagnostic section. [Reference](https://github.com/tesla-local-control/tesla_ble_mqtt_docker/tree/main?tab=readme-ov-file#note-regarding-polling--reading-of-state)
+
 ## How to change Tesla Fleet API update frequency?
 Please try turning on the "Poll charger update" switch.
 
