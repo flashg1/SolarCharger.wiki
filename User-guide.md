@@ -434,7 +434,7 @@ title: Charge schedule
 Share allocation is only relevant when instance count is 1.
 
 1 = Charger is participating in power allocation.  
-0 = Charger paused and receives theoretical power allocation as if it is participating in power allocation when in fact its share has already been distributed among non-paused chargers.  
+0 = Charger paused and receives theoretical power allocation as if it is participating in real power allocation, when in fact its share has already been distributed among non-paused chargers. The theoretical power allocation is used by the charger to determine if there is enough power to meet minimum current requirement should it exit the paused state.
 
 #### Pause count
 The total number of pauses per charge session.  The number is reset at the start of each charge session.
