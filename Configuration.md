@@ -159,14 +159,6 @@ Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select you
 * If there are no red boxes but boxes showing entities from incorrect integration, see [this](https://github.com/flashg1/SolarCharger/wiki/FAQ#should-i-install-tesla-fleet-tessie-and-teslemetry-all-at-once-on-the-same-ha-instance).
 
 
-## PedroKTFC's ESPHome Tesla BLE plug-in trigger is not working
-
-Please use esphome-tesla-ble v2026.2.1 or above, and then enable following hidden sensor,
-```
-sensor.[name]_charge_port_latch_state
-```
-
-
 ## Default waiting times after specific action
 
 <img width="327" height="391" alt="image" src="https://github.com/user-attachments/assets/3bffbcfa-33cf-48d5-b1a1-1d73666a4ac4" />
