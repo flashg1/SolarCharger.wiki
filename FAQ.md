@@ -14,11 +14,11 @@ installation [note](https://shankarkumarasamy.blog/2024/01/28/tesla-developer-ap
 Similar suggestion from this [thread](https://github.com/flashg1/TeslaSolarCharger/issues/22#issuecomment-2475996057).
 See [note](https://github.com/pkuehnel/TeslaSolarCharger#install-and-setup-ble-api) from pkuehnel on Bluetooth device placement.  Try [SolarCharger](https://github.com/flashg1/SolarCharger), select Tesla BLE device.
 
-## Charger not ready when using "Tesla BLE MQTT" device
-Set "Wait update HA" to 25 seconds if using "Tesla BLE MQTT" device.
-
 ## Tesla BLE MQTT device missing "Force update charge" button
 Please enable the hidden entity in device diagnostic section. It is more efficient to use "Force update charge" instead of "Force update all".  [Reference](https://github.com/tesla-local-control/tesla_ble_mqtt_docker/tree/main?tab=readme-ov-file#note-regarding-polling--reading-of-state)
+
+## Charger not ready when using "Tesla BLE MQTT" device
+Set "Wait update HA" to 25 seconds if using "Tesla BLE MQTT" device.
 
 # ESPHome Tesla BLE
 
