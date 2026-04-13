@@ -1,6 +1,6 @@
-## GUI display examples
+# GUI display examples
 
-### Tesla style power card
+## Tesla style power card
 
 https://github.com/reptilex/tesla-style-solar-power-card
 
@@ -34,32 +34,32 @@ generation_entity: sensor.solar_power_production
 generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
 ```
 
-### Charge control
+## Charge control
 
 <img width="495" height="450" alt="image" src="https://github.com/user-attachments/assets/ffbb6181-832b-4811-a207-c49b92900554" />
 
-#### Charge
+### Charge
 Switch on to start charging, or switch off to stop charging.
 
-#### Run state
+### Run state
 Possible run states are: Initialising, Charging, Paused, Ending, Ended
 
-#### Fast charge mode
+### Fast charge mode
 Charge at max current.  Default is to charge using surplus solar electricity.
 
-#### Next charge time
+### Next charge time
 This is used internally by SolarCharger to set the next charge session start time to achieve just-in-time SOC set by the charge limit and end time. It is used in conjunction with "Schedule charge" to schedule time for next charge session. See [weekly charge schedule](https://github.com/flashg1/SolarCharger/wiki/User-guide#charge-limit-7-days-schedule).
 
-#### Power allocation weight
+### Power allocation weight
 Used to calculate allocated power.  Power allocation weight is used when there are more than one charger and need to allocate power to each charger according to the weight.  Value must be 1 or greater in order for device to participate in power allocation.  Set value to 0 to disable allocation for device.  See [allocated power](https://github.com/flashg1/SolarCharger/wiki/User-guide#allocated-power) for formula.
 
-#### Allocated power
+### Allocated power
 Portion of surplus power allocated to charger at moment in time.
 ```
 Allocated power = Net power * (Allocation weight / Total weight)
 ```
 
-#### Consumed power
+### Consumed power
 Power consumed by charger.
 
 ```
@@ -83,20 +83,20 @@ title: Tesla23m3 control
 show_header_toggle: false
 ```
 
-### Charge config
+## Charge config
 
 <img width="493" height="736" alt="image" src="https://github.com/user-attachments/assets/da91c518-91a7-4864-8e58-3bb7daccf299" />
 
-#### Max current
+### Max current
 Set the charger max current if available.
 
-#### Min current
+### Min current
 Set the charger minimum current. The charge current will not fall below this value. Entity can be overridden in Settings (cog wheel), please see [example](https://github.com/flashg1/SolarCharger/wiki/Configuration#to-charge-at-maximum-current-between-specific-times).
 
-#### Min workable current
+### Min workable current
 Specify charger minimum workable current in Ampere. If available current falls below the charger minimum workable current, the charge current will be set to 0A. OCPP charger may require the minimum workable current to be set to 6A.
 
-#### Power monitor duration
+### Power monitor duration
 Uses 10-minute moving average to determine whether or not to pause charging when available current is below minimum workable current, or resume charging when available current is 10% above minimum workable current. Charger is switched off when in paused state.  Default is 10 minutes.  Set 0 minutes to disable this function.
 
 This function requires "Min workable current" to be set to a value other than zero.
@@ -107,28 +107,28 @@ This function is automatically disabled when any of the following conditions are
 - "Min current" is equal to "Max current".
 - Charge schedule has charge end time set and requires immediate start.
 
-#### Presence trigger
+### Presence trigger
 Enable or disable the use of ping ICMP entity to detect presence of device and update HA with latest data.  Device presence sensor must be defined in local device settings (cog wheel). See [setup instructions](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-update-ha-to-get-latest-status).
 
-#### Plugin trigger
+### Plugin trigger
 Enable or disable the act of plugging in the charger to trigger start of charge session.
 
-#### Sun trigger
+### Sun trigger
 Enable or disable the use of sunrise start elevation to trigger start of charge session, and sunset end elevation trigger to stop the session. If disabled, SolarCharger will run irrespective of time of day once started until charge limit is reached. The start and end elevations are defined in global defaults.
 
-#### Schedule charge
+### Schedule charge
 Enable or disable the use of weekly schedule and charge limit settings.  This is used in conjunction with "Plug-in trigger" and "Sun trigger" to set charge limit and schedule charge according to weekly schedule.  If disabled, the charger will use existing charge limit already set for the device, and charges from solar only unless "Fast charger mode" is set.  See [weekly charge schedule](https://github.com/flashg1/SolarCharger/wiki/User-guide#charge-limit-7-days-schedule).
 
-#### Reduce charge limit difference
+### Reduce charge limit difference
 Look ahead to reduce charge limit difference between days.  Automatically charge more today if today has no charge end time and next 3 days have much higher charge limit.  See [Daily car charge limit settings](https://github.com/flashg1/SolarCharger/wiki/Configuration#daily-car-charge-limit-settings).
 
-#### Poll charger update
+### Poll charger update
 Enable this if third-party charger integration requires polling for updates and does not provide a polling button.
 
-#### Max charge speed
+### Max charge speed
 This is used to calculate the time required to charge the device for just-in-time charge scheduling.
 
-#### Calibrate max charge speed
+### Calibrate max charge speed
 Charges at max current until there is a 4% increase in current state of charge (SOC).  The collected data will be used to set the max charge speed (%/hour).  Note that SOC sensor entity must be defined and its starting value must be less than 92% in order for this function to work.
 
 ```
@@ -162,15 +162,15 @@ title: Tesla23m3 config
 show_header_toggle: false
 ```
 
-### OCPP specific config
+## OCPP specific config
 
-#### Charge profile ID (default=1)
+### Charge profile ID (default=1)
 Set the profile ID used to set the charge current.  Default is 1.  If the charger fails to set the charge current, you might consider using a different charge profile ID or changing the stack level.  You might also consider clearing all existing charge profiles in the charger provided it is possible for you to recreate those profiles in case you need them again.
 
-#### Charge profile stack level (default=0)
+### Charge profile stack level (default=0)
 Set the stack level (priority) of the charge profile in case it is required to work with existing charge profiles.  Set to -1 to use the maximum stack level (highest priority).
 
-### Charge limit 7 days schedule
+## Charge limit 7 days schedule
 The charge limit and end time combination define the time the car needs to be ready with the specified SOC. To use this function, please enable "Schedule charge".  Note that SOC sensor is required to estimate the charge start time if charge end time is set.
 
 If charge end time is set to a value other than midnight, SolarCharger will try to achieve SOC set by the charge limit using surplus solar first unless there is not enough time, in which case it will charge at maximum current to reach charge limit. Max charge speed must have been [calibrated](https://github.com/flashg1/SolarCharger/wiki/User-guide#calibrate-max-charge-speed) in order for this to work.
@@ -422,27 +422,27 @@ title: Charge schedule
 ```
 
 
-### Diagnostic
+## Diagnostic
 
 <img width="377" height="322" alt="image" src="https://github.com/user-attachments/assets/a659645b-a5f8-4a34-85f4-3f734423bae8" />
 
-#### Instance count
+### Instance count
 1 = Charger is running.  
 0 = Charger stopped.  
 
-#### Share allocation
+### Share allocation
 Share allocation is only relevant when instance count is 1.
 
 1 = Charger is participating in power allocation.  
 0 = Charger paused and receives theoretical power allocation as if it is participating in real power allocation, when in fact its share has already been distributed among non-paused chargers. The theoretical power allocation is used by the charger to determine if there is enough power to meet minimum current requirement should it exit the paused state.
 
-#### Pause count
+### Pause count
 The total number of pauses per charge session.  The number is reset at the start of each charge session.
 
-#### Average pause duration
+### Average pause duration
 Average pause duration per charge session.  The number is reset at the start of each charge session.
 
-#### Last pause duration
+### Last pause duration
 Last pause duration.  The number is reset at the start of each charge session.
 
 ```
@@ -463,7 +463,7 @@ title: Tesla23m3 diagnostic
 
 
 
-## Automation cannot be triggered
+# Automation cannot be triggered
 
 The Tesla triggers and conditions are slow to update unless car is polled often. Polling too often can drain the car battery. So might have to wait up to 15 minutes for the conditions to refresh and the triggers to work. Please see below for a number of possible work-arounds.
 
@@ -475,7 +475,7 @@ Possible work-arounds:
 Please see [this](https://github.com/alandtse/tesla/wiki/Polling-policy) for more info.
 
 
-## Use "Ping" to detect car and update HA to get latest status
+# Use "Ping" to detect car and update HA to get latest status
 Install the "Ping (ICMP)" integration, and then configure it to ping the static IP address of your car.  Don't use the car host name since HA can take up to 10 minutes to resolve the host name.  Assign the ping entity to "Device presence sensor (Ping ICMP)" in local device settings (cog wheel), and turn on "Presence trigger" in local device config.  The first ping response will wake up car and force update HA on latest status.  Car will respond to ping as long as car is awake.  It will only retry 15 times to update HA to see if the charger is connected or switched on, sleeping 60 seconds before each retry.
 
 The following automation is no longer required and is here for your information only.  It has been replaced by the "Presence trigger".
