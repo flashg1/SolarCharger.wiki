@@ -1,9 +1,12 @@
+# General
 
 ## Which inverter brand and charger API you are using with SolarCharger?
 To help the community, please let people know your [inverter brand](https://github.com/flashg1/SolarCharger/discussions/9) and [charger API](https://github.com/flashg1/SolarCharger/discussions/8) you got working with SolarCharger.
 
 ## Interesting discussion from PVi1 on 3 phase charger voltage
 See this [thread](https://github.com/flashg1/TeslaSolarCharger/issues/18).
+
+# Tesla BLE MQTT
 
 ## How to work-around limits with number of Tesla API calls?
 Use Bluetooth Low Energy (BLE) device for local control of Tesla without cloud. See [tesla-local-control/tesla_ble_mqtt_docker](https://github.com/tesla-local-control/tesla_ble_mqtt_docker)
@@ -17,11 +20,15 @@ Set "Wait update HA" to 25 seconds if using "Tesla BLE MQTT" device.
 ## Tesla BLE MQTT device missing "Force update charge" button
 Please enable the hidden entity in device diagnostic section. It is more efficient to use "Force update charge" instead of "Force update all".  [Reference](https://github.com/tesla-local-control/tesla_ble_mqtt_docker/tree/main?tab=readme-ov-file#note-regarding-polling--reading-of-state)
 
+# ESPHome Tesla BLE
+
 ## PedroKTFC's ESPHome Tesla BLE plug-in trigger is not working
 Please use esphome-tesla-ble v2026.2.1 or above, and then enable following hidden sensor,
 ```
 sensor.[name]_charge_port_latch_state
 ```
+
+# Tesla Fleet
 
 ## How to change Tesla Fleet API update frequency?
 Please try turning on the "Poll charger update" switch.
@@ -31,14 +38,21 @@ See [vehicle sleep](https://www.home-assistant.io/integrations/tesla_fleet/#vehi
 ## Should I install Tesla Fleet, Tessie and Teslemetry all at once on the same HA instance?
 No. Choose only one of them because they create entities with the same names, ie. *,  *_2, *_3.  Please delete all these integrations and then reinstall only one of them.
 
-## How to change Enphase update frequency?
-See [this](https://www.home-assistant.io/integrations/enphase_envoy#data-polling-interval).
-
-## How to adjust current if using OCPP charger?
-Please read [this](https://github.com/lbbrhzn/ocpp/wiki/Charge_automation).
+# Tesla general
 
 ## What are valid values for Tesla car charge limit?
 Between 50% and 100% inclusive.
 
 ## Tesla 12V battery
 See [here](https://tesla-info.com/blog/tesla-flat-battery.php).
+
+# OCPP
+
+## How to adjust current if using OCPP charger?
+Please read [this](https://github.com/lbbrhzn/ocpp/wiki/Charge_automation).
+
+# Enphase
+
+## How to change Enphase update frequency?
+See [this](https://www.home-assistant.io/integrations/enphase_envoy#data-polling-interval).
+
