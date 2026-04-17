@@ -26,10 +26,6 @@ Settings > Devices & services > SolarCharger > Settings (cog wheel) > select you
 See [example](https://github.com/flashg1/SolarCharger/wiki/Configuration#to-charge-at-maximum-current-between-specific-times).
 
 
-## HA Tessie integration
-HA [Tessie](https://www.home-assistant.io/integrations/tessie) and [Tesla Fleet](https://www.home-assistant.io/integrations/tesla_fleet/) APIs seemed to be using the same entity names.  See this [discussion](https://github.com/flashg1/evSolarCharger/discussions/12) for more info.
-
-
 ## Plug in your own custom API return codes!
 If you select "Add custom device" to create a custom charger, you can program your own API return codes for the connect trigger states, connected states and charging states supported by your EV or charger specific API.
 
