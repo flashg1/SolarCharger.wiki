@@ -36,7 +36,7 @@ Please try turning on the "Poll charger update" switch.
 See [vehicle sleep](https://www.home-assistant.io/integrations/tesla_fleet/#vehicle-sleep) for [polling](https://www.home-assistant.io/common-tasks/general/#defining-a-custom-polling-interval) and [cost](https://alerts.home-assistant.io/alerts/tesla_fleet/).  See [suggestion](https://github.com/flashg1/SolarCharger/wiki/Configuration#tesla-fleet-api-charging-status-not-up-to-date).
 
 ## Should I install Tesla Fleet, Tessie and Teslemetry all at once on the same HA instance?
-No. Choose only one of them because they create entities with the same names, ie. *,  *_2, *_3.  Please delete all these integrations and then reinstall only one of them.
+No. Choose only one of them because they create entities with the same names, ie. *,  *_2, *_3.  Please delete all these integrations and then reinstall only one of them.  See this [discussion](https://github.com/flashg1/evSolarCharger/discussions/12) for more info.
 
 # Tesla general
 
