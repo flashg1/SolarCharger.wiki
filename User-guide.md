@@ -108,10 +108,10 @@ This function is automatically disabled when any of the following conditions are
 - Charge schedule has charge end time set and requires immediate start.
 
 ### Device presence sensor
-Select the ping ICMP entity for detecting presence of device.
+Select the ping ICMP entity for detecting presence of device.  Please see [setup instructions](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-update-ha-to-get-latest-status) and [this](https://github.com/flashg1/SolarCharger/issues/19) for other possible entities that can be used.
 
 ### Presence trigger
-Enable or disable the use of ping ICMP entity to detect presence of device and update HA with latest data.  Device presence sensor must have been defined before enabling this trigger. See [setup instructions](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-update-ha-to-get-latest-status).
+Enable or disable the use of ping ICMP entity to detect presence of device and update HA with latest data.  Device presence sensor must have been defined before enabling this trigger.
 
 ### Plugin trigger
 Enable or disable the act of plugging in the charger to trigger start of charge session.
