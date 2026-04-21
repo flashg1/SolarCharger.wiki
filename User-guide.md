@@ -54,7 +54,8 @@ This is used internally by SolarCharger to set the next charge session start tim
 Highest charge priority = 0  
 Lowest charge priority = 100  
 Default = 5  
-Priority defines the order in which devices are charged, and can be any integer between 0 and 100.  Devices with highest priority will charge first until completion.  Devices with the same priority will be allocated power according to their power allocation weight.
+
+Priority defines the order in which devices are charged, and can be any integer between 0 and 100.  Devices with highest priority will charge first until completion, followed by devices in the next priority level, and so on.  Devices with the same priority will be allocated power according to their power allocation weight.
 
 ### Power allocation weight
 Used to calculate allocated power.  Power allocation weight is used when there are more than one charger and need to allocate power to each charger according to the weight.  Value must be 1 or greater in order for device to participate in power allocation.  Set value to 0 to disable allocation for device.  See [allocated power](https://github.com/flashg1/SolarCharger/wiki/User-guide#allocated-power) for formula.
