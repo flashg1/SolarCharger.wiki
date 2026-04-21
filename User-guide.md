@@ -193,6 +193,8 @@ Set charge end time to midnight (ie. 12:00:00 AM) to disable scheduling for the 
 
 Note that your HA login profile has configuration for time format, ie. either 24 or 12 hour time format.
 
+### Charge schedule
+
 <img width="494" height="609" alt="image" src="https://github.com/user-attachments/assets/80d56104-1946-4b95-b639-83ffea8ae0cf" />
 
 Removed left margins for icon and name in order to fit time into 2-column Grid card. 
