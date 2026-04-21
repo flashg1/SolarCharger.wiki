@@ -435,6 +435,30 @@ columns: 2
 title: Charge schedule
 ```
 
+### Default charge limits
+
+<img width="400" height="526" alt="image" src="https://github.com/user-attachments/assets/7444f8e8-e50f-41bf-8212-0fdcd2189db1" />
+
+```
+type: entities
+entities:
+  - entity: number.solarcharger_global_defaults_default_charge_limit_monday
+    name: Monday default charge limit
+  - entity: number.solarcharger_global_defaults_default_charge_limit_tuesday
+    name: Tuesday default charge limit
+  - entity: number.solarcharger_global_defaults_default_charge_limit_wednesday
+    name: Wednesday default charge limit
+  - entity: number.solarcharger_global_defaults_default_charge_limit_thursday
+    name: Thursday default charge limit
+  - entity: number.solarcharger_global_defaults_default_charge_limit_friday
+    name: Friday default charge limit
+  - entity: number.solarcharger_global_defaults_default_charge_limit_saturday
+    name: Saturday default charge limit
+  - entity: number.solarcharger_global_defaults_default_charge_limit_sunday
+    name: Sunday default charge limit
+title: Default charge limits
+```
+
 
 ## Diagnostic
 
