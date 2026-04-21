@@ -36,7 +36,7 @@ generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
 
 ## Charge control
 
-<img width="495" height="450" alt="image" src="https://github.com/user-attachments/assets/ffbb6181-832b-4811-a207-c49b92900554" />
+<img width="400" height="520" alt="image" src="https://github.com/user-attachments/assets/b9522a67-0bc8-440f-96e7-98856973a9f8" />
 
 ### Charge
 Switch on to start charging, or switch off to stop charging.
@@ -49,6 +49,12 @@ Charge at max current.  Default is to charge using surplus solar electricity.
 
 ### Next charge time
 This is used internally by SolarCharger to set the next charge session start time to achieve just-in-time SOC set by the charge limit and end time. It is used in conjunction with "Schedule charge" to schedule time for next charge session. See [weekly charge schedule](https://github.com/flashg1/SolarCharger/wiki/User-guide#charge-limit-7-days-schedule).
+
+### Priority
+Highest charge priority = 0  
+Lowest charge priority = 100  
+Default = 5  
+Priority defines the order in which devices are charged, and can be any integer between 0 and 100.  Devices with highest priority will charge first until completion.  Devices with the same priority will be allocated power according to their power allocation weight.
 
 ### Power allocation weight
 Used to calculate allocated power.  Power allocation weight is used when there are more than one charger and need to allocate power to each charger according to the weight.  Value must be 1 or greater in order for device to participate in power allocation.  Set value to 0 to disable allocation for device.  See [allocated power](https://github.com/flashg1/SolarCharger/wiki/User-guide#allocated-power) for formula.
@@ -73,6 +79,8 @@ entities:
     name: Fast charge mode
   - entity: datetime.solarcharger_tesla_custom_tesla23m3_next_charge_time
     name: Next charge time
+  - entity: number.solarcharger_tesla_custom_tesla23m3_charger_priority
+    name: Priority
   - entity: number.solarcharger_tesla_custom_tesla23m3_charger_power_allocation_weight
     name: Power allocation weight
   - entity: sensor.solarcharger_tesla_custom_tesla23m3_charger_allocated_power
