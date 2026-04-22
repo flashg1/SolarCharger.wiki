@@ -55,6 +55,8 @@ Highest charge priority = 0
 Lowest charge priority = 100  
 Default = 5  
 
+Priority defines the order in which power is allocated to the devices. Power is allocated to devices in the order of highest priority to lowest priority. Deallocation to free up power occurs in reverse order, ie. from lowest priority to highest priority.  Devices with the same priority will be allocated power according to their power allocation weight.
+
 Priority defines the order in which devices are charged, and can be any integer between 0 and 100.  Devices with highest priority will charge first until completion, followed by devices in the next priority level, and so on.  Devices with the same priority will be allocated power according to their power allocation weight.
 
 ### Power allocation weight
