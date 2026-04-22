@@ -483,7 +483,7 @@ The total number of pauses per charge session.  The number is reset at the start
 Average pause duration per charge session.  The number is reset at the start of each charge session.
 
 ### Last pause duration
-Last pause duration.  The number is reset at the start of each charge session.
+Shows running pause duration.  The number is reset at the start of each charge session.
 
 ```
 type: entities
