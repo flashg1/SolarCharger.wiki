@@ -443,7 +443,11 @@ title: Charge schedule
 
 ### Default charge limits
 
+The default charge limit values are set here, ie.
+
 Settings > Devices & services > SolarCharger > Global defaults > Configuration section
+
+Press the "Reset charge limit and time" button to apply the defaults when required.
 
 <img width="400" height="526" alt="image" src="https://github.com/user-attachments/assets/7444f8e8-e50f-41bf-8212-0fdcd2189db1" />
 
