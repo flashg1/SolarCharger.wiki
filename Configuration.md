@@ -57,11 +57,7 @@ Starting 1/July/2026 for households with smart meters in NSW and South East Quee
 
 
 ## How to change daily charge limit defaults?
-Settings > Devices & services > SolarCharger > Global defaults > Configuration section > Monday default charge limit, etc.
-
-See [default charge limits](https://github.com/flashg1/SolarCharger/wiki/User-guide#default-charge-limits) in user guide.
-
-Press the "Reset charge limit and time" button to apply the defaults when required.
+Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-guide#default-charge-limits).
 
 
 ## Daily car charge limit settings
