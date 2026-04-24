@@ -57,7 +57,7 @@ Starting 1/July/2026 for households with smart meters in NSW and South East Quee
 
 
 ## How to change daily charge limit defaults?
-Settings > Devices & services > SolarCharger > Settings (cog wheel) > Global defaults > Monday charge limit default ... > Submit
+Settings > Devices & services > SolarCharger > Global defaults > Configuration section > Monday charge limit default, etc
 
 Press the "Reset charge limit and time" button to apply the defaults when required.
 
