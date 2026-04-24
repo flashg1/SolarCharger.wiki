@@ -447,7 +447,7 @@ title: Charge schedule
 
 The default charge limit values are set here, ie.
 
-Settings > Devices & services > SolarCharger > Global defaults > Configuration section
+Settings > Devices & services > SolarCharger > Global defaults > Configuration section > Monday default charge limit, etc.
 
 Press the "Reset charge limit and time" button to apply the defaults when required.
 
