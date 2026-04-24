@@ -199,9 +199,11 @@ Note that your HA login profile has configuration for time format, ie. either 24
 
 <img width="494" height="609" alt="image" src="https://github.com/user-attachments/assets/80d56104-1946-4b95-b639-83ffea8ae0cf" />
 
-Press the reset charge limit and time button above to reset to default values.  Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-guide#default-charge-limits) on how to set the default charge limit values.
+Press the "Reset charge limit and time" button to apply the defaults when required.  
 
-Removed left margins for icon and name in order to fit time into 2-column Grid card. 
+Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-guide#default-charge-limits) on how to set the default charge limit values.
+
+In order to display the card properly, removed left margins for icon and name in order to fit time into 2-column Grid card, ie. 
 
 ```
 square: false
