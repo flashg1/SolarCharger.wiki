@@ -105,7 +105,7 @@ mode: single
 
 ## Charge mutiple EVs at the same time based on power allocation weighting for each car
 
-Set the [priority](https://github.com/flashg1/SolarCharger/wiki/User-guide#priority) and [power allocation weight](https://github.com/flashg1/SolarCharger/wiki/User-guide#power-allocation-weight) for each device.  Power is allocated according to the priority and weight.  The default priority is 5, and default weight is 1.
+Set the [priority](https://github.com/flashg1/SolarCharger/wiki/User-guide#priority) and [power allocation weight](https://github.com/flashg1/SolarCharger/wiki/User-guide#power-allocation-weight) for each device.  Power is allocated according to the priority and weight.
 
 
 ## How to delete and re-add the SolarCharger integration?
