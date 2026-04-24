@@ -199,7 +199,7 @@ Note that your HA login profile has configuration for time format, ie. either 24
 
 <img width="494" height="609" alt="image" src="https://github.com/user-attachments/assets/80d56104-1946-4b95-b639-83ffea8ae0cf" />
 
-Press the "Reset charge limit and time" button to apply the defaults when required.  
+Press the "Reset charge limit and time" button to reset to default values when required.  
 
 Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-guide#default-charge-limits) on how to set the default charge limit values.
 
