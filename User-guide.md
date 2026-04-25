@@ -99,7 +99,7 @@ Settings > Devices & services > SolarCharger > Your charger > Configuration sect
 <img width="411" height="799" alt="image" src="https://github.com/user-attachments/assets/a4ad2321-c79e-45e0-81a1-181d6747a624" />
 
 ### Max current
-Set the charger max current if available.
+Set the charger max current.
 
 ### Min current
 Set the charger minimum current. The charge current will not fall below this value. Entity can be overridden in Settings (cog wheel), please see [example](https://github.com/flashg1/SolarCharger/wiki/Configuration#to-charge-at-maximum-current-between-specific-times).
