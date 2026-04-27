@@ -46,10 +46,17 @@ Between 50% and 100% inclusive.
 ## Tesla 12V battery
 See [here](https://tesla-info.com/blog/tesla-flat-battery.php).
 
+
 # OCPP
 
 ## How to adjust current if using OCPP charger?
 Please read [this](https://github.com/lbbrhzn/ocpp/wiki/Charge_automation).
+
+## Working with multiple OCPP chargers
+Should only use single instance of OCPP central server to manage all charger instances (see screenshot). Otherwise OCPP will only send change current commands to the last created charger instance if using 2 central servers or more.
+
+<img width="554" height="551" alt="image" src="https://github.com/user-attachments/assets/3687fbf2-6026-477e-9bdd-ae83bfae212b" />
+
 
 # Enphase
 
