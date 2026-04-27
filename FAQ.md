@@ -53,7 +53,7 @@ See [here](https://tesla-info.com/blog/tesla-flat-battery.php).
 Please read [this](https://github.com/lbbrhzn/ocpp/wiki/Charge_automation).
 
 ## Working with multiple OCPP chargers
-Should only use single instance of OCPP central server to manage all charger instances (see screenshot). Otherwise OCPP will only send change current commands to the last created charger instance if using 2 central servers or more.
+Easiest way is to use single instance of OCPP central server to manage all charger instances (see screenshot). If using one instance of central server for each charger, most likely will need separate key files for each instance of central server, otherwise OCPP will only send change current commands to the last created charger instance.
 
 <img width="554" height="551" alt="image" src="https://github.com/user-attachments/assets/3687fbf2-6026-477e-9bdd-ae83bfae212b" />
 
