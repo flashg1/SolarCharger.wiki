@@ -118,7 +118,7 @@ This function is automatically disabled when any of the following conditions are
 - "Min current" is equal to "Max current".
 - Charge schedule has charge end time set, and needs to charge at max current to achieve the required SOC at charge end time.
 
-Note that value is only read once at the start of a charge session.  If setting value during a charge session, restart charge for the new value to take effect.
+Note that value is only read once at the start of a charge session.  If setting value during a charge session, stop and restart charge for the new value to take effect.
 
 ### Device presence sensor
 Select the ping ICMP entity for detecting presence of device.  Please see [setup instructions](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-update-ha-to-get-latest-status) and [this](https://github.com/flashg1/SolarCharger/issues/19) for other possible entities that can be used.
