@@ -23,6 +23,10 @@ Device class: Voltage
 State class: Measurement
 ```
 
+Once created, override the "Charger effective voltage" entity in your charger, ie.
+
+Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your charger > Override "Charger effective voltage" with template sensor > Submit
+
 See [note](https://github.com/flashg1/evSolarCharger/discussions/11#discussioncomment-12910041) from @andrut1291 for 3-phase detection using Tesla Fleet API hidden entity "binary_sensor.charger_has_multiple_phases".  And also this [discussion](https://github.com/flashg1/evSolarCharger/discussions/14).
 
 
