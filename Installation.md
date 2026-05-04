@@ -10,13 +10,20 @@
 The following configs are required as a minimum after installation.
 
 Global defaults
-* Current update period
-* Effective voltage
 
 <img width="405" height="253" alt="image" src="https://github.com/user-attachments/assets/51acc492-7a78-4afe-8f35-908601fa6ded" />
 
+### Current update period
+This defines how often to update the charge current.  The default is every 60 seconds.
+
+### Effective voltage
+This defines the charger effective voltage.
+
+
 Local device
-* Max current
 
 <img width="408" height="381" alt="image" src="https://github.com/user-attachments/assets/329e185f-9ccf-4f9a-9e9e-31022c084d81" />
+
+### Max current
+This defines the charger maximum current.
 
