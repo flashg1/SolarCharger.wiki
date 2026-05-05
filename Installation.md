@@ -5,7 +5,7 @@
 2. Turn off the TeslaSolarCharger/evSolarCharger Blueprint.
 
 
-## What configs required after installation
+## What configs are required after installation?
 
 The following configs are required as a minimum after installation.
 
