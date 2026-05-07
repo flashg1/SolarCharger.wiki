@@ -39,3 +39,4 @@ This defines the charger effective voltage.
 This defines the charger maximum current.
 
 #### Max charge speed
+Please see [user guide](https://github.com/flashg1/SolarCharger/wiki/User-guide#max-charge-speed) for description.
