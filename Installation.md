@@ -23,18 +23,18 @@ This defines how often to adjust the charge current, **and hence how often the c
 
 The following configs are required as a minimum after installation.
 
-Global defaults
+###Global defaults
 
 <img width="413" height="200" alt="image" src="https://github.com/user-attachments/assets/4ceae126-bc98-42a3-9d72-02fd713982e8" />
 
-### Effective voltage
+#### Effective voltage
 This defines the charger effective voltage.
 
 
-Local device
+###Local device
 
 <img width="408" height="381" alt="image" src="https://github.com/user-attachments/assets/329e185f-9ccf-4f9a-9e9e-31022c084d81" />
 
-### Max current
+#### Max current
 This defines the charger maximum current.
 
