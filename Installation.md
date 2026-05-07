@@ -7,7 +7,7 @@
 
 ## SolarCharger initial configuration
 
-<img width="436" height="614" alt="image" src="https://github.com/user-attachments/assets/927e94b1-4f2d-4685-8dc1-f9766c3f2dab" />
+<img width="699" height="817" alt="image" src="https://github.com/user-attachments/assets/fd45084d-757f-48fd-b8f9-61682e2972a4" />
 
 ### Net power sensor
 Sensor that expresses negative value in Watts for power exported to grid, or positive value for power imported from grid. This sensor is the feedback loop for adjusting power consumption.
