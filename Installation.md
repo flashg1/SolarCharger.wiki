@@ -11,7 +11,7 @@ The following configs are required as a minimum after installation.
 
 Global defaults
 
-<img width="405" height="253" alt="image" src="https://github.com/user-attachments/assets/51acc492-7a78-4afe-8f35-908601fa6ded" />
+<img width="413" height="200" alt="image" src="https://github.com/user-attachments/assets/4ceae126-bc98-42a3-9d72-02fd713982e8" />
 
 ### Current update period
 This defines how often to update the charge current.  The default is every 60 seconds.
