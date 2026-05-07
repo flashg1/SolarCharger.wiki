@@ -38,3 +38,4 @@ This defines the charger effective voltage.
 #### Max current
 This defines the charger maximum current.
 
+#### Max charge speed
