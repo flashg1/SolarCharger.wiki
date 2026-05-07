@@ -9,6 +9,9 @@
 
 <img width="618" height="896" alt="image" src="https://github.com/user-attachments/assets/9465c37e-e823-41d7-bf79-a5951dd1f5fe" />
 
+<img width="573" height="787" alt="image" src="https://github.com/user-attachments/assets/944f5dd1-6f61-4b3b-aa71-e9e199059b28" />
+
+
 ### Net power sensor
 Sensor that expresses negative value in Watts for power exported to grid, or positive value for power imported from grid. This sensor is the feedback loop for adjusting power consumption.
 
