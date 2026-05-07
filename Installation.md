@@ -15,7 +15,7 @@ Sensor that expresses negative value in Watts for power exported to grid, or pos
 ### Wait net power update
 Seconds to wait for net power sensor update.  The default is 20 seconds.  The wait net power update interval must be greater than or equal to the net power sensor update interval.
 
-### Current update period
+### Charge current update period
 This defines how often to adjust the charge current, **and hence how often the charger API is polled**.  The default is every 60 seconds.  The charge current update period must be greater than or equal to the wait net power update interval.
 
 
