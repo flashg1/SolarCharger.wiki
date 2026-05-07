@@ -5,6 +5,20 @@
 2. Turn off the TeslaSolarCharger/evSolarCharger Blueprint.
 
 
+## SolarCharger initial configuration
+
+<img width="436" height="614" alt="image" src="https://github.com/user-attachments/assets/927e94b1-4f2d-4685-8dc1-f9766c3f2dab" />
+
+### Net power sensor
+Sensor that expresses negative value in Watts for power exported to grid, or positive value for power imported from grid. This sensor is the feedback loop for adjusting power consumption.
+
+### Wait net power update
+Seconds to wait for net power sensor update.  The default is 20 seconds.  The wait net power update interval must be greater than or equal to the net power sensor update interval.
+
+### Current update period
+This defines how often to update the charge current.  The default is every 60 seconds.  The charge current update period must be greater than or equal to the wait net power update interval.
+
+
 ## What configs are required after installation?
 
 The following configs are required as a minimum after installation.
@@ -12,9 +26,6 @@ The following configs are required as a minimum after installation.
 Global defaults
 
 <img width="413" height="200" alt="image" src="https://github.com/user-attachments/assets/4ceae126-bc98-42a3-9d72-02fd713982e8" />
-
-### Current update period
-This defines how often to update the charge current.  The default is every 60 seconds.
 
 ### Effective voltage
 This defines the charger effective voltage.
