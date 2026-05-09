@@ -135,10 +135,7 @@ Redo any config customisation that you need.
 
 Settings > Devices & services > SolarCharger > 3-dots next to cog wheel > Reconfigure
 
-The wait net power update interval defines the seconds to wait for net power sensor update.
-
-The 
- before adjusting charger current, **and hence how often the charger API is polled**. The waiting period should be greater than or equal to the net power sensor update interval.
+Please see [SolarCharger initial configuration](https://github.com/flashg1/SolarCharger/wiki/Installation#solarcharger-initial-configuration) for more information.
 
 
 ## What if I changed my default charger name?
