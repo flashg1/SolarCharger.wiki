@@ -484,7 +484,7 @@ title: Default charge limits
 
 ## Diagnostic
 
-<img width="377" height="322" alt="image" src="https://github.com/user-attachments/assets/a659645b-a5f8-4a34-85f4-3f734423bae8" />
+<img width="349" height="401" alt="image" src="https://github.com/user-attachments/assets/974c3ae9-9e2a-4ef4-af17-8f0170a51502" />
 
 ### Instance count
 1 = Charger is running.  
@@ -505,6 +505,9 @@ Average pause duration per charge session.  The number is reset at the start of 
 ### Last pause duration
 Shows running pause duration.  The number is reset at the start of each charge session.
 
+### Median net allocated power
+The median of net allocated power.  See [Power monitor duration](https://github.com/flashg1/SolarCharger/wiki/User-guide#power-monitor-duration) for more information.
+
 ```
 type: entities
 entities:
@@ -518,6 +521,8 @@ entities:
     name: Average pause duration
   - entity: sensor.solarcharger_tesla_custom_tesla23m3_last_pause_duration
     name: Last pause duration
+  - entity: sensor.solarcharger_tesla_custom_tesla23m3_median_net_allocated_power
+    name: Median net allocated power
 title: Tesla23m3 diagnostic
 ```
 
