@@ -87,8 +87,10 @@ entities:
     name: Priority
   - entity: number.solarcharger_tesla_custom_tesla23m3_charger_power_allocation_weight
     name: Power allocation weight
-  - entity: sensor.solarcharger_tesla_custom_tesla23m3_charger_allocated_power
-    name: Allocated power
+  - entity: sensor.solarcharger_tesla_custom_tesla23m3_delta_allocated_power
+    name: Delta allocated power
+  - entity: sensor.solarcharger_tesla_custom_tesla23m3_net_allocated_power
+    name: Net allocated power
   - entity: sensor.solarcharger_tesla_custom_tesla23m3_consumed_power
     name: Consumed power
 title: Tesla23m3 control
