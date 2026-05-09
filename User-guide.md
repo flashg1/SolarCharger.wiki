@@ -17,7 +17,7 @@ generation_to_grid_entity: sensor.grid_power_export
 generation_to_house_entity: sensor.solar_power_consumption
 
 # Optional appliance 1: EV
-appliance1_consumption_entity: sensor.tesla23m3_home_charger_power
+appliance1_consumption_entity: sensor.solarcharger_tesla_custom_tesla23m3_consumed_power
 appliance1_extra_entity: sensor.battery
 
 # Optional appliance 2: hot water
