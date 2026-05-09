@@ -36,7 +36,7 @@ generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
 
 ## Charge control
 
-<img width="400" height="520" alt="image" src="https://github.com/user-attachments/assets/b9522a67-0bc8-440f-96e7-98856973a9f8" />
+<img width="422" height="642" alt="image" src="https://github.com/user-attachments/assets/e1cd7b7f-bdda-4207-8b83-4ca4e6c2140e" />
 
 ### Charge
 Switch on to start charging, or switch off to stop charging.
@@ -60,11 +60,14 @@ Priority defines the order in which power is allocated to the devices, and can b
 ### Power allocation weight
 Used to calculate allocated power.  Power allocation weight is used when there are more than one charger and need to allocate power to each charger according to the weight.  Value must be 1 or greater in order for device to participate in power allocation.  Set value to 0 to disable allocation for device.  See [allocated power](https://github.com/flashg1/SolarCharger/wiki/User-guide#allocated-power) for formula.
 
-### Allocated power
+### Delta allocated power
 Portion of surplus power allocated to charger at moment in time.
 ```
-Allocated power = Net power * (Allocation weight / Total weight)
+Delta allocated power = Net power * (Allocation weight / Total weight)
 ```
+
+### Net allocated power
+The charger's cumulative sum of delta allocated power.
 
 ### Consumed power
 Power consumed by charger.
