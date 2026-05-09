@@ -108,11 +108,11 @@ Set the charger minimum current. The charge current will not fall below this val
 Specify charger minimum workable current in Ampere. If available current falls below the charger minimum workable current, the charge current will be set to 0A. OCPP charger may require the minimum workable current to be set to 6A.
 
 ### Power monitor duration
-Power allocations captured during the power monitor duration is used to calculate the median power allocation value, which is used to determine whether or not to pause charging when available current is below minimum workable current, or resume charging when available current is 10% above minimum workable current. Charger is switched off when in paused state.  The default power monitor duration is 10 minutes.  Set 0 minutes to disable this function.
+Power allocations captured during the power monitor duration is used to calculate the median net allocated power value, which is used to determine whether or not to pause charging when available current is below minimum workable current, or resume charging when available current is 10% above minimum workable current. Charger is switched off when in paused state.  The default power monitor duration is 10 minutes.  Set 0 minutes to disable this function.
 
-This function requires "Min workable current" to be set to a value other than zero, and a large sample size for reliable pausing of charger.
+This function requires "Min workable current" to be set to a value other than zero, and a large sample size for reliable pausing/unpausing of charger.
 ```
-Power allocation sample size = Round (Power monitor duration / Wait net power update)
+Net power allocation sample size = Round (Power monitor duration / Wait net power update)
 ```
 
 This function is automatically disabled when any of the following conditions are true.
