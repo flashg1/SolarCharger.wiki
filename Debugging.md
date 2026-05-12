@@ -2,7 +2,7 @@
 Settings > System > Logs > 3-dots > Show full logs
 
 
-## How to debug the automation if something is not right?
+## How to debug the integration if something is not right?
 
 - Check log for errors, ie. Settings > System > Logs > 3-dots > Show full logs
 - Enable debug mode if required, ie. Settings > Devices & services > SolarCharger > 3-dots > Enable debug logging
