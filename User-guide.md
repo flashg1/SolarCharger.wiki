@@ -120,7 +120,7 @@ Power allocations captured during the power monitor duration is used to calculat
 
 This function requires "Min workable current" to be set to a value other than zero, and a large sample size for reliable pausing/unpausing of charger.
 ```
-Net allocated power sample size = Round (Power monitor duration / Wait net power update)
+Net allocated power sample size = Round (Power monitor duration / net power update period)
 ```
 
 This function is automatically disabled when any of the following conditions are true.
