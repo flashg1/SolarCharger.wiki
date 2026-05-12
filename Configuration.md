@@ -131,7 +131,7 @@ Settings > Devices and services > Integration tab > Add integration > Search for
 Redo any config customisation that you need.
 
 
-## How to reconfigure net power and charge current update period?
+## How to reconfigure net power and charger current update period?
 
 Settings > Devices & services > SolarCharger > 3-dots next to cog wheel > Reconfigure
 
