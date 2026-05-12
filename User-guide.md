@@ -523,7 +523,7 @@ Sensor to indicate whether data set is ready for use depending on duration of ca
 The median of net allocated power.  See [Power monitor duration](https://github.com/flashg1/SolarCharger/wiki/User-guide#power-monitor-duration) for more information.
 
 ### Median net allocated power period
-The median of net allocated power update period in seconds, and is equivalent to the net power update period.
+The median of net allocated power update period in seconds, and should be equivalent to the net power update period.
 
 ```
 type: entities
