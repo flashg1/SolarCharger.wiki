@@ -167,6 +167,9 @@ entities:
     name: Min current
   - entity: number.solarcharger_tesla_custom_tesla23m3_charger_min_workable_current
     name: Min workable current
+  - entity: >-
+      number.solarcharger_global_defaults_charger_min_workable_current_exit_pause_percent
+    name: Min workable current exit pause percent
   - entity: number.solarcharger_global_defaults_power_monitor_duration
     name: Power monitor duration
   - entity: select.solarcharger_tesla_custom_tesla23m3_device_presence_sensor
@@ -526,8 +529,15 @@ entities:
     name: Average pause duration
   - entity: sensor.solarcharger_tesla_custom_tesla23m3_last_pause_duration
     name: Last pause duration
+  - entity: sensor.solarcharger_tesla_custom_tesla23m3_net_allocated_power_sample_size
+    name: Net allocated power sample size
+  - entity: sensor.solarcharger_tesla_custom_tesla23m3_net_allocated_power_data_set
+    name: Net allocated power data set
   - entity: sensor.solarcharger_tesla_custom_tesla23m3_median_net_allocated_power
     name: Median net allocated power
+  - entity: >-
+      sensor.solarcharger_tesla_custom_tesla23m3_median_net_allocated_power_period
+    name: Median net allocated power period
 title: Tesla23m3 diagnostic
 ```
 
