@@ -58,7 +58,7 @@ Default = 5
 Priority defines the order in which power is allocated to the devices, and can be any integer between 0 and 100.  Power is allocated to devices in the order of highest priority to lowest priority.  Deallocation to free up power occurs in reverse order, ie. from lowest priority to highest priority.  Devices with the same priority will be allocated power according to their power allocation weight.
 
 ### Power allocation weight
-Used to calculate allocated power.  Power allocation weight is used when there are more than one charger and need to allocate power to each charger according to the weight.  Value must be 1 or greater in order for device to participate in power allocation.  Set value to 0 to disable allocation for device.  See [allocated power](https://github.com/flashg1/SolarCharger/wiki/User-guide#allocated-power) for formula.
+Used to calculate allocated power.  Power allocation weight is used when there are more than one charger and need to allocate power to each charger according to the weight.  Value must be 1 or greater in order for device to participate in power allocation.  Set value to 0 to disable allocation for device.  See [delta allocated power](https://github.com/flashg1/SolarCharger/wiki/User-guide#delta-allocated-power) for formula.
 
 ### Delta allocated power
 Portion of surplus power allocated to charger at moment in time.
