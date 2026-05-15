@@ -517,7 +517,7 @@ Shows running pause duration.  The number is reset at the start of each charge s
 The number of net allocated power updates captured during the "Power monitor duration" window.
 
 ### Net allocated power data set
-Sensor to indicate whether data set is ready for use depending on duration of captured data.  Pause and un-pause charger decisions can only be made when the data set is ready for use.  Once initialised, the data set is considered to be ready if duration of captured data is above 80% of power monitor duration.
+Sensor to indicate whether data set is ready for use depending on duration of captured data.  Pause and un-pause charger decisions can only be made when the data set is ready for use.  Once set ready for the first time, the data set is considered to be ready if duration of captured data is above 80% of power monitor duration.
 
 ### Median net allocated power
 The median of net allocated power.  See [Power monitor duration](https://github.com/flashg1/SolarCharger/wiki/User-guide#power-monitor-duration) for more information.
