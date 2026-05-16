@@ -4,7 +4,7 @@ Hey, your favourite solar charger is now a full-fledged Home Assistant custom in
 
 1. Follow the procedure in the [README](https://github.com/flashg1/SolarCharger?tab=readme-ov-file#installation) to install and configure the custom integration.  Unlike Blueprints, there is no need to create helpers for the custom integration.
 
-2. Turn off the TeslaSolarCharger/evSolarCharger Blueprint.
+2. Turn off the [TeslaSolarCharger](https://github.com/flashg1/TeslaSolarCharger)/[evSolarCharger](https://github.com/flashg1/evSolarCharger) Blueprint.
 
 
 ## SolarCharger initial configuration
