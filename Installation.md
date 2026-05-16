@@ -17,7 +17,7 @@ Sensor that expresses negative value in Watts for power exported to grid, or pos
 ### Charger current update period
 This defines how often to adjust the charge current, **and hence how often the charger API is polled**.  The default is every 60 seconds.  The charger current update period must be greater than or equal to the net power sensor update period.
 
-Please see [this](https://github.com/flashg1/SolarCharger/wiki/User-guide#median-net-allocated-power-period) if you are uncertain about the net power sensor update period.
+Please check the [median net allocated power period](https://github.com/flashg1/SolarCharger/wiki/User-guide#median-net-allocated-power-period) in the diagnostic section if you are uncertain about the net power sensor update period.
 
 
 ## What configs are required after installation?
