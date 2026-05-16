@@ -1,6 +1,6 @@
 ## How to migrate from TeslaSolarCharger/evSolarCharger to SolarCharger?
 
-Hey, your favourite solar charger is now a full-fledged Home Assistant custom integration!  It is much easier to use without the need to create helper entities because the required control entities are automatically created by the integration.  It has finer control of charging behaviour, improved functionality and diagnostics, and a whole lot more ...  Please give it a try!
+Hey, your favourite solar charger is now a full-fledged Home Assistant custom integration!  It is much easier to use without the need to create helper entities because the required control entities are automatically created by the integration.  It has finer control of charge behaviour, improved functionality and diagnostics, and a whole lot more ...  Please give it a try!
 
 1. Follow the procedure in the [README](https://github.com/flashg1/SolarCharger?tab=readme-ov-file#installation) to install and configure the custom integration.  Unlike Blueprints, there is no need to create helpers for the custom integration.
 
