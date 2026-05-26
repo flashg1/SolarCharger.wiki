@@ -36,7 +36,7 @@ generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
 
 ## Charge control
 
-<img width="422" height="642" alt="image" src="https://github.com/user-attachments/assets/e1cd7b7f-bdda-4207-8b83-4ca4e6c2140e" />
+<img width="392" height="884" alt="image" src="https://github.com/user-attachments/assets/47031e52-9fab-4dbb-887f-39e768443fe2" />
 
 ### Charge
 Switch on to start charging, or switch off to stop charging.
