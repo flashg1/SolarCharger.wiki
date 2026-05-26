@@ -36,7 +36,6 @@ generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
 
 ## Charge control
 
-<img width="392" height="884" alt="image" src="https://github.com/user-attachments/assets/47031e52-9fab-4dbb-887f-39e768443fe2" />
 
 ### Charge
 Switch on to start charging, or switch off to stop charging.
@@ -101,7 +100,7 @@ show_header_toggle: false
 
 Settings > Devices & services > SolarCharger > Your charger > Configuration section
 
-<img width="443" height="888" alt="image" src="https://github.com/user-attachments/assets/f9ecf1ee-322c-4530-9d75-50925d286028" />
+<img width="392" height="884" alt="image" src="https://github.com/user-attachments/assets/47031e52-9fab-4dbb-887f-39e768443fe2" />
 
 ### Max current
 Set the charger max current.
