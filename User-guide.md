@@ -166,6 +166,13 @@ This is used to calculate the time required to charge the device for just-in-tim
 ### Calibrate max charge speed
 Charges at max current until there is a 4% increase in current state of charge (SOC).  The collected data will be used to set the max charge speed (%/hour).  Note that SOC sensor entity must be defined and its starting value must be less than 92% in order for this function to work.
 
+### Max consumed energy limit
+Set a limit on energy used to charge the device.  Default is 7kWh.
+
+### End on max consumed energy
+If toggled on, charging will end when energy used reaches the limit set by "Max consumed energy limit".
+
+
 ```
 type: entities
 entities:
