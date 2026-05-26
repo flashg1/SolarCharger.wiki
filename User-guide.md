@@ -101,7 +101,7 @@ show_header_toggle: false
 
 Settings > Devices & services > SolarCharger > Your charger > Configuration section
 
-<img width="411" height="822" alt="image" src="https://github.com/user-attachments/assets/9b8b69ee-172d-4f3a-ad03-392e55024bfc" />
+<img width="443" height="887" alt="image" src="https://github.com/user-attachments/assets/e593cd45-c566-4db5-beb9-dd9f1ad292c9" />
 
 ### Max current
 Set the charger max current.
@@ -112,8 +112,11 @@ Set the charger minimum current. The charge current will not fall below this val
 ### Min workable current
 Specify charger minimum workable current in Ampere. If available current falls below the charger minimum workable current, the charge current will be set to 0A. OCPP charger may require the minimum workable current to be set to 6A.
 
-### Min workable current exit pause percent
-A configurable buffer (extra percentage of minimum workable current) to raise the exit threshold for the pause state. This prevents rapid toggling between charging and paused states in borderline scenarios. The default is extra 10% of "Min workable current", ie. the available current needs to be 10% above the minimum workable current before charger can exit pause state.
+### Min workable current pause threshold
+A configurable buffer as a percentage of minimum workable current to raise or lower the threshold for entering pause state. This prevents rapid toggling between charging and paused states in borderline scenarios. The default is 0% of "Min workable current", ie. the available current needs to be below the minimum workable current for the charger to enter pause state.
+
+### Min workable current resume threshold
+A configurable buffer as a percentage of minimum workable current to raise or lower the threshold for exiting pause state and resume charging. This prevents rapid toggling between charging and paused states in borderline scenarios. The default is +10% of "Min workable current", ie. the available current needs to be 10% above the minimum workable current before charger can exit pause state.
 
 ### Power monitor duration
 Power allocations captured during the power monitor duration is used to calculate the median net allocated power value, which is used to determine whether or not to pause charging when available current is below minimum workable current, or resume charging when available current is 10% above minimum workable current. Charger is switched off when in paused state.  The default power monitor duration is 10 minutes.  Set 0 minutes to disable this function.
