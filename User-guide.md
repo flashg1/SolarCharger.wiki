@@ -73,7 +73,7 @@ The charger's cumulative sum of delta allocated power.
 Power consumed by charger.
 
 ### Consumed energy today
-Shows the estimated energy in kWh used to charge the device today. Value is reset to zero at midnight.
+Shows the estimated energy used to charge the device today. Value is in kWh, and is reset to zero at midnight.
 
 ```
 type: entities
