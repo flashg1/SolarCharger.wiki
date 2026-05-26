@@ -73,7 +73,7 @@ The charger's cumulative sum of delta allocated power.
 Power consumed by charger.
 
 ### Consumed energy today
-Shows energy in kWh used to charge the device today. Value is reset to zero at midnight.
+Shows the estimated energy in kWh used to charge the device today. Value is reset to zero at midnight.
 
 ```
 type: entities
@@ -96,6 +96,8 @@ entities:
     name: Net allocated power
   - entity: sensor.solarcharger_tesla_custom_tesla23m3_consumed_power
     name: Consumed power
+  - entity: sensor.solarcharger_tesla_custom_tesla23m3_consumed_energy_today
+    name: Consumed energy today
 title: Tesla23m3 control
 show_header_toggle: false
 ```
@@ -174,8 +176,11 @@ entities:
   - entity: number.solarcharger_tesla_custom_tesla23m3_charger_min_workable_current
     name: Min workable current
   - entity: >-
-      number.solarcharger_global_defaults_charger_min_workable_current_exit_pause_percent
-    name: Min workable current exit pause percent
+      number.solarcharger_tesla_custom_tesla23m3_charger_min_workable_power_pause_threshold
+    name: Min workable power pause threshold
+  - entity: >-
+      number.solarcharger_tesla_custom_tesla23m3_charger_min_workable_power_resume_threshold
+    name: Min workable power resume threshold
   - entity: number.solarcharger_global_defaults_power_monitor_duration
     name: Power monitor duration
   - entity: select.solarcharger_tesla_custom_tesla23m3_device_presence_sensor
@@ -196,6 +201,10 @@ entities:
     name: Max charge speed
   - entity: switch.solarcharger_tesla_custom_tesla23m3_calibrate_max_charge_speed
     name: Calibrate max charge speed
+  - entity: number.solarcharger_tesla_custom_tesla23m3_max_consumed_energy_limit
+    name: Max consumed energy limit
+  - entity: switch.solarcharger_tesla_custom_tesla23m3_end_on_max_consumed_energy
+    name: End on max consumed energy
 title: Tesla23m3 config
 show_header_toggle: false
 ```
