@@ -160,6 +160,9 @@ Look ahead to reduce charge limit difference between days.  Automatically charge
 ### Poll charger update
 Enable this if third-party charger integration requires polling for updates and does not provide a polling button.
 
+### Pause on start
+Enable this to start charger in paused state to facilitate monitoring of available solar for devices that use a lot of energy when switched on, eg. hot water.
+
 ### Max charge speed
 This is used to calculate the time required to charge the device for just-in-time charge scheduling.
 
