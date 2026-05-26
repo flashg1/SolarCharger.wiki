@@ -170,7 +170,7 @@ Charges at max current until there is a 4% increase in current state of charge (
 Set a limit on energy used to charge the device.  Default is 7kWh.
 
 ### End on max consumed energy
-If toggled on, charging will end when energy used reaches the limit set by "Max consumed energy limit".
+If toggled on, charging will end when energy used, as reported by "Consumed energy today" sensor, reaches the limit set by "Max consumed energy limit".
 
 
 ```
