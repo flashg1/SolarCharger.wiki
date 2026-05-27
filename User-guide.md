@@ -54,7 +54,7 @@ This is used internally by SolarCharger to set the next charge session start tim
 Highest charge priority = 5  
 Lowest charge priority = 100  
 Default = 8  
-Priorities reserved by system = 0 to 4
+Priorities reserved for system use = 0 to 4
 
 Priority defines the order in which power is allocated to the devices, and can be any integer between 5 and 100.  Power is allocated to devices in the order of highest priority to lowest priority.  Deallocation to free up power occurs in reverse order, ie. from lowest priority to highest priority.  Devices with the same priority will be allocated power according to their power allocation weight.
 
