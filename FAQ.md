@@ -24,7 +24,7 @@ Please enable the hidden entity in device diagnostic section. It is more efficie
 ## Charger not ready when using "Tesla BLE MQTT" device
 Set "Wait update HA" to 25 seconds if using "Tesla BLE MQTT" device.  Also check responsiveness of the device, ie. check BLE communication lacks.  Try longer waiting time if 25 seconds is not long enough.
 
-Note that BLE connections from phones can also interfere with connection from "Tesla BLE MQTT" device.  May be try disabling Bluetooth on phones to see if it make any difference.
+Note that BLE connections from phones can also interfere with connection from "Tesla BLE MQTT" device.  May be try disabling Bluetooth on phones to see if it makes any difference.
 
 # ESPHome Tesla BLE
 
