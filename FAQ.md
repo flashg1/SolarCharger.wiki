@@ -22,7 +22,7 @@ See [note](https://github.com/pkuehnel/TeslaSolarCharger#install-and-setup-ble-a
 Please enable the hidden entity in device diagnostic section. It is more efficient to use "Force update charge" instead of "Force update all".  [Reference](https://github.com/tesla-local-control/tesla_ble_mqtt_docker/tree/main?tab=readme-ov-file#note-regarding-polling--reading-of-state)
 
 ## Charger not ready when using "Tesla BLE MQTT" device
-Set "Wait update HA" to 25 seconds if using "Tesla BLE MQTT" device.
+Set "Wait update HA" to 25 seconds if using "Tesla BLE MQTT" device.  Try longer waiting time if 25 seconds is not long enough.
 
 # ESPHome Tesla BLE
 
