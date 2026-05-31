@@ -68,6 +68,10 @@ Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select you
 For example, if you want a lower hot water priority than the Tesla priority when hot water used up 7kWh of energy,
 
 ```
+Settings > Devices & services > Helpers > Create helper > Template > Template a sensor >
+Name: Hot water energy-based priority
+State template:
+
 {% set consumed_energy = states('sensor.solarcharger_custom_hot_water_consumed_energy_today') | float %}
 {% set energy_limit = 7 %}
 {% if consumed_energy >= energy_limit %}
