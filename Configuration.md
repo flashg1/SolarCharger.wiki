@@ -65,7 +65,7 @@ To change charger priority after reaching a certain energy limit, template a ene
 
 Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your charger > Override "Charger priority" with template sensor > Submit
 
-For example, if you want a lower hot water priority than the Tesla priority when hot water used up 7kWh of energy,
+For example, if you want a lower hot water priority than the EV priority when hot water uses up 7kWh of energy,
 
 ```
 Settings > Devices & services > Helpers > Create helper > Template > Template a sensor >
