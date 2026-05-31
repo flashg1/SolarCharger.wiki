@@ -60,6 +60,17 @@ The user is responsible for turning on SolarCharger if the required trigger is t
 Starting 1/July/2026 for households with smart meters in NSW and South East Queensland, the proposed free period is from 11am to 2pm.  See [Reference](https://www.solarquotes.com.au/blog/regulator-details-solar-sharer-offer/).
 
 
+## How to change charger priority on reaching energy limit?
+To change charger priority after reaching a certain energy limit, template a energy-based priority sensor and use it to override the "Charger priority" entity in your charger, ie.
+
+Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your charger > Override "Charger priority" with template sensor > Submit
+
+For example, if you want a lower hot water priority than the Tesla priority when hot water used up 7kWh of energy,
+
+```
+```
+
+
 ## How to change daily charge limit defaults?
 Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-guide#default-charge-limits).
 
