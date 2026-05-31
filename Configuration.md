@@ -63,11 +63,18 @@ Starting 1/July/2026 for households with smart meters in NSW and South East Quee
 ## How to change charger priority on reaching energy limit?
 To change charger priority after reaching a certain energy limit, template a energy-based priority sensor and use it to override the "Charger priority" entity in your charger, ie.
 
-Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your charger > Override "Charger priority" with template sensor > Submit
+Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your charger > Override "Priority" with template sensor > Submit
 
 For example, if you want a lower hot water priority than the Tesla priority when hot water used up 7kWh of energy,
 
 ```
+{% set consumed_energy = states('sensor.solarcharger_custom_hot_water_consumed_energy_today') | float %}
+{% set energy_limit = 7 %}
+{% if consumed_energy >= energy_limit %}
+  {{ states('number.solarcharger_tesla_custom_tesla23m3_charger_priority') | int + 1 }}
+{% else %}
+  {{ states('number.solarcharger_custom_hot_water_charger_priority') }}
+{% endif %}
 ```
 
 
