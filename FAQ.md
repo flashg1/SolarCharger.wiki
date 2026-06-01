@@ -55,6 +55,9 @@ See [here](https://tesla-info.com/blog/tesla-flat-battery.php).
 
 # OCPP
 
+## HA OCPP central server config
+If using OCPP charger, configure your charger to point to your HA OCPP central server, eg. ws://homeassistant.local:9000
+
 ## How to adjust current if using OCPP charger?
 Please read [this](https://github.com/lbbrhzn/ocpp/wiki/Charge_automation).
 
