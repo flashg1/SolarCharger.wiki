@@ -61,7 +61,7 @@ Starting 1/July/2026 for households with smart meters in NSW and South East Quee
 
 
 ## How to change charger priority on reaching energy limit or SOC?
-To change charger priority after reaching a certain consumed energy limit or SOC, template a energy-based priority sensor and use it to override the "Charger priority" entity in your charger, ie.
+To change charger priority after reaching a certain consumed energy limit or SOC, template a energy-based or SOC-based priority sensor and use it to override the "Charger priority" entity in your charger, ie.
 
 Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your charger > Override "Charger priority" with template sensor > Submit
 
