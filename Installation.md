@@ -37,7 +37,7 @@ This defines the charger effective voltage.
 <img width="408" height="381" alt="image" src="https://github.com/user-attachments/assets/329e185f-9ccf-4f9a-9e9e-31022c084d81" />
 
 #### Max current
-This defines the charger maximum current.
+This defines the charger maximum current. The maximum current is required to determine the maximum power that can be allocated to the device during power allocation and rebalancing.
 
 #### Max charge speed
 Please see [user guide](https://github.com/flashg1/SolarCharger/wiki/User-guide#max-charge-speed) for description.
