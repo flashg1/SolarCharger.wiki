@@ -15,7 +15,9 @@ Hey, your favourite solar charger is now a full-fledged Home Assistant custom in
 Sensor that expresses negative value in Watts for power exported to grid, or positive value for power imported from grid. This sensor is the feedback loop for adjusting power consumption.
 
 ### Charger current update period
-This defines how often to adjust the charge current, **and hence how often the charger API is polled**.  The default is every 60 seconds.  The charger current update period must be greater than or equal to the net power sensor update period.
+The actual charger current update is triggered on a net power update cycle provided the charger current update period is satisfied.
+
+The charger current update period defines how often to adjust the charge current, **and hence how often the charger API is polled**.  The default is every 60 seconds.  The charger current update period must be greater than or equal to the net power sensor update period.
 
 If you are uncertain about the net power sensor update period, please check the [median net allocated power period](https://github.com/flashg1/SolarCharger/wiki/User-guide#median-net-allocated-power-period) in the diagnostic section.
 
