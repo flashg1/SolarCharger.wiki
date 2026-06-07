@@ -33,5 +33,5 @@ Don't forget to also enter the entities required to control the charger, eg. cha
 
 Settings > Devices & services > SolarCharger > Settings (cog wheel) > select your custom device > define your entities
 
-If the device is a water heater with a thermostat, apart from setting the on/off switch, the get charge current entity is also required to calculate power and energy consumption.  Without the get current entity, the power and energy consumption will be incorrect when the thermostat stopped heating by itself.
+If the device is a water heater with a thermostat, apart from setting the on/off switch, the get charge current entity is also required to calculate power and energy consumption.  Without the get current entity, the power and energy consumption will be incorrect when the thermostat stops heating by itself.
 
