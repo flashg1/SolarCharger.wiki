@@ -26,7 +26,7 @@ Settings > Devices & services > SolarCharger > Settings (cog wheel) > select you
 See [example](https://github.com/flashg1/SolarCharger/wiki/Configuration#to-charge-at-maximum-current-between-specific-times).
 
 
-## Plug in your own custom API return codes!
+## Create your own custom charger
 If you select "Add custom device" to create a custom charger, you can program your own API return codes for the connect trigger states, connected states and charging states supported by your EV or charger specific API.
 
 Don't forget to also enter the entities required to control the charger, eg. charger on/off switch, get/set charge current, etc.  Setting charger on/off switch entity is required as a minimum.  The control entities are defined here,
