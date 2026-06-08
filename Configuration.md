@@ -129,7 +129,7 @@ mode: single
 ```
 
 
-## Charge mutiple EVs at the same time based on power allocation weighting for each car
+## Charge multiple devices at the same time based on priority and weight for each device
 
 Set the [priority](https://github.com/flashg1/SolarCharger/wiki/User-guide#priority) and [power allocation weight](https://github.com/flashg1/SolarCharger/wiki/User-guide#power-allocation-weight) for each device.  Power is allocated according to the priority and weight.
 
