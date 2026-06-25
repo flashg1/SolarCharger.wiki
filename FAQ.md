@@ -51,7 +51,7 @@ Please name your car using the official Tesla app, ie.
 
 Menu > My products > Select your car > Edit
 
-Otherwise will get error similar to following when trying to add charger, ie.
+Otherwise will fail to add charger with following error, ie.
 
 thirdparty_charger.name=''
 
