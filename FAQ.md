@@ -7,7 +7,7 @@ To help the community, please let people know your [inverter brand](https://gith
 See this [thread](https://github.com/flashg1/TeslaSolarCharger/issues/18).
 
 ## Working with battery
-Please see [this](https://github.com/flashg1/SolarCharger/discussions/9#discussioncomment-16657462) and [this](https://github.com/flashg1/SolarCharger/issues/13) for reference.
+Please see [this](https://github.com/flashg1/SolarCharger/discussions/9#discussioncomment-16657462), [this](https://github.com/flashg1/SolarCharger/issues/13) and [this](https://github.com/flashg1/SolarCharger/issues/26#issuecomment-4740353988) for reference.
 
 
 # Tesla BLE MQTT
