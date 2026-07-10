@@ -42,7 +42,9 @@ generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
 Switch on to start charging, or switch off to stop charging.
 
 ### Run state
-Possible run states are: Starting, Initialising, Charging, Paused, Ending, Ended
+Possible run states are: Starting, Initialising, Charging (sub-state: Self-paused), Paused, Ending, Ended
+
+The "Self-paused" state is a sub-state of the "Charging" state.  It is used to indicate the device turned off by itself while charging, eg. water heater turned off by a thermostat.
 
 ### Fast charge mode
 Charge at max current.  Default is to charge using surplus solar electricity.
