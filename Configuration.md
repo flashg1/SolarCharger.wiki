@@ -77,16 +77,17 @@ To change charger priority after reaching a certain consumed energy limit or SOC
 
 Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your charger > Override "Charger priority" with template sensor > Submit
 
-For example, if you want a lower hot water priority than the EV priority when hot water uses up 7kWh of energy,
+For example, if you want a lower hot water priority than the EV priority when hot water uses up 9kWh of energy or turned off by thermostat,
 
 ```
 Settings > Devices & services > Helpers > Create helper > Template > Template a sensor >
 Name: Hot water energy-based priority
 State template:
 
+{% set self_paused = states('sensor.solarcharger_custom_hot_water_self_paused_today') | int %}
 {% set consumed_energy = states('sensor.solarcharger_custom_hot_water_consumed_energy_today') | float %}
-{% set energy_limit = 7 %}
-{% if consumed_energy >= energy_limit %}
+{% set energy_limit = 9 %}
+{% if self_paused >= 1 or consumed_energy >= energy_limit %}
   {{ states('number.solarcharger_tesla_custom_tesla23m3_charger_priority') | int + 1 }}
 {% else %}
   {{ states('number.solarcharger_custom_hot_water_charger_priority') }}
