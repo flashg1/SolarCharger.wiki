@@ -55,6 +55,18 @@ Device class: Current
 State class: Measurement
 ```
 
+Another example to charge to 60% between mid-night and 6am.
+```
+{% set t = now().strftime('%H:%M') %}
+{% set soc = states('sensor.battery') | int %}
+{% set min_soc = 60 %}
+{% if '00:00' <= t < '06:00' and soc < min_soc %}
+  {{ states('number.solarcharger_tesla_custom_tesla23m3_charger_max_current') }}
+{% else %}
+  {{ states('number.solarcharger_tesla_custom_tesla23m3_charger_min_current') }}
+{% endif %}
+```
+
 The user is responsible for turning on SolarCharger if the required trigger is turned off.  If all triggers are turned off (ie. Plugin trigger, Sun trigger, Schedule charge), user can now program their own automation to start and stop charge without interference from SolarCharger trying to start or stop the charging process.
 
 Starting 1/July/2026 for households with smart meters in NSW and South East Queensland, the proposed free period is from 11am to 2pm.  See [Reference](https://www.solarquotes.com.au/blog/regulator-details-solar-sharer-offer/).
