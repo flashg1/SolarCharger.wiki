@@ -44,7 +44,7 @@ Switch on to start charging, or switch off to stop charging.
 ### Run state
 Possible run states are: Starting, Initialising, Charging (sub-state: Self-paused), Paused, Ending, Ended
 
-The "Self-paused" state is a sub-state of the "Charging" state.  It is used to indicate the device turned off by itself while charging, eg. water heater turned off by a thermostat.
+The "Self-paused" state is a sub-state of the "Charging" state.  It is used to indicate the device turned off by itself while charging, eg. water heater turned off by a thermostat. Please see [Self-paused today](https://github.com/flashg1/SolarCharger/wiki/User-guide#self-paused-today) counter for more information.
 
 ### Fast charge mode
 Charge at max current.  Default is to charge using surplus solar electricity.
