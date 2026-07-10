@@ -41,7 +41,7 @@ generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
 ### Charge
 Switch on to start charging, or switch off to stop charging.
 
-### Run state
+### Run states
 Possible run states are: Starting, Initialising, Charging (sub-state: Self-paused), Paused, Ending, Ended
 
 #### Starting
