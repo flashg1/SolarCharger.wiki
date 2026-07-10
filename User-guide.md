@@ -57,7 +57,7 @@ Turn on charger and start charging.
 The "Self-paused" state is a sub-state of the "Charging" state.  It is used to indicate the device turned off by itself while charging, eg. water heater turned off by a thermostat. Please see [Self-paused today](https://github.com/flashg1/SolarCharger/wiki/User-guide#self-paused-today) counter for more information.
 
 #### Paused
-Turn off charger and wait until the median net allocated power is above the minimum workable power resume threshold.
+Turn off charger and wait until the median net allocated power is equal to or above the minimum workable power resume threshold before resuming charging.
 
 #### Ending
 Turn off charger.
