@@ -192,8 +192,10 @@ This is used to calculate the time required to charge the device for just-in-tim
 ### Calibrate max charge speed
 Charges at max current until there is a 4% increase in current state of charge (SOC).  The collected data will be used to set the max charge speed (%/hour).  Note that SOC sensor entity must be defined and its starting value must be less than 92% in order for this function to work.
 
-### Max consumed energy limit
+### Max consumed energy limit (Deprecated)
 Set a limit on energy used to charge the device.  Default is 7kWh.
+
+This entity will be removed in a future release.
 
 ### Exit condition sensor
 Binary sensor helper used by "End on condition" switch to end charging session if binary sensor template evaluates to true. For example, end session if "Consumed energy today" >= 9kWh, or "Self-paused today" >= 1.
