@@ -95,6 +95,26 @@ State template:
 ```
 
 
+## How to end charge session using end-on-condition switch?
+The end-on-condition switch can be used to end a charging session when the exit condition sensor evaluates to true.  The steps are
+
+1. Template a binary sensor and assign it to "Exit condition sensor", eg.
+```
+Settings > Devices & services > Helpers > Create helper > Template > Template a binary sensor >
+Name: Hot water exit condition
+State template:
+
+{% set self_paused = states('sensor.solarcharger_custom_hot_water_self_paused_today') | int %}
+{% if self_paused >= 1 %}
+  {{ true }}
+{% else %}
+  {{ false }}
+{% endif %}
+```
+
+2. Turn on "End on condition" switch.
+
+
 ## How to change daily charge limit defaults?
 Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-guide#default-charge-limits).
 
