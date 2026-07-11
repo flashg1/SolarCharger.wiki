@@ -195,9 +195,11 @@ Charges at max current until there is a 4% increase in current state of charge (
 ### Max consumed energy limit
 Set a limit on energy used to charge the device.  Default is 7kWh.
 
-### End on max consumed energy
-If toggled on, charging will end when energy used, as reported by "Consumed energy today" sensor, reaches the limit set by "Max consumed energy limit".
+### Exit condition sensor
+Binary sensor helper used by "End on condition" switch to end charging session if binary sensor template evaluates to true. For example, end session if "Consumed energy today" >= 9kWh, or "Self-paused today" >= 1.
 
+### End on condition
+If toggled on, charging session will end if "Exit condition sensor" evaluates to true.
 
 ```
 type: entities
