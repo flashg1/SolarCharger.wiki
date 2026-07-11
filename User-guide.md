@@ -84,7 +84,7 @@ Priority defines the order in which power is allocated to the devices, and can b
 Used to calculate allocated power.  Power allocation weight is used when there are more than one charger and need to allocate power to each charger according to the weight.  Value must be 1 or greater in order for device to participate in power allocation.  Set value to 0 to disable allocation for device.  See [delta allocated power](https://github.com/flashg1/SolarCharger/wiki/User-guide#delta-allocated-power) for formula.
 
 ### Delta allocated power
-Portion of surplus power allocated to charger at moment in time.
+Portion of net power allocated to charger at moment in time.
 ```
 Delta allocated power = Net power * (Allocation weight / Total weight)
 ```
