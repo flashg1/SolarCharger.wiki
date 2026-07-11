@@ -96,7 +96,7 @@ State template:
 
 
 ## How to end charge session using end-on-condition switch?
-The end-on-condition switch can be used to end a charging session when the exit condition sensor evaluates to true.  The steps are
+The end-on-condition switch can be used to end a charging session when the exit condition sensor evaluates to true.  The steps are,
 
 1. Template a binary sensor and assign it to "Exit condition sensor", eg.
 ```
