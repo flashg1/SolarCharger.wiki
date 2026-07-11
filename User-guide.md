@@ -201,7 +201,7 @@ This entity will be removed in a future release.
 Binary sensor helper used by "End on condition" switch to end charging session if binary sensor template evaluates to true. For example, end session if "Consumed energy today" >= 9kWh, or "Self-paused today" >= 1.
 
 ### End on condition
-If toggled on, charging session will end if "Exit condition sensor" evaluates to true.
+If toggled on, charging session will end if "Exit condition sensor" evaluates to true. See [example](https://github.com/flashg1/SolarCharger/wiki/Configuration#how-to-end-charge-session-using-end-on-condition-switch).
 
 ```
 type: entities
