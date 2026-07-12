@@ -240,10 +240,10 @@ entities:
     name: Max charge speed
   - entity: switch.solarcharger_tesla_custom_tesla23m3_calibrate_max_charge_speed
     name: Calibrate max charge speed
-  - entity: number.solarcharger_tesla_custom_tesla23m3_max_consumed_energy_limit
-    name: Max consumed energy limit
-  - entity: switch.solarcharger_tesla_custom_tesla23m3_end_on_max_consumed_energy
-    name: End on max consumed energy
+  - entity: select.solarcharger_tesla_custom_tesla23m3_exit_condition_sensor
+    name: Exit condition sensor
+  - entity: switch.solarcharger_tesla_custom_tesla23m3_end_on_condition
+    name: End on condition
 title: Tesla23m3 config
 show_header_toggle: false
 ```
