@@ -129,8 +129,6 @@ show_header_toggle: false
 
 Settings > Devices & services > SolarCharger > Your charger > Configuration section
 
-<img width="394" height="912" alt="image" src="https://github.com/user-attachments/assets/c0683588-b143-4f2d-b2b9-c1d27c63f61a" />
-
 <img width="393" height="912" alt="image" src="https://github.com/user-attachments/assets/7dd5af0f-eaa6-4e8b-8a62-58986bdc2c51" />
 
 ### Max current
