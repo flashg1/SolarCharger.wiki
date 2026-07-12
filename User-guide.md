@@ -585,26 +585,27 @@ The median of net allocated power update period in seconds, and should be equiva
 ```
 type: entities
 entities:
-  - entity: sensor.solarcharger_tesla_custom_tesla23m3_instance_count
+  - entity: sensor.solarcharger_custom_hot_water_instance_count
     name: Instance count
-  - entity: sensor.solarcharger_tesla_custom_tesla23m3_share_allocation
+  - entity: sensor.solarcharger_custom_hot_water_share_allocation
     name: Share allocation
-  - entity: sensor.solarcharger_tesla_custom_tesla23m3_pause_count
+  - entity: sensor.solarcharger_custom_hot_water_self_paused_today
+    name: Self-paused today
+  - entity: sensor.solarcharger_custom_hot_water_pause_count
     name: Pause count
-  - entity: sensor.solarcharger_tesla_custom_tesla23m3_average_pause_duration
+  - entity: sensor.solarcharger_custom_hot_water_average_pause_duration
     name: Average pause duration
-  - entity: sensor.solarcharger_tesla_custom_tesla23m3_last_pause_duration
+  - entity: sensor.solarcharger_custom_hot_water_last_pause_duration
     name: Last pause duration
-  - entity: sensor.solarcharger_tesla_custom_tesla23m3_net_allocated_power_sample_size
+  - entity: sensor.solarcharger_custom_hot_water_net_allocated_power_sample_size
     name: Net allocated power sample size
-  - entity: sensor.solarcharger_tesla_custom_tesla23m3_net_allocated_power_data_set
+  - entity: sensor.solarcharger_custom_hot_water_net_allocated_power_data_set
     name: Net allocated power data set
-  - entity: sensor.solarcharger_tesla_custom_tesla23m3_median_net_allocated_power
+  - entity: sensor.solarcharger_custom_hot_water_median_net_allocated_power
     name: Median net allocated power
-  - entity: >-
-      sensor.solarcharger_tesla_custom_tesla23m3_median_net_allocated_power_period
+  - entity: sensor.solarcharger_custom_hot_water_median_net_allocated_power_period
     name: Median net allocated power period
-title: Tesla23m3 diagnostic
+title: Hot water diagnostic
 ```
 
 
