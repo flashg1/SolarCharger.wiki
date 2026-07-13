@@ -129,7 +129,7 @@ show_header_toggle: false
 
 Settings > Devices & services > SolarCharger > Your charger > Configuration section
 
-<img width="393" height="912" alt="image" src="https://github.com/user-attachments/assets/7dd5af0f-eaa6-4e8b-8a62-58986bdc2c51" />
+<img width="392" height="912" alt="image" src="https://github.com/user-attachments/assets/2b1ac70c-9066-48da-9e8f-c71e90b95b7d" />
 
 ### Max current
 Set the charger maximum current.  The maximum current is required to determine the maximum power that can be allocated to the device during power allocation and rebalancing.
