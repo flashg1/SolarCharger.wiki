@@ -234,8 +234,8 @@ entities:
     name: Reduce charge limit difference
   - entity: switch.solarcharger_tesla_custom_tesla23m3_poll_charger_update
     name: Poll charger update
-  - entity: switch.solarcharger_tesla_custom_tesla23m3_pause_on_start
-    name: Pause on start
+  - entity: select.solarcharger_tesla_custom_tesla23m3_start_state
+    name: Start state
   - entity: number.solarcharger_tesla_custom_tesla23m3_charger_max_speed
     name: Max charge speed
   - entity: switch.solarcharger_tesla_custom_tesla23m3_calibrate_max_charge_speed
