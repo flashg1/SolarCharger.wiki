@@ -184,7 +184,7 @@ Look ahead to reduce charge limit difference between days.  Automatically charge
 Enable this if third-party charger integration requires polling for updates and does not provide a polling button.
 
 ### Start state
-Select the state to use when starting session. Possible states are Auto, Charge and Pause.
+Select the state to use when starting session. Possible states are Auto (default), Charge and Pause.
 
 #### Auto
 Automatically start with "Charge" state during daylight hours or "Pause" state during night time.
