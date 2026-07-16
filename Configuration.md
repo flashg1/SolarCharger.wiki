@@ -218,4 +218,5 @@ Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select you
 
 ## Default waiting times after specific action
 
-<img width="327" height="391" alt="image" src="https://github.com/user-attachments/assets/3bffbcfa-33cf-48d5-b1a1-1d73666a4ac4" />
+<img width="413" height="428" alt="image" src="https://github.com/user-attachments/assets/0ea200dd-302e-4eb9-80f0-130b08f5d312" />
+
