@@ -54,7 +54,7 @@ Wake up device to be charged.
 Turn on charger and start charging.
 
 #### Self-derated
-The "Self-derated" state is a sub-state of the "Charging" state.  It is used to indicate the device turned off by itself while charging, eg. water heater turned off by a thermostat. Please see [Self-derated today](https://github.com/flashg1/SolarCharger/wiki/User-guide#self-derated-today) counter for more information.
+The "Self-derated" state is a sub-state of the "Charging" state.  It is used to indicate the device reduced power consumption or turned off by itself while charging, eg. water heater turned off by a thermostat. Please see [Self-derated today](https://github.com/flashg1/SolarCharger/wiki/User-guide#self-derated-today) counter for more information.
 
 #### Paused
 Turn off charger and wait until the median net allocated power is equal to or above the minimum workable power resume threshold before resuming charging.
@@ -568,7 +568,7 @@ Share allocation is only relevant when instance count is 1.
 0 = Charger paused and receives theoretical power allocation as if it is participating in real power allocation, when in fact its share has already been distributed among non-paused chargers. The theoretical power allocation is used by the charger to determine if there is enough power to meet minimum workable power requirement should it exit the paused state.
 
 ### Self-derated today
-Shows the number of times the device turned off by itself today. This is only applicable to devices that cannot vary current, eg. a water heater with a thermostat. The device must provide an on/off switch entity and get charge current entity for this to work. The counter is reset to zero at midnight.
+Shows the number of times the device reduced power consumption or turned off by itself today. This is only applicable to devices that cannot vary current, eg. a water heater with a thermostat. The device must provide an on/off switch entity and get charge current entity for this to work. The counter is reset to zero at midnight.
 
 ### Pause count
 The total number of pauses per charge session.  The number is reset at the start of each charge session.
