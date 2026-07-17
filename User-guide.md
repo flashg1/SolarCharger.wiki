@@ -42,7 +42,7 @@ generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
 Switch on to start charging, or switch off to stop charging.
 
 ### Run states
-Possible run states are: Starting, Initialising, Charging (sub-state: Self-paused), Paused, Ending, Ended
+Possible run states are: Starting, Initialising, Charging (sub-state: Self-derated), Paused, Ending, Ended
 
 #### Starting
 Set up starting variables for the charger.
@@ -53,8 +53,8 @@ Wake up device to be charged.
 #### Charging
 Turn on charger and start charging.
 
-#### Self-paused
-The "Self-paused" state is a sub-state of the "Charging" state.  It is used to indicate the device turned off by itself while charging, eg. water heater turned off by a thermostat. Please see [Self-paused today](https://github.com/flashg1/SolarCharger/wiki/User-guide#self-paused-today) counter for more information.
+#### Self-derated
+The "Self-derated" state is a sub-state of the "Charging" state.  It is used to indicate the device turned off by itself while charging, eg. water heater turned off by a thermostat. Please see [Self-derated today](https://github.com/flashg1/SolarCharger/wiki/User-guide#self-derated-today) counter for more information.
 
 #### Paused
 Turn off charger and wait until the median net allocated power is equal to or above the minimum workable power resume threshold before resuming charging.
@@ -207,7 +207,7 @@ Set a limit on energy used to charge the device.  Default is 7kWh.
 This entity will be removed in a future release.
 
 ### Exit condition sensor
-Binary sensor helper used by "End on condition" switch to end charging session if binary sensor template evaluates to true. For example, end session if "Consumed energy today" >= 9kWh, or "Self-paused today" >= 1.
+Binary sensor helper used by "End on condition" switch to end charging session if binary sensor template evaluates to true. For example, end session if "Consumed energy today" >= 9kWh, or "Self-derated today" >= 1.
 
 ### End on condition
 If toggled on, charging session will end if "Exit condition sensor" evaluates to true. See [example](https://github.com/flashg1/SolarCharger/wiki/Configuration#how-to-end-charge-session-using-end-on-condition-switch).
@@ -567,7 +567,7 @@ Share allocation is only relevant when instance count is 1.
 1 = Charger is participating in power allocation.  
 0 = Charger paused and receives theoretical power allocation as if it is participating in real power allocation, when in fact its share has already been distributed among non-paused chargers. The theoretical power allocation is used by the charger to determine if there is enough power to meet minimum workable power requirement should it exit the paused state.
 
-### Self-paused today
+### Self-derated today
 Shows the number of times the device turned off by itself today. This is only applicable to devices that cannot vary current, eg. a water heater with a thermostat. The device must provide an on/off switch entity and get charge current entity for this to work. The counter is reset to zero at midnight.
 
 ### Pause count
@@ -598,8 +598,8 @@ entities:
     name: Instance count
   - entity: sensor.solarcharger_custom_hot_water_share_allocation
     name: Share allocation
-  - entity: sensor.solarcharger_custom_hot_water_self_paused_today
-    name: Self-paused today
+  - entity: sensor.solarcharger_custom_hot_water_self_derated_today
+    name: Self-derated today
   - entity: sensor.solarcharger_custom_hot_water_pause_count
     name: Pause count
   - entity: sensor.solarcharger_custom_hot_water_average_pause_duration
