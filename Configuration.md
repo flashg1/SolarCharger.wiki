@@ -84,10 +84,10 @@ Settings > Devices & services > Helpers > Create helper > Template > Template a 
 Name: Hot water energy-based priority
 State template:
 
-{% set self_paused = states('sensor.solarcharger_custom_hot_water_self_paused_today') | int %}
+{% set self_derated = states('sensor.solarcharger_custom_hot_water_self_derated_today') | int %}
 {% set consumed_energy = states('sensor.solarcharger_custom_hot_water_consumed_energy_today') | float %}
 {% set energy_limit = 9 %}
-{% if self_paused >= 1 or consumed_energy >= energy_limit %}
+{% if self_derated >= 1 or consumed_energy >= energy_limit %}
   {{ states('number.solarcharger_tesla_custom_tesla23m3_charger_priority') | int + 1 }}
 {% else %}
   {{ states('number.solarcharger_custom_hot_water_charger_priority') }}
@@ -104,8 +104,8 @@ Settings > Devices & services > Helpers > Create helper > Template > Template a 
 Name: Hot water exit condition
 State template:
 
-{% set self_paused = states('sensor.solarcharger_custom_hot_water_self_paused_today') | int %}
-{% if self_paused >= 1 %}
+{% set self_derated = states('sensor.solarcharger_custom_hot_water_self_derated_today') | int %}
+{% if self_derated >= 1 %}
   {{ true }}
 {% else %}
   {{ false }}
