@@ -568,7 +568,7 @@ Share allocation is only relevant when instance count is 1.
 0 = Charger paused and receives theoretical power allocation as if it is participating in real power allocation, when in fact its share has already been distributed among non-paused chargers. The theoretical power allocation is used by the charger to determine if there is enough power to meet minimum workable power requirement should it exit the paused state.
 
 ### Self-derated today
-Shows the number of times the device reduced power consumption or turned off by itself today. This is only applicable to devices that cannot vary current, eg. a water heater with a thermostat. The device must provide an on/off switch entity and get charge current entity for this to work. The counter is reset to zero at midnight.
+Shows the number of times the device reduced power consumption or turned off by itself today. This is only applicable to devices that do not allow the user to set current, eg. a water heater with a thermostat. The device must provide an on/off switch entity and get charge current entity for this to work. The counter is reset to zero at midnight.
 
 ### Pause count
 The total number of pauses per charge session.  The number is reset at the start of each charge session.
