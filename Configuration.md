@@ -55,11 +55,21 @@ Device class: Current
 State class: Measurement
 ```
 
-Another example to charge to 50% between mid-night and 6am.
+Another example to charge to 50% between mid-night and 6am, or to 60% in case of bad weather forecast.
 ```
 {% set t = now().strftime('%H:%M') %}
 {% set soc = states('sensor.battery') | int %}
+{% set forecast = state_attr('sensor.solarcharger_global_defaults_weather_forecast', 'daily_forecast') %}
+{% if forecast and forecast | length > 0 %}
+  {% set forecast_today = forecast[0]['condition'] %}
+{% else %}
+  {% set forecast_today = 'No forecast data' %}
+{% endif %}
+{% set bad_weather = forecast_today in ['rainy', 'pouring', 'lightning-rainy', 'hail', 'snowy-rainy'] %}
 {% set min_soc = 50 %}
+{% if bad_weather %}
+  {% set min_soc = min_soc + 10 %}
+{% endif %}
 {% if '00:00' <= t < '06:00' and soc < min_soc %}
   {{ states('number.solarcharger_tesla_custom_tesla23m3_charger_max_current') }}
 {% else %}
