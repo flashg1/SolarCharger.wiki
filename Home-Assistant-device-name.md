@@ -11,7 +11,7 @@ Please consider the following carefully before you rename a Home Assistant (HA) 
 
 ## Home Assistant entity
 
-A Home Assistant (HA) device entity name is made up of three parts,
+A HA device entity name is made up of three parts,
 
 ```
 [Domain].[Device name]_[Entity function]
