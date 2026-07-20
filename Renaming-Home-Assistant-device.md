@@ -1,5 +1,5 @@
 
-The Tesla device entity name is made up of three parts,
+A Home Assistant (HA) device entity name is made up of three parts,
 
 ```
 [Domain].[Device name]_[Entity function]
@@ -7,7 +7,9 @@ The Tesla device entity name is made up of three parts,
 eg. sensor.tesla23m3_energy_added
 ```
 
-The device name can be changed in Home Assistant (HA) by clicking on the pen in the top right corner, ie.
+The device name can be changed in Home Assistant by clicking on the pen in the top right corner, eg.
+
+Settings > Devices & services > Tesla Custom Integration > Select the device
 
 <img width="858" height="470" alt="image" src="https://github.com/user-attachments/assets/3cef37d6-dc6e-4a22-a696-217d568f9986" />
 
