@@ -1,4 +1,6 @@
 
+Please consider the following before you rename a Home Assistant (HA) device and recreate the device's entity IDs.
+
 A Home Assistant (HA) device entity name is made up of three parts,
 
 ```
@@ -18,6 +20,8 @@ If the device name is changed, a corresponding change is required in SolarCharge
 eg. sensor.solarcharger_tesla_custom_tesla23m3_run_state
 ```
 
+Once you changed the device name, you need to make a corresponding change in SolarCharger (SC).  Please see description here on how to do this.
+
 Some custom integrations will allow you to rename their device but not recreate their entity IDs, eg. OCPP.
 
 
@@ -31,10 +35,6 @@ Settings > Devices & services > Tesla Custom Integration > Select the device
 Once you have changed the device name, you have the option to recreate the device's entity IDs using the new name, ie.
 
 <img width="855" height="466" alt="image" src="https://github.com/user-attachments/assets/9e15d0ed-e19c-4c61-9d42-0270a4849b6f" />
-
-Please consider the following before you recreate the device's entity IDs.
-
-1. Once you changed the device name, you need to make a corresponding change in SolarCharger (SC).  Please see description here on how to do this.
 
 
 To keep everything clean and consistent while renaming both the device and its entities, you can safely do this using Home Assistant's native renaming feature. This method renames the device, renames all associated entities automatically, and preserves your history.
