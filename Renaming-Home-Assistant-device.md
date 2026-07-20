@@ -1,4 +1,22 @@
 
+The Tesla device entity name is made up of three parts,
+
+```
+[Domain].[Device name]_[Entity function]
+
+eg. sensor.tesla23m3_energy_added
+```
+
+The device name can be changed in Home assistant by clicking on the pen in the top right corner, ie.
+
+<img width="858" height="470" alt="image" src="https://github.com/user-attachments/assets/3cef37d6-dc6e-4a22-a696-217d568f9986" />
+
+Once changed you have the option to recreate the device's entity IDs using the new device name, ie.
+
+<img width="858" height="470" alt="image" src="https://github.com/user-attachments/assets/e2dd689c-745d-47b5-8f67-e132cfe42eaf" />
+
+<img width="855" height="466" alt="image" src="https://github.com/user-attachments/assets/9e15d0ed-e19c-4c61-9d42-0270a4849b6f" />
+
 
 To keep everything clean and consistent while renaming both the device and its entities, you can safely do this using Home Assistant's native renaming feature. This method renames the device, renames all associated entities automatically, and preserves your history.
 Because you are changing the entity_id, Home Assistant will view the new name as a new data stream for long-term charts. You must use the built-in migration tool immediately after to move your Energy Dashboard history over.
