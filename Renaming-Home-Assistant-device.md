@@ -25,4 +25,4 @@ Follow this sequence to change the names globally and secure your history:
       * Swap it out for the new entity ID and click save. Your historical graphs will fully restore within an hour.
    
 ## ⚠️ A Final Check on Automations
-Renaming the device and entity IDs will break any automations, scripts, or Lovelace dashboard cards that explicitly target the old names. Home Assistant does not automatically rewrite YAML files or automation triggers when entity IDs change. [11, 12, 13] 
+Renaming the device and entity IDs will break any automations, scripts, or Lovelace dashboard cards that explicitly target the old names. Home Assistant does not automatically rewrite YAML files or automation triggers when entity IDs change.
