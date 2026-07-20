@@ -1,0 +1,28 @@
+
+
+To keep everything clean and consistent while renaming both the device and its entities, you can safely do this using Home Assistant's native renaming feature. This method renames the device, renames all associated entities automatically, and preserves your history.
+Because you are changing the entity_id, Home Assistant will view the new name as a new data stream for long-term charts. You must use the built-in migration tool immediately after to move your Energy Dashboard history over.
+
+## The Complete Rename & Migration Process
+Follow this sequence to change the names globally and secure your history:
+
+   1. Rename the Device & Entities:
+   * Go to Settings > Devices & Services > Devices and select your device.
+      * Click the three dots in the top-right corner and select Rename.
+      * Type your new device name and click OK.
+      * When Home Assistant asks: "Do you want to rename the entity IDs of all its entities?", click Yes. All entities are now renamed consistently.
+
+   2. Migrate the Energy History (LTS):
+   * Go to Developer Tools > Statistics.
+      * Find your old energy entity ID in the list. It will show a warning status because it no longer exists under that name.
+      * Click Fix Issue next to the old entity.
+      * Choose the option to Change entity ID and select your new energy entity ID from the dropdown list.
+      * Confirm the change. This permanently binds all historical energy data to the new entity name. [7, 8, 9, 10] 
+
+   3. Update the Energy Dashboard:
+   * Go to Settings > Dashboards > Energy.
+      * Click the edit icon next to your old energy tracking sensor.
+      * Swap it out for the new entity ID and click save. Your historical graphs will fully restore within an hour.
+   
+## ⚠️ A Final Check on Automations
+Renaming the device and entity IDs will break any automations, scripts, or Lovelace dashboard cards that explicitly target the old names. Home Assistant does not automatically rewrite YAML files or automation triggers when entity IDs change. [11, 12, 13] 
