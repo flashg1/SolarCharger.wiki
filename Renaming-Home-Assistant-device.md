@@ -13,6 +13,7 @@ Settings > Devices & services > Tesla Custom Integration > Select the device
 
 <img width="858" height="470" alt="image" src="https://github.com/user-attachments/assets/3cef37d6-dc6e-4a22-a696-217d568f9986" />
 
+
 Once changed you have the option to recreate the device's entity IDs using the new device name, ie.
 
 <img width="855" height="466" alt="image" src="https://github.com/user-attachments/assets/9e15d0ed-e19c-4c61-9d42-0270a4849b6f" />
