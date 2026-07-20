@@ -17,7 +17,7 @@ Follow this sequence to change the names globally and secure your history:
       * Find your old energy entity ID in the list. It will show a warning status because it no longer exists under that name.
       * Click Fix Issue next to the old entity.
       * Choose the option to Change entity ID and select your new energy entity ID from the dropdown list.
-      * Confirm the change. This permanently binds all historical energy data to the new entity name. [7, 8, 9, 10] 
+      * Confirm the change. This permanently binds all historical energy data to the new entity name.
 
    3. Update the Energy Dashboard:
    * Go to Settings > Dashboards > Energy.
