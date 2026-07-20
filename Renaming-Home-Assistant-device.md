@@ -18,6 +18,8 @@ If the device name is changed, a corresponding change is required in SolarCharge
 eg. sensor.solarcharger_tesla_custom_tesla23m3_run_state
 ```
 
+Some custom integrations will allow you to rename their device but not recreate their entity IDs, eg. OCPP.
+
 
 The device name can be changed in Home Assistant by clicking on the pen in the top right corner, eg.
 
