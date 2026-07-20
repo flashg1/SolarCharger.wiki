@@ -5,7 +5,19 @@ A Home Assistant (HA) device entity name is made up of three parts,
 [Domain].[Device name]_[Entity function]
 
 eg. sensor.tesla23m3_energy_added
+Domain = sensor
+Device name = tesla23m3
+Entity function = energy_added
 ```
+
+If the device name is changed, a corresponding change is required in SolarCharger (SC) because the device name is used in the creation of SC's entities, eg.
+
+```
+[Domain].solarcharger_[Charger domain]_[Charger device name]_[Entity function]
+
+eg. sensor.solarcharger_tesla_custom_tesla23m3_run_state
+```
+
 
 The device name can be changed in Home Assistant by clicking on the pen in the top right corner, eg.
 
