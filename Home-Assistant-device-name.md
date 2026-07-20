@@ -1,5 +1,13 @@
 
-Please consider the following before you rename a Home Assistant (HA) device and recreate the device's entity IDs.
+Please consider the following carefully before you rename a Home Assistant (HA) device and recreate the device's entity IDs.
+
+- User might just want to change the device name and not the names for the device's entities for a number of reasons.
+- The device entities might have historical data, and there is risk involved in changing these orphaned entities.
+- The device entities might be used in automation and scripts, and a pain to change them all.
+- The device name is also used to create SC entities to form part of the SC entity name, which means user will need to delete and re-add the SC when they changed the device name.
+- Other custom integrations might not allow renaming of their entities even though their device name can be renamed, eg. OCPP. (Tested "Tesla Custom" integration do allow renaming of entities.)
+
+## Home Assistant entity
 
 A Home Assistant (HA) device entity name is made up of three parts,
 
@@ -20,6 +28,7 @@ If the device name is changed, a corresponding change is required in SolarCharge
 eg. sensor.solarcharger_tesla_custom_tesla23m3_run_state
 ```
 
+
 Once you changed the device name, you need to make a corresponding change in SolarCharger (SC).  Please see description here on how to do this.
 
 Some custom integrations will allow you to rename their device but not recreate their entity IDs, eg. OCPP.
@@ -37,10 +46,12 @@ Once you have changed the device name, you have the option to recreate the devic
 <img width="855" height="466" alt="image" src="https://github.com/user-attachments/assets/9e15d0ed-e19c-4c61-9d42-0270a4849b6f" />
 
 
+## Summary
+
 To keep everything clean and consistent while renaming both the device and its entities, you can safely do this using Home Assistant's native renaming feature. This method renames the device, renames all associated entities automatically, and preserves your history.
 Because you are changing the entity_id, Home Assistant will view the new name as a new data stream for long-term charts. You must use the built-in migration tool immediately after to move your Energy Dashboard history over.
 
-## The Complete Rename & Migration Process
+## The rename and migration process
 Follow this sequence to change the names globally and secure your history:
 
    1. Rename the Device & Entities:
