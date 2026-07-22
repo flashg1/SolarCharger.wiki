@@ -181,7 +181,7 @@ Enable or disable the use of weekly schedule and charge limit settings.  This is
 Look ahead to reduce charge limit difference between days.  Automatically charge more today if next 3 days have much higher charge limit and today has no charge end time, or if today has charge end time and SOC is just 1% below the required charge limit. See [Daily car charge limit settings](https://github.com/flashg1/SolarCharger/wiki/Configuration#daily-car-charge-limit-settings).
 
 ### Poll charger update
-Enable this if third-party charger integration requires polling for updates and does not provide a polling button.
+Enable this if third-party charger integration requires polling for updates and does not provide a polling button.  Please turn this on if you are using Tesla Fleet, Tessie or Telemetry.
 
 ### Start state
 Select the state to use when starting session. Possible states are Auto (default), Charge and Pause.
