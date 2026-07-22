@@ -47,17 +47,15 @@ No. Choose only one of them because they create entities with the same names, ie
 # Tesla general
 
 ## Name your Tesla car
-Please name your car using the official Tesla app, ie.
+Please name your car using the official Tesla mobile app, ie.
 
 Menu > My products > Select your car > Edit
 
+Please reboot Home Assistant for the name to take affect.
+
 Otherwise will fail to add charger with following error, ie.
 
-thirdparty_charger.name=''
-
-```
-Value error: Charger config entry domain, name, or ID is missing: thirdparty_config_entry.domain='tessie', thirdparty_charger.name='', thirdparty_charger_id='1d6aabece17a......'
-```
+<img width="940" height="510" alt="image" src="https://github.com/user-attachments/assets/9accf519-e39e-4428-a134-3769a2364b71" />
 
 ## What are valid values for Tesla car charge limit?
 Between 50% and 100% inclusive.
