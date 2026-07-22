@@ -555,7 +555,7 @@ title: Default charge limits
 
 ## Diagnostic
 
-<img width="352" height="558" alt="image" src="https://github.com/user-attachments/assets/93da5218-3fa8-4641-8a3e-be6b3b8775c3" />
+<img width="354" height="559" alt="image" src="https://github.com/user-attachments/assets/963e7416-0a43-4cb8-8413-509cbd38a673" />
 
 ### Instance count
 1 = Charger is running.  
