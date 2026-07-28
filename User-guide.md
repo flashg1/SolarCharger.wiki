@@ -165,6 +165,9 @@ Note that power monitor duration is only read once at the start of a charge sess
 ### Device presence sensor
 Select the ping ICMP entity for detecting presence of device.  Please see [setup instructions](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-update-ha-to-get-latest-status) and [this](https://github.com/flashg1/SolarCharger/issues/19) for other possible entities that can be used.
 
+### Power factor
+Set power factor to be used in real power calculation for reactive and non-linear loads. Default is 1 for resistive load.
+
 ### Presence trigger
 Enable or disable the use of ping ICMP entity to detect presence of device and update HA with latest data.  Device presence sensor must have been defined before enabling this trigger.
 
@@ -200,11 +203,6 @@ This is used to calculate the time required to charge the device for just-in-tim
 
 ### Calibrate max charge speed
 Charges at max current until there is a 4% increase in current state of charge (SOC).  The collected data will be used to set the max charge speed (%/hour).  Note that SOC sensor entity must be defined and its starting value must be less than 92% in order for this function to work.
-
-### Max consumed energy limit (Deprecated)
-Set a limit on energy used to charge the device.  Default is 7kWh.
-
-This entity will be removed in a future release.
 
 ### Exit condition sensor
 Binary sensor helper used by "End on condition" switch to end charging session if binary sensor template evaluates to true. For example, end session if "Consumed energy today" >= 9kWh, or "Self-depower today" >= 1.
