@@ -162,11 +162,11 @@ This function is automatically disabled when any of the following conditions are
 
 Note that power monitor duration is only read once at the start of a charge session.  If setting value during a charge session, stop and restart charge for the new value to take effect.
 
-### Device presence sensor
-Select the ping ICMP entity for detecting presence of device.  Please see [setup instructions](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-update-ha-to-get-latest-status) and [this](https://github.com/flashg1/SolarCharger/issues/19) for other possible entities that can be used.
-
 ### Power factor
 Set power factor to be used in real power calculation for reactive and non-linear loads. Default is 1 for resistive load.
+
+### Device presence sensor
+Select the ping ICMP entity for detecting presence of device.  Please see [setup instructions](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-update-ha-to-get-latest-status) and [this](https://github.com/flashg1/SolarCharger/issues/19) for other possible entities that can be used.
 
 ### Presence trigger
 Enable or disable the use of ping ICMP entity to detect presence of device and update HA with latest data.  Device presence sensor must have been defined before enabling this trigger.
