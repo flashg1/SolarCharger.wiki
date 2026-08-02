@@ -2,37 +2,56 @@
 
 ## Tesla style power card
 
-https://github.com/reptilex/tesla-style-solar-power-card
+https://github.com/flixlix/power-flow-card-plus
 
-![image](https://github.com/user-attachments/assets/68bad058-e8b6-46b1-9208-a4d300152344)
+<img width="407" height="389" alt="image" src="https://github.com/user-attachments/assets/216ddf87-7c91-4a01-8b6e-88b684a62b0b" />
 
 ```
-type: custom:tesla-style-solar-power-card
-name: Power usage
-show_w_not_kw: 1
-
-# 3 flows between bubbles
-grid_to_house_entity: sensor.grid_power_import
-generation_to_grid_entity: sensor.grid_power_export
-generation_to_house_entity: sensor.solar_power_consumption
-
-# Optional appliance 1: EV
-appliance1_consumption_entity: sensor.solarcharger_tesla_custom_tesla23m3_consumed_power
-appliance1_extra_entity: sensor.battery
-
-# Optional appliance 2: hot water
-appliance2_consumption_entity: sensor.hotwater_bottom_element_power
-appliance2_extra_entity: sensor.hotwater_top_element_power
-
-# Optional 3 main bubble icons for clickable entities
-grid_entity: sensor.main_power_net
-grid_extra_entity: sensor.grid_power_net_1_minute_moving_average
-house_entity: sensor.envoy_[YourEnvoyId]_current_power_consumption
-# Watch this for car charge limit change
-house_extra_entity: number.charge_limit
-generation_entity: sensor.solar_power_production
-generation_extra_entity: sensor.solar_power_production_5_minute_moving_average
+type: custom:power-flow-card-plus
+entities:
+  battery:
+    entity: ""
+    display_zero: false
+  grid:
+    entity: sensor.envoy_[id]_current_net_power_consumption
+  solar:
+    entity: sensor.envoy_[id]_current_power_production
+    display_zero_state: true
+  individual:
+    - entity: sensor.solarcharger_tesla_custom_tesla23m3_consumed_power
+      name: Tesla23m3
+      icon: mdi:car
+      display_zero: true
+      secondary_info:
+        entity: sensor.battery
+        unit_of_measurement: "%"
+    - entity: sensor.hot_water_power
+      name: Hot water
+      icon: mdi:water-boiler
+      display_zero: true
+      secondary_info:
+        entity: sensor.shellyproem50_[id]_em0_power
+        display_zero: true
+  home:
+    secondary_info:
+      entity: number.charge_limit
+      unit_of_measurement: "%"
+      display_zero: true
+clickable_entities: true
+display_zero_lines: true
+use_new_flow_rate_model: true
+base_decimals: 0
+kilo_decimals: 1
+min_flow_rate: 0.75
+max_flow_rate: 6
+max_expected_power: 2000
+min_expected_power: 0.01
+kilo_threshold: 10000
+mega_threshold: 1000000
+transparency_zero_lines: 0
+sort_individual_devices: false
 ```
+
 
 ## Charge control
 
@@ -124,6 +143,7 @@ entities:
 title: Tesla23m3 control
 show_header_toggle: false
 ```
+
 
 ## Charge config
 
@@ -254,6 +274,7 @@ entities:
 title: Tesla23m3 config
 show_header_toggle: false
 ```
+
 
 ## OCPP specific config
 
