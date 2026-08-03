@@ -80,7 +80,9 @@ Another example: Charge to 40% between mid-night and 6am if forecast today is su
 {% endif %}
 ```
 
-The user is responsible for turning on SolarCharger if the required trigger is turned off.  If all triggers are turned off (ie. Plugin trigger, Sun trigger, Schedule charge), user can now program their own automation to start and stop charge without interference from SolarCharger trying to start or stop the charging process.
+The user is responsible for turning on SolarCharger (SC) if the required trigger is turned off.  If all triggers are turned off (ie. Plugin trigger, Sun trigger, Schedule charge), user can now program their own automation to start and stop charge without interference from SolarCharger trying to start or stop the charging process.
+
+If you don't want to write your own automation to start and stop charge, you can turn off sun trigger and keep SC charger in constant pause state by setting a high charge limit, eg. 80%.  SC will then charge during the day when there is solar, or at any time when min current = max current using above template.
 
 Starting 1/July/2026 for households with smart meters in NSW and South East Queensland, the proposed free period is from 11am to 2pm.  See [Reference](https://www.solarquotes.com.au/blog/regulator-details-solar-sharer-offer/).
 
