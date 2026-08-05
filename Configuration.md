@@ -130,6 +130,32 @@ State template:
 2. Turn on "End on condition" switch.
 
 
+## Example config for a heater
+The following config is used to control a Vulcan 1500W heater plugged into a Matter-supported Tapo smart plug.  The heater is only turned on during the day when the surplus solar is 1500W or more.
+
+```
+Vulcan 1500W heater
+-------------------
+0.01A when depowered.
+
+Charger effective voltage:	sensor.vulcan_1500w_heater_plug_effective_voltage
+Charger on/off switch:		switch.vulcan_1500w_heater_plug
+Charger get charge current:	sensor.vulcan_1500w_heater_plug_effective_current
+
+Priority		10
+End on condition	Off
+Exit condition sensor	
+max current		6.22
+min current		0
+min workable current	6.22
+pause threshold %	-10
+resume threshold %	-5
+Power factor		1
+Start state		Auto
+Sun trigger		On
+```
+
+
 ## How to change daily charge limit defaults?
 Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-guide#default-charge-limits).
 
