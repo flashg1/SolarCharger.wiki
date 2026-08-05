@@ -151,7 +151,7 @@ min workable current	6.22
 pause threshold %	-10
 resume threshold %	-5
 Power factor		1
-Start state		Auto
+Start state		Pause
 Sun trigger		On
 ```
 
