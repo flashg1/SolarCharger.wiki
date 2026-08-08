@@ -35,3 +35,4 @@ Settings > Devices & services > SolarCharger > Settings (cog wheel) > select you
 
 If the device is a water heater with a thermostat, apart from setting the on/off switch, the get charge current entity is also required to calculate power and energy consumption.  Without the get current entity, the power and energy consumption will be incorrect when the thermostat stops heating by itself.
 
+See [example](https://github.com/flashg1/SolarCharger/wiki/Configuration#example-config-for-a-heater).
