@@ -134,12 +134,15 @@ State template:
 The following config is used to control a Vulcan 1500W heater plugged into a Matter-supported Tapo smart plug.  The heater is only turned on during the day when surplus solar is 1500W or more.
 
 1. Add custom device
+
 Settings > Devices & services > SolarCharger > Add custom device > Name your device > Submit
 
-2. Define the charge control entities
+2. Define charge control entities
+
 Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your custom device > Select your charge control entities (see below example) > Submit
 
-3. Confguigure the device
+3. Configure the device
+
 See below example.
 
 ```
