@@ -148,7 +148,7 @@ See below example.
 ```
 Vulcan 1500W heater
 -------------------
-0.01A when depowered.
+0.01A when self-depowered.
 
 Charge control entities
 -----------------------
