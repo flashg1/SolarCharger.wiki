@@ -131,7 +131,7 @@ State template:
 
 
 ## Example config for a heater
-The following config is used to control a Vulcan 1500W heater plugged into a Matter-supported Tapo smart plug.  The heater is only turned on during the day when the surplus solar is 1500W or more.
+The following config is used to control a Vulcan 1500W heater plugged into a Matter-supported Tapo smart plug.  The heater is only turned on during the day when surplus solar is 1500W or more.
 
 ```
 Vulcan 1500W heater
