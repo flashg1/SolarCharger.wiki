@@ -4,18 +4,19 @@
 
 https://github.com/flixlix/power-flow-card-plus
 
-<img width="407" height="389" alt="image" src="https://github.com/user-attachments/assets/216ddf87-7c91-4a01-8b6e-88b684a62b0b" />
+<img width="376" height="376" alt="image" src="https://github.com/user-attachments/assets/07d1cd8f-51f3-4ea2-a486-b63b2f267c41" />
+
 
 ```
 type: custom:power-flow-card-plus
 entities:
   battery:
-    entity: ""
+    entity: ''
     display_zero: false
   grid:
-    entity: sensor.envoy_[id]_current_net_power_consumption
+    entity: sensor.envoy_122248111530_current_net_power_consumption
   solar:
-    entity: sensor.envoy_[id]_current_power_production
+    entity: sensor.envoy_122248111530_current_power_production
     display_zero_state: true
   individual:
     - entity: sensor.solarcharger_tesla_custom_tesla23m3_consumed_power
@@ -24,18 +25,25 @@ entities:
       display_zero: true
       secondary_info:
         entity: sensor.battery
-        unit_of_measurement: "%"
+        unit_of_measurement: '%'
     - entity: sensor.hot_water_power
       name: Hot water
       icon: mdi:water-boiler
       display_zero: true
       secondary_info:
-        entity: sensor.shellyproem50_[id]_em0_power
+        entity: sensor.shellyproem50_34987a680634_em0_power
         display_zero: true
+    - entity: sensor.vulcan_1500w_heater_plug_power
+      name: Vulcan heater
+      icon: mdi:heating-coil
+      display_zero: false
+      secondary_info:
+        entity: sensor.solarcharger_custom_vulcan_1500w_heater_consumed_power
+        display_zero: false
   home:
     secondary_info:
       entity: number.charge_limit
-      unit_of_measurement: "%"
+      unit_of_measurement: '%'
       display_zero: true
 clickable_entities: true
 display_zero_lines: true
