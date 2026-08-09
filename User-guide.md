@@ -14,9 +14,9 @@ entities:
     entity: ''
     display_zero: false
   grid:
-    entity: sensor.envoy_122248111530_current_net_power_consumption
+    entity: sensor.envoy_[ID]_current_net_power_consumption
   solar:
-    entity: sensor.envoy_122248111530_current_power_production
+    entity: sensor.envoy_[ID]_current_power_production
     display_zero_state: true
   individual:
     - entity: sensor.solarcharger_tesla_custom_tesla23m3_consumed_power
@@ -31,7 +31,7 @@ entities:
       icon: mdi:water-boiler
       display_zero: true
       secondary_info:
-        entity: sensor.shellyproem50_34987a680634_em0_power
+        entity: sensor.shellyproem50_[ID]_em0_power
         display_zero: true
     - entity: sensor.vulcan_1500w_heater_plug_power
       name: Vulcan heater
