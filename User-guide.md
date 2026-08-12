@@ -81,7 +81,7 @@ Wake up device to be charged.
 Turn on charger and start charging.
 
 #### Self-depower
-The "Self-depower" state is a sub-state of the "Charging" state.  It is used to indicate the device reduced power consumption or turned off by itself while charging, eg. water heater turned off by a thermostat. Please see [Self-depower today](https://github.com/flashg1/SolarCharger/wiki/User-guide#self-depower-today) counter for more information.
+The "Self-depower" state is a sub-state of the "Charge" state.  It is used to indicate the device reduced power consumption or turned off by itself while charging, eg. water heater turned off by a thermostat. Please see [Self-depower today](https://github.com/flashg1/SolarCharger/wiki/User-guide#self-depower-today) counter for more information.
 
 #### Pause
 Turn off charger and wait until the median net allocated power is equal to or above the minimum workable power resume threshold before resuming charging.
