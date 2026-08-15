@@ -1,5 +1,4 @@
 ## How to migrate from TeslaSolarCharger/evSolarCharger to SolarCharger?
-
 Hey, your favourite solar charger is now a full-fledged Home Assistant custom integration!  It is much easier to use without the need to create helper entities because the required control entities are automatically created by the integration.  It has finer control of charge behaviour, improved functionality and diagnostics, and a whole lot more ...  Please give it a try!
 
 1. Follow the procedure in the [README](https://github.com/flashg1/SolarCharger?tab=readme-ov-file#installation) to install and configure the custom integration.  Unlike Blueprints, there is no need to create helpers for the custom integration.
@@ -8,7 +7,6 @@ Hey, your favourite solar charger is now a full-fledged Home Assistant custom in
 
 
 ## SolarCharger initial configuration
-
 <img width="497" height="616" alt="image" src="https://github.com/user-attachments/assets/95e64eb7-4c78-41a6-9434-956f6b77aa40" />
 
 ### Net power sensor
@@ -45,8 +43,13 @@ This defines the charger maximum current. The maximum current is required to det
 Please see [user guide](https://github.com/flashg1/SolarCharger/wiki/User-guide#max-charge-speed) for description.
 
 
-## How to delete and re-add the SolarCharger integration?
+## How to reconfigure net power and charger current update period?
+Settings > Devices & services > SolarCharger > 3-dots next to cog wheel > Reconfigure
 
+Please see [SolarCharger initial configuration](https://github.com/flashg1/SolarCharger/wiki/Installation#solarcharger-initial-configuration) for more information.
+
+
+## How to delete and re-add the SolarCharger integration?
 **IMPORTANT NOTE**
 
 Sorry that this will remove all your customised configs done via SolarCharger > Settings (cog wheel).  Please note down all your customised configs before removing the integration so that you can put them back later.
@@ -65,7 +68,6 @@ Redo any config customisation that you need.
 
 
 ## SolarCharger configuration files
-
 Starting with v0.10.0, custom configs are now saved in configuration files in the following directory, and starts with the name "solarcharger".
 
 ```
@@ -78,10 +80,4 @@ solarcharger.source
 solarcharger.tesla_custom_tesla23m3
 ```
 
-
-## How to reconfigure net power and charger current update period?
-
-Settings > Devices & services > SolarCharger > 3-dots next to cog wheel > Reconfigure
-
-Please see [SolarCharger initial configuration](https://github.com/flashg1/SolarCharger/wiki/Installation#solarcharger-initial-configuration) for more information.
 
