@@ -21,11 +21,9 @@ If you are uncertain about the net power sensor update period, please check the 
 
 
 ## What configs are required after installation?
-
 The following configs are required as a minimum after installation.
 
 ### Global defaults
-
 <img width="413" height="200" alt="image" src="https://github.com/user-attachments/assets/4ceae126-bc98-42a3-9d72-02fd713982e8" />
 
 #### Effective voltage
@@ -33,7 +31,6 @@ This defines the charger effective voltage.
 
 
 ### Local device
-
 <img width="408" height="381" alt="image" src="https://github.com/user-attachments/assets/329e185f-9ccf-4f9a-9e9e-31022c084d81" />
 
 #### Max current
@@ -55,20 +52,18 @@ Please see [SolarCharger initial configuration](https://github.com/flashg1/Solar
 Sorry that this will remove all your customised configs done via SolarCharger > Settings (cog wheel).  Please note down all your customised configs before removing the integration so that you can put them back later.
 
 ### To delete the integration:
-
 Settings > Devices and services > Integration tab > Solar Charger > 3-dots next to cog wheel > Delete
 
 <img width="1041" height="717" alt="image" src="https://github.com/user-attachments/assets/d5c7292d-5c2a-4715-81df-e1a4423a557b" />
 
 ### To re-add the integration:
-
 Settings > Devices and services > Integration tab > Add integration > Search for "SolarCharger"
 
 Redo any config customisation that you need.
 
 
 ## SolarCharger configuration files
-Starting with v0.10.0, custom configs are now saved in configuration files in the following directory, and starts with the name "solarcharger".
+Starting with v0.10.0, custom configs are now saved in configuration files in the following directory, and starts with the name "solarcharger", eg.
 
 ```
 \\homeassistant.local\config\.storage
