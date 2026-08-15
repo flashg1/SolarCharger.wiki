@@ -43,3 +43,30 @@ This defines the charger maximum current. The maximum current is required to det
 
 #### Max charge speed
 Please see [user guide](https://github.com/flashg1/SolarCharger/wiki/User-guide#max-charge-speed) for description.
+
+
+## How to delete and re-add the SolarCharger integration?
+
+**IMPORTANT NOTE**
+
+Sorry that this will remove all your customised configs done via SolarCharger > Settings (cog wheel).  Please note down all your customised configs before removing the integration so that you can put them back later.
+
+### To delete the integration:
+
+Settings > Devices and services > Integration tab > Solar Charger > 3-dots next to cog wheel > Delete
+
+<img width="1041" height="717" alt="image" src="https://github.com/user-attachments/assets/d5c7292d-5c2a-4715-81df-e1a4423a557b" />
+
+### To re-add the integration:
+
+Settings > Devices and services > Integration tab > Add integration > Search for "SolarCharger"
+
+Redo any config customisation that you need.
+
+
+## How to reconfigure net power and charger current update period?
+
+Settings > Devices & services > SolarCharger > 3-dots next to cog wheel > Reconfigure
+
+Please see [SolarCharger initial configuration](https://github.com/flashg1/SolarCharger/wiki/Installation#solarcharger-initial-configuration) for more information.
+
