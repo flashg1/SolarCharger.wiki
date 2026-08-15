@@ -63,7 +63,9 @@ Redo any config customisation that you need.
 
 
 ## SolarCharger configuration files
-Starting with v0.10.0, custom configs are now saved in configuration files in the following directory, and starts with the name "solarcharger", eg.
+Starting with v0.10.0, SolarCharger custom configs are now saved in configuration files in \config\.storage directory.  The files start with the name "solarcharger" (see examples below). These files are only used when you recreate a SolarCharger device so that you don't have to enter the same configurations everything time you delete and re-add the integration.
+
+The files can be removed if you need to create a SolarCharger device from scratch.
 
 ```
 \\homeassistant.local\config\.storage
