@@ -64,6 +64,21 @@ Settings > Devices and services > Integration tab > Add integration > Search for
 Redo any config customisation that you need.
 
 
+## SolarCharger configuration files
+
+Starting with v0.10.0, custom configs are now saved in configuration files in the following directory, and starts with the name "solarcharger".
+
+```
+\\homeassistant.local\config\.storage
+
+solarcharger.custom_hot_water
+solarcharger.custom_vulcan_1500w_heater
+solarcharger.global_defaults
+solarcharger.source
+solarcharger.tesla_custom_tesla23m3
+```
+
+
 ## How to reconfigure net power and charger current update period?
 
 Settings > Devices & services > SolarCharger > 3-dots next to cog wheel > Reconfigure
