@@ -49,7 +49,7 @@ Please see [SolarCharger initial configuration](https://github.com/flashg1/Solar
 ## How to delete and re-add the SolarCharger integration?
 **IMPORTANT NOTE**
 
-Please note down all your customised configs done via SolarCharger > Settings (cog wheel) before removing the integration so that you can manually put them back later if required.  Please see [SolarCharger config files]() for more information.
+Please note down all your customised configs done via "SolarCharger > Settings (cog wheel)" before removing the integration so that you can manually put them back later if required.  Please see [SolarCharger config files](https://github.com/flashg1/SolarCharger/wiki/Installation#solarcharger-configuration-files) for more information.
 
 ### To delete the integration:
 Settings > Devices and services > Integration tab > Solar Charger > 3-dots next to cog wheel > Delete
