@@ -224,32 +224,6 @@ mode: single
 Set the [priority](https://github.com/flashg1/SolarCharger/wiki/User-guide#priority) and [power allocation weight](https://github.com/flashg1/SolarCharger/wiki/User-guide#power-allocation-weight) for each device.  Power is allocated according to the priority and weight.
 
 
-## How to delete and re-add the SolarCharger integration?
-
-**IMPORTANT NOTE**
-
-Sorry that this will remove all your customised configs done via SolarCharger > Settings (cog wheel).  Please note down all your customised configs before removing the integration so that you can put them back later.
-
-### To delete the integration:
-
-Settings > Devices and services > Integration tab > Solar Charger > 3-dots next to cog wheel > Delete
-
-<img width="1041" height="717" alt="image" src="https://github.com/user-attachments/assets/d5c7292d-5c2a-4715-81df-e1a4423a557b" />
-
-### To re-add the integration:
-
-Settings > Devices and services > Integration tab > Add integration > Search for "SolarCharger"
-
-Redo any config customisation that you need.
-
-
-## How to reconfigure net power and charger current update period?
-
-Settings > Devices & services > SolarCharger > 3-dots next to cog wheel > Reconfigure
-
-Please see [SolarCharger initial configuration](https://github.com/flashg1/SolarCharger/wiki/Installation#solarcharger-initial-configuration) for more information.
-
-
 ## What if I changed my default charger name?
 
 A corresponding change is required in SolarCharger, eg. if the MQTT switch entity is,
