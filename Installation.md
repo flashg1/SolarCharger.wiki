@@ -72,6 +72,7 @@ The files can be removed if you need to recreate SolarCharger devices from scrat
 
 solarcharger.custom_hot_water
 solarcharger.custom_vulcan_1500w_heater
+solarcharger.device
 solarcharger.global_defaults
 solarcharger.source
 solarcharger.tesla_custom_tesla23m3
