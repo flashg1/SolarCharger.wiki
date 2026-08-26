@@ -50,7 +50,8 @@
 
 * [Geely-Connect](https://github.com/YossiKon/geely-connect)
 
+* [Volvo](https://www.home-assistant.io/integrations/volvo)
+
 * [unofficial-polestar-api](https://github.com/kildahldev/unofficial-polestar-api)
 * [polestar_api](https://github.com/pypolestar/polestar_api)
 
-* [volvo](https://www.home-assistant.io/integrations/volvo)
