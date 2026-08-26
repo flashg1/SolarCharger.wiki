@@ -43,3 +43,7 @@
 * [MySkoda](https://github.com/skodaconnect/homeassistant-myskoda)
 
 * [hass-byd-vehicle](https://github.com/jkaberg/hass-byd-vehicle)
+
+* [GWM Ora](https://github.com/moryoav/ha-gwm)
+
+* 
