@@ -46,4 +46,4 @@
 
 * [GWM Ora](https://github.com/moryoav/ha-gwm)
 
-* 
+* [Hyundai-Kia-Connect](https://github.com/Hyundai-Kia-Connect/kia_uvo)
