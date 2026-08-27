@@ -179,7 +179,7 @@ If it is not possible to adjust the charge current from the vehicle side, the on
 - Charger get charge current
 - Charger set charge current
 
-The on/off switch is required as a minimum, otherwise SolarCharger (SC) will not be able to manage the device.  After creating the device in step 1, follow step 2 to add these control entities if it is supported by your charger.
+The charger on/off switch is required as a minimum, otherwise SolarCharger (SC) will not be able to manage charging.  After creating the SC device in step 1, follow step 2 to add these control entities if it is supported by your charger.
 
 1. Add charger device
 
