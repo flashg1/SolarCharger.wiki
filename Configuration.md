@@ -191,7 +191,7 @@ Follow step 2 to add these control entities if it is supported by your charger. 
 
 To add the control entities to the device,
 
-Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your device > Set your charge control entities (see below example) > Submit
+Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your device > Set your charge control entities (see below) > Submit
 
 ```
 Charge control entities
