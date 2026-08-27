@@ -172,7 +172,7 @@ Sun trigger		On
 ```
 
 
-## How to control vehicle charge current?
+## How to adjust vehicle charge current?
 If it is not possible to adjust the charge current from the vehicle side, the only remaining option is to adjust the charge current from the charger side.  Check your charger to see if it is supported by Home Assistant with the following control entities,
 
 - On/off switch
