@@ -189,7 +189,7 @@ Once created the SC device, follow instruction [here](https://github.com/flashg1
 
 2. Define charge control entities
 
-To add the control entities to the device,
+To add the control entities to the SC device,
 
 Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your device > Set your charge control entities (see below) > Submit
 
