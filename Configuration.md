@@ -185,7 +185,7 @@ If it is not possible to control the charge current from the vehicle side, the o
 - Get charge current
 - Set charge current
 
-Follow step 2 to add these control entities if it is supported by your charger.  Otherwise, SolarCharger will only be able to manage the device charging at max current.
+Follow step 2 to add these control entities if it is supported by your charger.  The on/off switch is required as a minimum.  Otherwise, SolarCharger will not be able to manage the device.
 
 2. Define charge control entities
 
