@@ -52,6 +52,8 @@
 
 * [Volvo](https://www.home-assistant.io/integrations/volvo)
 
+* [MG SAIC](https://github.com/townsmcp/mg-saic-ha)
+
 * [unofficial-polestar-api](https://github.com/kildahldev/unofficial-polestar-api)
 * [polestar_api](https://github.com/pypolestar/polestar_api)
 
