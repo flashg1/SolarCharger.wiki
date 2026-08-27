@@ -173,19 +173,19 @@ Sun trigger		On
 
 
 ## How to control vehicle charge current?
-1. Add charger device
-
-Settings > Devices & services > SolarCharger > Add charger device > Select your device > Submit
-
-Follow instruction [here](https://github.com/flashg1/SolarCharger/wiki/Installation#what-configs-are-required-after-installation) to configure the device.
-
-If it is not possible to control the charge current from the vehicle side, the only remaining option is to control the charge current from the charger side.  Check your charger to see if it is supported by Home Assistant with the following control entities,
+If it is not possible to adjust the charge current from the vehicle side, the only remaining option is to adjust the charge current from the charger side.  Check your charger to see if it is supported by Home Assistant with the following control entities,
 
 - On/off switch
 - Get charge current
 - Set charge current
 
-Follow step 2 to add these control entities if it is supported by your charger.  The on/off switch is required as a minimum.  Otherwise, SolarCharger will not be able to manage the device.
+The on/off switch is required as a minimum, otherwise SolarCharger (SC) will not be able to manage the device.  After creating the device in step 1, follow step 2 to add these control entities if it is supported by your charger.
+
+1. Add charger device
+
+Settings > Devices & services > SolarCharger > Add charger device > Select your device > Submit
+
+Once created the SC device, follow instruction [here](https://github.com/flashg1/SolarCharger/wiki/Installation#what-configs-are-required-after-installation) to configure the device.
 
 2. Define charge control entities
 
