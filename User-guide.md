@@ -6,9 +6,6 @@ https://github.com/flixlix/power-flow-card-plus
 
 <img width="376" height="376" alt="image" src="https://github.com/user-attachments/assets/07d1cd8f-51f3-4ea2-a486-b63b2f267c41" />
 
-<img width="1043" height="990" alt="image" src="https://github.com/user-attachments/assets/79321605-2ec3-4d3c-bd44-7c17fd5e3c2b" />
-
-
 ```
 type: custom:power-flow-card-plus
 entities:
