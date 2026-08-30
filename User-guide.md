@@ -1,6 +1,6 @@
 # GUI display examples
 
-## Tesla style power card
+## Power flow card
 
 https://github.com/flixlix/power-flow-card-plus
 
