@@ -8,6 +8,8 @@ https://github.com/flixlix/power-flow-card-plus
 
 <img width="310" height="295" alt="image" src="https://github.com/user-attachments/assets/a4273e56-c548-4492-8eb9-484709688281" />
 
+<img width="342" height="326" alt="image" src="https://github.com/user-attachments/assets/5e83e417-8857-4c7d-96f7-f551f4f3a0de" />
+
 
 
 ```
