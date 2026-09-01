@@ -44,6 +44,7 @@
 
 * [hass-byd-vehicle](https://github.com/jkaberg/hass-byd-vehicle)
 
+* [GWM](https://github.com/moryoav/ha-gwm-ev)
 * [GWM Ora](https://github.com/moryoav/ha-gwm)
 
 * [Hyundai-Kia-Connect](https://github.com/Hyundai-Kia-Connect/kia_uvo)
