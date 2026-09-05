@@ -72,6 +72,17 @@ If using OCPP charger, configure your charger to point to your HA OCPP central s
 ## How to adjust current if using OCPP charger?
 Please read [this](https://github.com/lbbrhzn/ocpp/wiki/Charge_automation).
 
+## How to set vehicle state of charge in SC?
+If the vehicle state of charge (SOC) entity is available on HA, then set it in SC using,
+
+Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your device > Set your charge control entities (see below) > Submit
+
+```
+Charge control entities
+-----------------------
+Charger on/off switch:		Your device 
+```
+
 ## Working with multiple OCPP chargers
 Easiest way is to use single instance of OCPP central server to manage all charger instances (see screenshot). If using one instance of central server per charger, most likely will need separate key files for each instance of central server, otherwise OCPP will only send change current commands to the last created charger instance.
 
