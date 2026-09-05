@@ -72,10 +72,10 @@ If using OCPP charger, configure your charger to point to your HA OCPP central s
 ## How to adjust current if using OCPP charger?
 Please read [this](https://github.com/lbbrhzn/ocpp/wiki/Charge_automation).
 
-## How to set vehicle state of charge in SC?
+## How to set vehicle state of charge entity?
 If the vehicle state of charge (SOC) entity is available on HA, then set it in SC using,
 
-Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your device > Set your charge control entities (see below) > Submit
+Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your OCPP charger > Set your charge control entities (see below) > Submit
 
 ```
 Charge control entities
