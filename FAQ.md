@@ -80,7 +80,7 @@ Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select you
 ```
 Charge control entities
 -----------------------
-Charger on/off switch:		Your device 
+Device state-of-charge sensor:  Your vehicle SOC sensor entity
 ```
 
 ## Working with multiple OCPP chargers
