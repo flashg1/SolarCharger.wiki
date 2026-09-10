@@ -165,7 +165,7 @@ Set the charger maximum current.  The maximum current is required to determine t
 Set the charger minimum current. The charge current will not fall below this value. Entity can be overridden in Settings (cog wheel), please see [example](https://github.com/flashg1/SolarCharger/wiki/Configuration#to-charge-at-maximum-current-between-specific-times).
 
 ### Step current list
-Step current list is required for chargers that do not support 1A incremental steps.  Instead, the charger can only adjust current in large incremental steps, eg. [0, 6, 10, 15, 30], in which case please ensure "Max current", "Min current" and "Min workable current" are valid steps in the list.  Default blank list (ie. []) is used to indicate 1A incremental steps.
+Step current list is required for chargers that do not support 1A incremental steps.  Instead, the charger can only adjust current in predefined steps, eg. [0, 6, 10, 15, 30], in which case please ensure "Max current", "Min current" and "Min workable current" are valid steps in the list.  Default blank list (ie. []) is used to indicate 1A incremental steps.
 
 ### Min workable current
 Specify charger minimum workable current in Ampere. If available current falls below the charger minimum workable current, the charge current will be set to 0A. OCPP charger may require the minimum workable current to be set to 6A.
