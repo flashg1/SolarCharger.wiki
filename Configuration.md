@@ -110,8 +110,8 @@ State template:
 ```
 
 
-## How to end charge session using end-on-condition switch?
-The end-on-condition switch can be used to end a charging session when the exit condition sensor evaluates to true.  The steps are,
+## How to end charge session using exit-condition-trigger switch?
+The exit-condition-trigger switch can be used to end a charging session when the exit condition sensor evaluates to true.  The steps are,
 
 1. Template a binary sensor and assign it to "Exit condition sensor", eg.
 ```
@@ -127,7 +127,7 @@ State template:
 {% endif %}
 ```
 
-2. Turn on "End on condition" switch.
+2. Turn on "Exit condition trigger" switch.
 
 
 ## Example config for a heater
@@ -159,7 +159,7 @@ Charger get charge current:	sensor.vulcan_1500w_heater_plug_effective_current
 Device configuration
 --------------------
 Priority		10
-End on condition	Off
+Exit condition trigger	Off
 Exit condition sensor	
 max current		6.22
 min current		0
