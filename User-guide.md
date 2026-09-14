@@ -198,7 +198,7 @@ Set power factor to be used in real power calculation for reactive and non-linea
 ### Device presence sensor
 Select the ping ICMP entity for detecting presence of device.  Please see [setup instructions](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-update-ha-to-get-latest-status) and [this](https://github.com/flashg1/SolarCharger/issues/19) for other possible entities that can be used.
 
-### Presence trigger
+### Device presence trigger
 Enable or disable the use of ping ICMP entity to detect presence of device and update HA with latest data.  Device presence sensor must have been defined before enabling this trigger.
 
 ### Plugin trigger
@@ -235,9 +235,9 @@ This is used to calculate the time required to charge the device for just-in-tim
 Charges at max current until there is a 4% increase in current state of charge (SOC).  The collected data will be used to set the max charge speed (%/hour).  Note that SOC sensor entity must be defined and its starting value must be less than 92% in order for this function to work.
 
 ### Exit condition sensor
-Binary sensor helper used by "End on condition" switch to end charging session if binary sensor template evaluates to true. For example, end session if "Consumed energy today" >= 9kWh, or "Self-depower today" >= 1.
+Binary sensor helper used by "Exit condition trigger" switch to end charging session if binary sensor template evaluates to true. For example, end session if "Consumed energy today" >= 9kWh, or "Self-depower today" >= 1.
 
-### End on condition
+### Exit condition trigger
 If toggled on, charging session will end if "Exit condition sensor" evaluates to true. See [example](https://github.com/flashg1/SolarCharger/wiki/Configuration#how-to-end-charge-session-using-end-on-condition-switch).
 
 ```
@@ -259,8 +259,8 @@ entities:
     name: Power monitor duration
   - entity: select.solarcharger_tesla_custom_tesla23m3_device_presence_sensor
     name: Device presence sensor
-  - entity: switch.solarcharger_tesla_custom_tesla23m3_presence_trigger
-    name: Presence trigger
+  - entity: switch.solarcharger_tesla_custom_tesla23m3_device_presence_trigger
+    name: Device presence trigger
   - entity: switch.solarcharger_tesla_custom_tesla23m3_plugin_trigger
     name: Plugin trigger
   - entity: switch.solarcharger_tesla_custom_tesla23m3_sun_trigger
@@ -279,8 +279,8 @@ entities:
     name: Calibrate max charge speed
   - entity: select.solarcharger_tesla_custom_tesla23m3_exit_condition_sensor
     name: Exit condition sensor
-  - entity: switch.solarcharger_tesla_custom_tesla23m3_end_on_condition
-    name: End on condition
+  - entity: switch.solarcharger_tesla_custom_tesla23m3_exit_condition_trigger
+    name: Exit condition trigger
 title: Tesla23m3 config
 show_header_toggle: false
 ```
@@ -655,15 +655,15 @@ The Tesla triggers and conditions are slow to update unless car is polled often.
 Possible work-arounds:
 
 - Plug in the charger and then press the "Wake up" button follow by the "Force data update" button.
-- Install the "Ping" integration to ping car, then assign the ping entity to "Device presence sensor" and turn on "Presence trigger" in local device config.  This will wake up car and force update HA on first ping response.
+- Install the "Ping" integration to ping car, then assign the ping entity to "Device presence sensor" and turn on "Device presence trigger" in local device config.  This will wake up car and force update HA on first ping response.
 
 Please see [this](https://github.com/alandtse/tesla/wiki/Polling-policy) for more info.
 
 
 # Use "Ping" to detect car and update HA to get latest status
-Install the "Ping (ICMP)" integration, and then configure it to ping the static IP address of your car.  Don't use the car host name since HA can take up to 10 minutes to resolve the host name.  Assign the ping entity to "Device presence sensor" and turn on "Presence trigger" in local device config.  The first ping response will wake up car and force update HA on latest status.  Car will respond to ping as long as car is awake.  It will only retry 15 times to update HA to see if the charger is connected or switched on, sleeping 60 seconds before each retry.
+Install the "Ping (ICMP)" integration, and then configure it to ping the static IP address of your car.  Don't use the car host name since HA can take up to 10 minutes to resolve the host name.  Assign the ping entity to "Device presence sensor" and turn on "Device presence trigger" in local device config.  The first ping response will wake up car and force update HA on latest status.  Car will respond to ping as long as car is awake.  It will only retry 15 times to update HA to see if the charger is connected or switched on, sleeping 60 seconds before each retry.
 
-The following automation is no longer required and is here for your information only.  It has been replaced by the "Presence trigger".
+The following automation is no longer required and is here for your information only.  It has been replaced by the "Device presence trigger".
 ```
 alias: [YourEvName] presence update
 description: "Wake up car and force update HA if charger is plugged in within 15 minutes of first ping response."
