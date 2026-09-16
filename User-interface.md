@@ -9,7 +9,7 @@
 
 <img width="608" height="345" alt="image" src="https://github.com/user-attachments/assets/7fa097e9-b0a0-448e-a9e8-8a9e16ba3198" />
 
-- Click the 3 dot to select "Edit" (see screenshot), and set the columns count to 4, then click "Save".
+- Click the 3 dot to select "Edit" (see screenshot), and set the width (max columns) to 4, then click "Save".
 - Add card by clicking on the + sign (see screenshot).
 - Click select "By card" and select the "SolarCharger Charger" card.
 - Select the SolarCharger device to be displayed by the card, then click "Save".
