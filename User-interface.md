@@ -13,7 +13,7 @@
 - Add card by clicking on the + sign (see screenshot).
 - Click select "By card" and select the "SolarCharger Charger" card.
 - Select the SolarCharger device to be displayed by the card, then click "Save".
-- Click "Done" on the top right corner to exit editing dashboard.
+- Click "Done" on the top right corner to exit edit dashboard.
 
 Please see below for sample layout.
 
