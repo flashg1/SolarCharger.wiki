@@ -2,8 +2,8 @@
 
 ## How to add a SolarCharger card?
 
-- Edit dashboard (the pen icon on the top right corner)
-- Add new tab (the + sign on the top right corner)
+- Edit dashboard (the pen icon on the top right corner).
+- Add new tab (the + sign on the top right corner).
 - Select "Sections" layout.
 - Name the title, then click "Save".
 
