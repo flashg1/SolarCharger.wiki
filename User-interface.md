@@ -1,6 +1,6 @@
 # SolarCharger cards
 
-## How to add a SolarCharger card?
+## How to add the "SolarCharger Charger" card?
 
 - Edit dashboard (the pen icon on the top right corner).
 - Add new tab (the + sign on the top right corner).
