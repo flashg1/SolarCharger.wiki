@@ -5,7 +5,7 @@
 - Edit dashboard (the pen icon on the top right corner).
 - Add new tab (the + sign on the top right corner).
 - Select "Sections" layout.
-- Name the title, then click "Save".
+- Name the tab title, then click "Save".
 
 <img width="608" height="345" alt="image" src="https://github.com/user-attachments/assets/7fa097e9-b0a0-448e-a9e8-8a9e16ba3198" />
 
