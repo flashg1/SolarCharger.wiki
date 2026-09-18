@@ -65,6 +65,22 @@ sort_individual_devices: false
 
 Select the "Global defaults" device with width of 1 to display this card. More info [here](https://github.com/flashg1/SolarCharger/wiki/User-interface#solarcharger-cards) on how to add the card.
 
+### Power monitor duration
+Power allocations captured during the power monitor duration is used to calculate the median net allocated power value, which is used to determine whether or not to pause charging when available current is below minimum workable current, or resume charging when available current is 10% above minimum workable current. Charger is switched off when in paused state.  The default power monitor duration is 10 minutes.  Set 0 minutes to disable this function.
+
+This function requires "Min workable current" to be set to a value other than zero, and a large sample size for reliable pausing/unpausing of charger.
+```
+Net allocated power sample size = Round (Power monitor duration / net power update period)
+```
+
+This function is automatically disabled when any of the following conditions are true.
+- "Fast charge mode" is on.
+- "Calibrate max charge speed" is on.
+- "Min current" is equal to "Max current".
+- Charge schedule has charge end time set, and needs to charge at max current to achieve the required SOC at charge end time.
+
+Note that power monitor duration is only read once at the start of a charge session.  If setting value during a charge session, stop and restart charge for the new value to take effect.
+
 
 ## SolarCharger Controls & Sensors card
 
@@ -188,42 +204,8 @@ Minimum workable power is calculated from minimum workable current (ie. power = 
 ### Min workable power resume threshold
 Minimum workable power is calculated from minimum workable current (ie. power = voltage * current). A configurable buffer as a percentage of minimum workable power to raise or lower the threshold for exiting pause state and resume charging. This prevents rapid toggling between charging and paused states in borderline scenarios. The default is +10% of minimum workable power, ie. the available power needs to be 10% above the minimum workable power before charger can exit pause state and resume charging. The percentage threshold can be positive or negative.
 
-### Power monitor duration
-Power allocations captured during the power monitor duration is used to calculate the median net allocated power value, which is used to determine whether or not to pause charging when available current is below minimum workable current, or resume charging when available current is 10% above minimum workable current. Charger is switched off when in paused state.  The default power monitor duration is 10 minutes.  Set 0 minutes to disable this function.
-
-This function requires "Min workable current" to be set to a value other than zero, and a large sample size for reliable pausing/unpausing of charger.
-```
-Net allocated power sample size = Round (Power monitor duration / net power update period)
-```
-
-This function is automatically disabled when any of the following conditions are true.
-- "Fast charge mode" is on.
-- "Calibrate max charge speed" is on.
-- "Min current" is equal to "Max current".
-- Charge schedule has charge end time set, and needs to charge at max current to achieve the required SOC at charge end time.
-
-Note that power monitor duration is only read once at the start of a charge session.  If setting value during a charge session, stop and restart charge for the new value to take effect.
-
 ### Power factor
 Set power factor to be used in real power calculation for reactive and non-linear loads. Default is 1 for resistive load.
-
-### Device presence sensor
-Select the ping ICMP entity for detecting presence of device.  Please see [setup instructions](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-update-ha-to-get-latest-status) and [this](https://github.com/flashg1/SolarCharger/issues/19) for other possible entities that can be used.
-
-### Device presence trigger
-Enable or disable the use of ping ICMP entity to detect presence of device and update HA with latest data.  Device presence sensor must have been defined before enabling this trigger.
-
-### Plugin trigger
-Enable or disable the act of plugging in the charger to trigger start of charge session.
-
-### Sun trigger
-Enable or disable the use of sunrise start elevation to trigger start of charge session, and sunset end elevation trigger to stop the session. If disabled, SolarCharger will run irrespective of time of day once started until charge limit is reached. The start and end elevations are defined in global defaults.
-
-### Schedule charge
-Enable or disable the use of weekly schedule and charge limit settings.  This is used in conjunction with "Plug-in trigger" and "Sun trigger" to set charge limit and schedule charge according to weekly schedule.  If disabled, the charger will use existing charge limit already set for the device, and charges from solar only unless "Fast charger mode" is set.  See [weekly charge schedule](https://github.com/flashg1/SolarCharger/wiki/User-guide#charge-limit-7-days-schedule).
-
-### Reduce charge limit difference
-Look ahead to reduce charge limit difference between days.  Automatically charge more today if next 3 days have much higher charge limit and today has no charge end time, or if today has charge end time and SOC is just 1% below the required charge limit. See [Daily car charge limit settings](https://github.com/flashg1/SolarCharger/wiki/Configuration#daily-car-charge-limit-settings).
 
 ### Poll charger update
 Enable this if third-party charger integration requires polling for updates and does not provide a polling button.  Please turn this on if you are using Tesla Fleet, Tessie or Telemetry.
@@ -245,12 +227,6 @@ This is used to calculate the time required to charge the device for just-in-tim
 
 ### Calibrate max charge speed
 Charges at max current until there is a 4% increase in current state of charge (SOC).  The collected data will be used to set the max charge speed (%/hour).  Note that SOC sensor entity must be defined and its starting value must be less than 92% in order for this function to work.
-
-### Exit condition sensor
-Binary sensor helper used by "Exit condition trigger" switch to end charging session if binary sensor template evaluates to true. For example, end session if "Consumed energy today" >= 9kWh, or "Self-depower today" >= 1.
-
-### Exit condition trigger
-If toggled on, charging session will end if "Exit condition sensor" evaluates to true. See [example](https://github.com/flashg1/SolarCharger/wiki/Configuration#how-to-end-charge-session-using-exit-condition-trigger-switch).
 
 ### Create your own charge config card
 
@@ -321,13 +297,41 @@ Set charge end time to midnight (ie. 12:00:00 AM) to disable scheduling for the 
 
 Note that your HA login profile has configuration for time format, ie. either 24 or 12 hour time format.
 
-### Charge schedule
+### SolarCharger Schedule card
 
-<img width="494" height="609" alt="image" src="https://github.com/user-attachments/assets/80d56104-1946-4b95-b639-83ffea8ae0cf" />
+<img width="382" height="750" alt="image" src="https://github.com/user-attachments/assets/1e065c84-6fef-4d43-8481-f9f5d24ce89e" />
 
 Press the "Reset charge limit and time" button to reset to default values when required.  
 
 Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-guide#default-charge-limits) on how to set the default charge limit values.
+
+### Schedule charge
+Enable or disable the use of weekly schedule and charge limit settings.  This is used in conjunction with "Plug-in trigger" and "Sun trigger" to set charge limit and schedule charge according to weekly schedule.  If disabled, the charger will use existing charge limit already set for the device, and charges from solar only unless "Fast charger mode" is set.  See [weekly charge schedule](https://github.com/flashg1/SolarCharger/wiki/User-guide#charge-limit-7-days-schedule).
+
+### Sun trigger
+Enable or disable the use of sunrise start elevation to trigger start of charge session, and sunset end elevation trigger to stop the session. If disabled, SolarCharger will run irrespective of time of day once started until charge limit is reached. The start and end elevations are defined in global defaults.
+
+### Plugin trigger
+Enable or disable the act of plugging in the charger to trigger start of charge session.
+
+### Device presence sensor
+Select the ping ICMP entity for detecting presence of device.  Please see [setup instructions](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-update-ha-to-get-latest-status) and [this](https://github.com/flashg1/SolarCharger/issues/19) for other possible entities that can be used.
+
+### Device presence trigger
+Enable or disable the use of ping ICMP entity to detect presence of device and update HA with latest data.  Device presence sensor must have been defined before enabling this trigger.
+
+### Exit condition sensor
+Binary sensor helper used by "Exit condition trigger" switch to end charging session if binary sensor template evaluates to true. For example, end session if "Consumed energy today" >= 9kWh, or "Self-depower today" >= 1.
+
+### Exit condition trigger
+If toggled on, charging session will end if "Exit condition sensor" evaluates to true. See [example](https://github.com/flashg1/SolarCharger/wiki/Configuration#how-to-end-charge-session-using-exit-condition-trigger-switch).
+
+### Reduce charge limit difference
+Look ahead to reduce charge limit difference between days.  Automatically charge more today if next 3 days have much higher charge limit and today has no charge end time, or if today has charge end time and SOC is just 1% below the required charge limit. See [Daily car charge limit settings](https://github.com/flashg1/SolarCharger/wiki/Configuration#daily-car-charge-limit-settings).
+
+### Create your own charge schedule card
+
+<img width="494" height="609" alt="image" src="https://github.com/user-attachments/assets/80d56104-1946-4b95-b639-83ffea8ae0cf" />
 
 In order to display the card properly, removed left margins for icon and name in order to fit time into 2-column Grid card, ie. 
 
