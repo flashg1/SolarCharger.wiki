@@ -153,6 +153,8 @@ Shows the estimated energy used to charge the device today. Value is in kWh, and
 
 <img width="381" height="371" alt="image" src="https://github.com/user-attachments/assets/729fc0e1-74f0-4ac9-bfd7-42ea961e8aa8" />
 
+Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-interface#solarcharger-cards) on how to add the card.
+
 ### Instance count
 1 = Charger is running.  
 0 = Charger stopped.  
@@ -250,7 +252,9 @@ Set the stack level (priority) of the charge profile in case it is required to w
 
 <img width="382" height="750" alt="image" src="https://github.com/user-attachments/assets/1e065c84-6fef-4d43-8481-f9f5d24ce89e" />
 
-Press the "Reset charge limit and time" button to reset limits and times to default values when required.  
+Press the "Reset charge limit and time" button to reset limits and times to default values when required.
+
+Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-interface#solarcharger-cards) on how to add the card.
 
 Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-guide#default-charge-limits) on how to set the default charge limit values.
 
