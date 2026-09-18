@@ -60,9 +60,11 @@ sort_individual_devices: false
 ```
 
 
-## Charge control
+## SolarCharger Controls & Sensors card
 
-<img width="444" height="570" alt="image" src="https://github.com/user-attachments/assets/d5d3d90f-f9d5-416e-a338-ab293ece9b45" />
+<img width="382" height="372" alt="image" src="https://github.com/user-attachments/assets/a82547b5-5879-47b6-8a0f-73191ddafefa" />
+
+Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-interface#solarcharger-cards) on how to add the card.
 
 ### Charge
 Switch on to start charging, or switch off to stop charging.
@@ -123,6 +125,10 @@ Power consumed by charger.
 
 ### Consumed energy today
 Shows the estimated energy used to charge the device today. Value is in kWh, and is reset to zero at midnight.
+
+### Create your own card
+
+<img width="444" height="570" alt="image" src="https://github.com/user-attachments/assets/d5d3d90f-f9d5-416e-a338-ab293ece9b45" />
 
 ```
 type: entities
