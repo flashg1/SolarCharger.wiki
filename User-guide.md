@@ -126,7 +126,7 @@ Power consumed by charger.
 ### Consumed energy today
 Shows the estimated energy used to charge the device today. Value is in kWh, and is reset to zero at midnight.
 
-### Create your own card
+### Create your own control card
 
 <img width="444" height="570" alt="image" src="https://github.com/user-attachments/assets/d5d3d90f-f9d5-416e-a338-ab293ece9b45" />
 
@@ -158,11 +158,11 @@ show_header_toggle: false
 ```
 
 
-## Charge config
+## SolarCharger Configuration card
 
-Settings > Devices & services > SolarCharger > Your charger > Configuration section
+<img width="386" height="500" alt="image" src="https://github.com/user-attachments/assets/8b9913ce-a20b-40f3-9361-8999e7b2cedb" />
 
-<img width="391" height="912" alt="image" src="https://github.com/user-attachments/assets/7a68772b-7c91-4f3e-a591-1fa42a73a664" />
+Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-interface#solarcharger-cards) on how to add the card.
 
 ### Max current
 Set the charger maximum current.  The maximum current is required to determine the maximum power that can be allocated to the device during power allocation and rebalancing.
@@ -245,6 +245,12 @@ Binary sensor helper used by "Exit condition trigger" switch to end charging ses
 
 ### Exit condition trigger
 If toggled on, charging session will end if "Exit condition sensor" evaluates to true. See [example](https://github.com/flashg1/SolarCharger/wiki/Configuration#how-to-end-charge-session-using-exit-condition-trigger-switch).
+
+### Create your own charge config card
+
+Settings > Devices & services > SolarCharger > Your charger > Configuration section
+
+<img width="391" height="912" alt="image" src="https://github.com/user-attachments/assets/7a68772b-7c91-4f3e-a591-1fa42a73a664" />
 
 ```
 type: entities
