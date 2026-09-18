@@ -1,6 +1,6 @@
 
 
-## Create your own control card
+## Charge control card
 
 <img width="444" height="570" alt="image" src="https://github.com/user-attachments/assets/d5d3d90f-f9d5-416e-a338-ab293ece9b45" />
 
@@ -32,7 +32,38 @@ show_header_toggle: false
 ```
 
 
-## Create your own charge config card
+## Diagnostic card
+
+<img width="354" height="559" alt="image" src="https://github.com/user-attachments/assets/963e7416-0a43-4cb8-8413-509cbd38a673" />
+
+```
+type: entities
+entities:
+  - entity: sensor.solarcharger_custom_hot_water_instance_count
+    name: Instance count
+  - entity: sensor.solarcharger_custom_hot_water_share_allocation
+    name: Share allocation
+  - entity: sensor.solarcharger_custom_hot_water_self_depower_today
+    name: Self-depower today
+  - entity: sensor.solarcharger_custom_hot_water_pause_count
+    name: Pause count
+  - entity: sensor.solarcharger_custom_hot_water_average_pause_duration
+    name: Average pause duration
+  - entity: sensor.solarcharger_custom_hot_water_last_pause_duration
+    name: Last pause duration
+  - entity: sensor.solarcharger_custom_hot_water_net_allocated_power_sample_size
+    name: Net allocated power sample size
+  - entity: sensor.solarcharger_custom_hot_water_net_allocated_power_data_set
+    name: Net allocated power data set
+  - entity: sensor.solarcharger_custom_hot_water_median_net_allocated_power
+    name: Median net allocated power
+  - entity: sensor.solarcharger_custom_hot_water_median_net_allocated_power_period
+    name: Median net allocated power period
+title: Hot water diagnostic
+```
+
+
+## Charge config card
 
 Settings > Devices & services > SolarCharger > Your charger > Configuration section
 
@@ -84,7 +115,7 @@ show_header_toggle: false
 ```
 
 
-## Create your own charge schedule card
+## Charge schedule card
 
 <img width="494" height="609" alt="image" src="https://github.com/user-attachments/assets/80d56104-1946-4b95-b639-83ffea8ae0cf" />
 
@@ -329,7 +360,7 @@ title: Charge schedule
 ```
 
 
-## Create your own default charge limits card
+## Default charge limits card
 
 The default charge limit values are set here, ie.
 
@@ -358,5 +389,7 @@ entities:
     name: Sunday default charge limit
 title: Default charge limits
 ```
+
+
 
 
