@@ -149,6 +149,43 @@ Power consumed by charger.
 Shows the estimated energy used to charge the device today. Value is in kWh, and is reset to zero at midnight.
 
 
+## SolarCharger Diagnostic card
+
+### Instance count
+1 = Charger is running.  
+0 = Charger stopped.  
+
+### Share allocation
+Share allocation is only relevant when instance count is 1.
+
+1 = Charger is participating in power allocation.  
+0 = Charger paused and receives theoretical power allocation as if it is participating in real power allocation, when in fact its share has already been distributed among non-paused chargers. The theoretical power allocation is used by the charger to determine if there is enough power to meet minimum workable power requirement should it exit the paused state.
+
+### Self-depower today
+Shows the number of times the device reduced power consumption or turned off by itself today. This is only applicable to devices that do not allow the user to set current, eg. a water heater with a thermostat. The device must provide an on/off switch entity and get charge current entity for this to work. The counter is reset to zero at midnight.
+
+### Pause count
+The total number of pauses per charge session.  The number is reset at the start of each charge session.
+
+### Average pause duration
+Average pause duration per charge session.  The number is reset at the start of each charge session.
+
+### Last pause duration
+Shows running pause duration.  The number is reset at the start of each charge session.
+
+### Net allocated power sample size
+The number of net allocated power updates captured during the "Power monitor duration" window.
+
+### Net allocated power data set
+Sensor to indicate whether data set is ready for use depending on duration of captured data.  Pause and un-pause charger decisions can only be made when the data set is ready for use.  Once set ready for the first time, the data set is considered to be ready if duration of captured data is above 80% of power monitor duration.
+
+### Median net allocated power
+The median of net allocated power.  See [Power monitor duration](https://github.com/flashg1/SolarCharger/wiki/User-guide#power-monitor-duration) for more information.
+
+### Median net allocated power period
+The median of net allocated power update period in seconds, and should be equivalent to the net power update period.
+
+
 ## SolarCharger Configuration card
 
 <img width="386" height="500" alt="image" src="https://github.com/user-attachments/assets/8b9913ce-a20b-40f3-9361-8999e7b2cedb" />
@@ -247,72 +284,6 @@ If toggled on, charging session will end if "Exit condition sensor" evaluates to
 
 ### Reduce charge limit difference
 Look ahead to reduce charge limit difference between days.  Automatically charge more today if next 3 days have much higher charge limit and today has no charge end time, or if today has charge end time and SOC is just 1% below the required charge limit. See [Daily car charge limit settings](https://github.com/flashg1/SolarCharger/wiki/Configuration#daily-car-charge-limit-settings).
-
-
-## Diagnostic
-
-<img width="354" height="559" alt="image" src="https://github.com/user-attachments/assets/963e7416-0a43-4cb8-8413-509cbd38a673" />
-
-### Instance count
-1 = Charger is running.  
-0 = Charger stopped.  
-
-### Share allocation
-Share allocation is only relevant when instance count is 1.
-
-1 = Charger is participating in power allocation.  
-0 = Charger paused and receives theoretical power allocation as if it is participating in real power allocation, when in fact its share has already been distributed among non-paused chargers. The theoretical power allocation is used by the charger to determine if there is enough power to meet minimum workable power requirement should it exit the paused state.
-
-### Self-depower today
-Shows the number of times the device reduced power consumption or turned off by itself today. This is only applicable to devices that do not allow the user to set current, eg. a water heater with a thermostat. The device must provide an on/off switch entity and get charge current entity for this to work. The counter is reset to zero at midnight.
-
-### Pause count
-The total number of pauses per charge session.  The number is reset at the start of each charge session.
-
-### Average pause duration
-Average pause duration per charge session.  The number is reset at the start of each charge session.
-
-### Last pause duration
-Shows running pause duration.  The number is reset at the start of each charge session.
-
-### Net allocated power sample size
-The number of net allocated power updates captured during the "Power monitor duration" window.
-
-### Net allocated power data set
-Sensor to indicate whether data set is ready for use depending on duration of captured data.  Pause and un-pause charger decisions can only be made when the data set is ready for use.  Once set ready for the first time, the data set is considered to be ready if duration of captured data is above 80% of power monitor duration.
-
-### Median net allocated power
-The median of net allocated power.  See [Power monitor duration](https://github.com/flashg1/SolarCharger/wiki/User-guide#power-monitor-duration) for more information.
-
-### Median net allocated power period
-The median of net allocated power update period in seconds, and should be equivalent to the net power update period.
-
-```
-type: entities
-entities:
-  - entity: sensor.solarcharger_custom_hot_water_instance_count
-    name: Instance count
-  - entity: sensor.solarcharger_custom_hot_water_share_allocation
-    name: Share allocation
-  - entity: sensor.solarcharger_custom_hot_water_self_depower_today
-    name: Self-depower today
-  - entity: sensor.solarcharger_custom_hot_water_pause_count
-    name: Pause count
-  - entity: sensor.solarcharger_custom_hot_water_average_pause_duration
-    name: Average pause duration
-  - entity: sensor.solarcharger_custom_hot_water_last_pause_duration
-    name: Last pause duration
-  - entity: sensor.solarcharger_custom_hot_water_net_allocated_power_sample_size
-    name: Net allocated power sample size
-  - entity: sensor.solarcharger_custom_hot_water_net_allocated_power_data_set
-    name: Net allocated power data set
-  - entity: sensor.solarcharger_custom_hot_water_median_net_allocated_power
-    name: Median net allocated power
-  - entity: sensor.solarcharger_custom_hot_water_median_net_allocated_power_period
-    name: Median net allocated power period
-title: Hot water diagnostic
-```
-
 
 
 # Automation cannot be triggered
