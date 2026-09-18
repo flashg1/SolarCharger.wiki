@@ -63,7 +63,7 @@ sort_individual_devices: false
 
 <img width="384" height="617" alt="image" src="https://github.com/user-attachments/assets/b59b4e75-f8ac-4e2d-9819-1c95f8199462" />
 
-Select the "Global defaults" device with width of 1 to display this "SolarCharger Charger" card. More info [here](https://github.com/flashg1/SolarCharger/wiki/User-interface#solarcharger-cards) on how to add the card.
+Select the "SolarCharger Charger" card with width of 1 to display the "Global defaults" device. More info [here](https://github.com/flashg1/SolarCharger/wiki/User-interface#solarcharger-cards) on how to add the card.
 
 ### Power monitor duration
 Power allocations captured during the power monitor duration is used to calculate the median net allocated power value, which is used to determine whether or not to pause charging when available current is below minimum workable current, or resume charging when available current is 10% above minimum workable current. Charger is switched off when in paused state.  The default power monitor duration is 10 minutes.  Set 0 minutes to disable this function.
