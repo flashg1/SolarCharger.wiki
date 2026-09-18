@@ -254,7 +254,7 @@ Press the "Reset charge limit and time" button to reset to default values when r
 
 Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-guide#default-charge-limits) on how to set the default charge limit values.
 
-## Charge limit 7 days schedule
+### Charge limit 7 days schedule
 The charge limit and end time combination define the time the car needs to be ready with the specified SOC. To use this function, please enable "Schedule charge".  Note that SOC sensor is required to estimate the charge start time if charge end time is set.
 
 If charge end time is set to a value other than midnight, SolarCharger will try to achieve SOC set by the charge limit using surplus solar first unless there is not enough time, in which case it will charge at maximum current to reach charge limit. Max charge speed must have been [calibrated](https://github.com/flashg1/SolarCharger/wiki/User-guide#calibrate-max-charge-speed) in order for this to work.
