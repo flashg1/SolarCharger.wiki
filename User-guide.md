@@ -250,7 +250,7 @@ Set the stack level (priority) of the charge profile in case it is required to w
 
 <img width="382" height="750" alt="image" src="https://github.com/user-attachments/assets/1e065c84-6fef-4d43-8481-f9f5d24ce89e" />
 
-Press the "Reset charge limit and time" button to reset to default values when required.  
+Press the "Reset charge limit and time" button to reset limits to default values when required.  
 
 Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-guide#default-charge-limits) on how to set the default charge limit values.
 
