@@ -59,6 +59,12 @@ transparency_zero_lines: 0
 sort_individual_devices: false
 ```
 
+## SolarCharger Global defaults card
+
+<img width="384" height="617" alt="image" src="https://github.com/user-attachments/assets/b59b4e75-f8ac-4e2d-9819-1c95f8199462" />
+
+Select the "Global defaults" device with width of 1 to display this card. More info [here](https://github.com/flashg1/SolarCharger/wiki/User-interface#solarcharger-cards) on how to add the card.
+
 
 ## SolarCharger Controls & Sensors card
 
