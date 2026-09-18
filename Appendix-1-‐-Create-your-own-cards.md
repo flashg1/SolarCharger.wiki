@@ -1,5 +1,7 @@
 
 
+This page is kept just for reference.  It was the old way to interface with SolarCharger.  The new way is to use the [SolarCharger cards](https://github.com/flashg1/SolarCharger/wiki/User-interface#solarcharger-cards).
+
 ## Charge control card
 
 <img width="444" height="570" alt="image" src="https://github.com/user-attachments/assets/d5d3d90f-f9d5-416e-a338-ab293ece9b45" />
