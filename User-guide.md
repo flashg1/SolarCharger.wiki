@@ -288,6 +288,15 @@ Set the profile ID used to set the charge current.  Default is 1.  If the charge
 ### Charge profile stack level (default=0)
 Set the stack level (priority) of the charge profile in case it is required to work with existing charge profiles.  Set to -1 to use the maximum stack level (highest priority).
 
+
+## SolarCharger Schedule card
+
+<img width="382" height="750" alt="image" src="https://github.com/user-attachments/assets/1e065c84-6fef-4d43-8481-f9f5d24ce89e" />
+
+Press the "Reset charge limit and time" button to reset to default values when required.  
+
+Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-guide#default-charge-limits) on how to set the default charge limit values.
+
 ## Charge limit 7 days schedule
 The charge limit and end time combination define the time the car needs to be ready with the specified SOC. To use this function, please enable "Schedule charge".  Note that SOC sensor is required to estimate the charge start time if charge end time is set.
 
@@ -296,14 +305,6 @@ If charge end time is set to a value other than midnight, SolarCharger will try 
 Set charge end time to midnight (ie. 12:00:00 AM) to disable scheduling for the day, in which case SolarCharger will aim for the charge limit using surplus solar only and without guarantee of reaching charge limit.
 
 Note that your HA login profile has configuration for time format, ie. either 24 or 12 hour time format.
-
-### SolarCharger Schedule card
-
-<img width="382" height="750" alt="image" src="https://github.com/user-attachments/assets/1e065c84-6fef-4d43-8481-f9f5d24ce89e" />
-
-Press the "Reset charge limit and time" button to reset to default values when required.  
-
-Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-guide#default-charge-limits) on how to set the default charge limit values.
 
 ### Schedule charge
 Enable or disable the use of weekly schedule and charge limit settings.  This is used in conjunction with "Plug-in trigger" and "Sun trigger" to set charge limit and schedule charge according to weekly schedule.  If disabled, the charger will use existing charge limit already set for the device, and charges from solar only unless "Fast charger mode" is set.  See [weekly charge schedule](https://github.com/flashg1/SolarCharger/wiki/User-guide#charge-limit-7-days-schedule).
