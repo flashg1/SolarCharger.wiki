@@ -151,6 +151,8 @@ Shows the estimated energy used to charge the device today. Value is in kWh, and
 
 ## SolarCharger Diagnostic card
 
+<img width="381" height="371" alt="image" src="https://github.com/user-attachments/assets/729fc0e1-74f0-4ac9-bfd7-42ea961e8aa8" />
+
 ### Instance count
 1 = Charger is running.  
 0 = Charger stopped.  
