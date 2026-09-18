@@ -256,8 +256,6 @@ Press the "Reset charge limit and time" button to reset limits and times to defa
 
 Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-interface#solarcharger-cards) on how to add the card.
 
-Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-guide#default-charge-limits) on how to set the default charge limit values.
-
 ### Charge limit 7 days schedule
 The charge limit and end time combination define the time the car needs to be ready with the specified SOC. To use this function, please enable "Schedule charge".  Note that SOC sensor is required to estimate the charge start time if charge end time is set.
 
