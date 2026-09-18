@@ -59,7 +59,7 @@ transparency_zero_lines: 0
 sort_individual_devices: false
 ```
 
-## SolarCharger Global defaults card
+## SolarCharger Global defaults
 
 <img width="384" height="617" alt="image" src="https://github.com/user-attachments/assets/b59b4e75-f8ac-4e2d-9819-1c95f8199462" />
 
