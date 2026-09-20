@@ -21,7 +21,7 @@ If you are uncertain about the net power sensor update period, please check the 
 
 
 ## What configs are required after installation?
-After adding charger, the following configs are required as a minimum after installation,
+The following configs are required as a minimum after installation and adding charger,
 
 - Effective voltage
 - Max current
