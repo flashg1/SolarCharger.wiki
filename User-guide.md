@@ -247,7 +247,9 @@ Defines the power source net power entity ID.  The entity value is negative when
 Please note that the power portion from the "Source net power" must already be included in the "[Net power sensor](https://github.com/flashg1/SolarCharger/wiki/Installation#net-power-sensor)".
 
 ### Source max output power
-Defines the power source maximum output power in Watts, which can be any positive value.  Set it to -1 to remove the maximum limit.  Set it to 0 to minimise power export.  This entity is overridable, meaning that you can adjust the maximum output power depending on time or other conditions.  Please see [here](https://github.com/flashg1/SolarCharger/wiki/Configuration#how-to-control-battery-discharge-rate) for example.
+Defines the power source maximum output power in Watts, which can be any positive value.  Set it to -1 to remove the maximum limit.  Set it to 0 to minimise power export.
+
+This entity is overridable, meaning that you can adjust the maximum output power depending on time or other conditions.  Please see [here](https://github.com/flashg1/SolarCharger/wiki/Configuration#how-to-control-battery-discharge-rate) for example.
 
 
 ## OCPP specific config
