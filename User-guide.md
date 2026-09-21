@@ -242,7 +242,7 @@ Charges at max current until there is a 4% increase in current state of charge (
 Turn this on if you need to limit the power source's output power.  Power source can be a battery, a 2-way charger, a wind turbine, etc.  Requires the "Source net power" entity to be defined.
 
 ### Source net power
-Defines the power source net power entity ID.  The entity value is negative when power source is exporting power (eg. battery discharging), and positive when power source is importing power (eg. battery charging).
+Defines the power source net power entity ID.  The entity value in Watts is negative when power source is exporting power (eg. battery discharging), and positive when power source is importing power (eg. battery charging).
 
 Please note that the power portion from the "Source net power" must already be included in the "[Net power sensor](https://github.com/flashg1/SolarCharger/wiki/Installation#net-power-sensor)".
 
