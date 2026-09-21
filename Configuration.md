@@ -173,7 +173,7 @@ Sun trigger		On
 
 
 ## How to control battery discharge rate?
-To control battery maximum power output between specific times, template a time-based maximum power sensor and use it to override the "Source max output power" entity in your device, eg.
+To control battery maximum power output between specific times, template a time-based maximum power sensor and use it to override the "[Source max output power](https://github.com/flashg1/SolarCharger/wiki/User-guide#source-max-output-power)" entity in your device, eg.
 
 Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your custom device > Override "Source max output power" with template sensor > Submit
 
