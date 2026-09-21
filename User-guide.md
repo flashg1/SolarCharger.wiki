@@ -192,7 +192,7 @@ The median of net allocated power update period in seconds, and should be equiva
 
 ## SolarCharger Configuration card
 
-<img width="386" height="500" alt="image" src="https://github.com/user-attachments/assets/8b9913ce-a20b-40f3-9361-8999e7b2cedb" />
+<img width="395" height="562" alt="image" src="https://github.com/user-attachments/assets/6bcd1bab-d665-42fc-83e6-6531a4503210" />
 
 Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-interface#solarcharger-cards) on how to add the card.
 
