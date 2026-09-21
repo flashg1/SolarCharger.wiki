@@ -172,6 +172,36 @@ Sun trigger		On
 ```
 
 
+## How to control battery discharge rate?
+To control battery maximum power output between specific times, template a time-based maximum power sensor and use it to override the "Source max output power" entity in your device, eg.
+
+Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your custom device > Override "Source max output power" with template sensor > Submit
+
+For example, to minimise battery discharge between 10am and 4pm, template the sensor with those times.
+```
+Settings > Devices & services > Helpers > Create helper > Template > Template a sensor >
+Name: Battery1 time-based max power
+State template:
+
+{% set t = now().strftime('%H:%M') %}
+{% if '10:00' <= t < '16:00' %}
+  {{ 0 }}
+{% elif '16:00' <= t < '24:00' %}
+  {{ states('number.solarcharger_custom_battery1_source_max_output_power') }}
+{% elif '00:00' <= t < '06:00' %}
+  {{ states('number.solarcharger_custom_battery1_source_max_output_power') }}
+{% elif '06:00' <= t < '09:00' %}
+  {{ -1 }}
+{% else %}
+  {{ 1000 }}
+{% endif %}
+
+Unit of measurement: W
+Device class: Power
+State class: Measurement
+```
+
+
 ## How to control vehicle charge current?
 If it is not possible to adjust the charge current from the vehicle side, the only remaining option is to adjust the charge current from the charger side.  Check your charger to see if it is supported by Home Assistant with the following control entities,
 
