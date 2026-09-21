@@ -238,6 +238,15 @@ This is used to calculate the time required to charge the device for just-in-tim
 ### Calibrate max charge speed
 Charges at max current until there is a 4% increase in current state of charge (SOC).  The collected data will be used to set the max charge speed (%/hour).  Note that SOC sensor entity must be defined and its starting value must be less than 92% in order for this function to work.
 
+### Source limit output power
+Turn this on if you need to limit the power source's output power.
+
+### Source net power
+Defines the power source net power entity ID. Its value is negative when power source is exporting power (eg. battery discharging), and positive when power source is importing power (eg. battery charging).
+
+### Source max output power
+Defines the power source maximum output power in Watts, which can be any positive value.  Set it to -1 to remove the maximum limit.  Set it to 0 to minimise power export from power source.
+
 
 ## OCPP specific config
 
