@@ -173,9 +173,9 @@ Sun trigger		On
 
 
 ## How to control battery discharge rate?
-To control battery maximum output power between specific times, template a time-based maximum power sensor and use it to override the "[Source max output power](https://github.com/flashg1/SolarCharger/wiki/User-guide#source-max-output-power)" entity in your device, eg.
+To control battery output power between specific times, template a time-based maximum power sensor and use it to override the "[Supply power limit](https://github.com/flashg1/SolarCharger/wiki/User-guide#supply-power-limit)" entity in your device, eg.
 
-Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your custom device > Override "Source max output power" with template sensor > Submit
+Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your custom device > Override "Supply power limit" with template sensor > Submit
 
 For example, to minimise battery discharge between 10am and 4pm, template the sensor with those times.
 ```
@@ -187,9 +187,9 @@ State template:
 {% if '10:00' <= t < '16:00' %}
   {{ 0 }}
 {% elif '16:00' <= t < '24:00' %}
-  {{ states('number.solarcharger_custom_battery1_source_max_output_power') }}
+  {{ states('number.solarcharger_custom_battery1_supply_power_limit') }}
 {% elif '00:00' <= t < '06:00' %}
-  {{ states('number.solarcharger_custom_battery1_source_max_output_power') }}
+  {{ states('number.solarcharger_custom_battery1_supply_power_limit') }}
 {% elif '06:00' <= t < '09:00' %}
   {{ -1 }}
 {% else %}
