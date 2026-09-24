@@ -180,7 +180,7 @@ Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select you
 For example, to minimise battery discharge between 10am and 4pm, template the sensor with those times.
 ```
 Settings > Devices & services > Helpers > Create helper > Template > Template a sensor >
-Name: Battery1 time-based max power
+Name: Battery1 time-based power limit
 State template:
 
 {% set t = now().strftime('%H:%M') %}
