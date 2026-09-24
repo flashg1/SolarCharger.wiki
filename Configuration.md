@@ -173,7 +173,7 @@ Sun trigger		On
 
 
 ## How to control battery discharge rate?
-To control battery output power between specific times, template a time-based maximum power sensor and use it to override the "[Supply power limit](https://github.com/flashg1/SolarCharger/wiki/User-guide#supply-power-limit)" entity in your device, eg.
+To control battery output power between specific times, template a time-based power limit sensor and use it to override the "[Supply power limit](https://github.com/flashg1/SolarCharger/wiki/User-guide#supply-power-limit)" entity in your device, eg.
 
 Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your custom device > Override "Supply power limit" with template sensor > Submit
 
