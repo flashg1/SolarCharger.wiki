@@ -263,7 +263,7 @@ Set the stack level (priority) of the charge profile in case it is required to w
 
 ## SolarCharger Schedule card
 
-<img width="382" height="750" alt="image" src="https://github.com/user-attachments/assets/1e065c84-6fef-4d43-8481-f9f5d24ce89e" />
+<img width="432" height="754" alt="image" src="https://github.com/user-attachments/assets/58356a8c-b601-4f42-8eeb-02931edec181" />
 
 Press the "Reset charge limit and time" button to reset limits and times to default values when required.
 
