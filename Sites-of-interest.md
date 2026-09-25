@@ -26,6 +26,8 @@
 
 * antbald's [ha-ev-smart-charger](https://github.com/antbald/ha-ev-smart-charger)
 
+* traktore's [Solar Energy Management](https://github.com/traktore-org/sem-community)
+
 * hanwg's [sg-bus-arrivals](https://github.com/hanwg/sg-bus-arrivals)
 
 * InventoCasa's Home Assistant [PV Excess Control](https://github.com/InventoCasa/ha-advanced-blueprints)
