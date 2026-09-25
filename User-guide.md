@@ -107,7 +107,7 @@ Turn on charger and start charging.
 The "Self-depower" state is a sub-state of the "Charge" state.  It is used to indicate the device reduced power consumption or turned off by itself while charging, eg. water heater turned off by a thermostat. Please see [Self-depower today](https://github.com/flashg1/SolarCharger/wiki/User-guide#self-depower-today) counter for more information.
 
 #### Discharge
-Power source is exporting power when "[Supply cap](https://github.com/flashg1/SolarCharger/wiki/User-guide#supply-cap)" is on. Power source can only switch between charge and discharge states.
+Power source will begin to discharge when it is at or above charge limit, or when there is not enough surplus power for charging. Requires "[Supply cap](https://github.com/flashg1/SolarCharger/wiki/User-guide#supply-cap)" to be on. Power source can only switch between charge and discharge states.
 
 #### Pause
 Turn off charger and wait until the median net allocated power is equal to or above the minimum workable power resume threshold before resuming charge.
