@@ -17,4 +17,4 @@
 
 Please see below for sample layout.
 
-<img width="1009" height="758" alt="image" src="https://github.com/user-attachments/assets/faec5810-bd2a-406f-910f-7e6f0641a098" />
+<img width="1008" height="757" alt="image" src="https://github.com/user-attachments/assets/94dd8d9e-78d1-42f8-af95-4dda21f699cd" />
