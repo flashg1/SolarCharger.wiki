@@ -233,7 +233,7 @@ Automatically start with "Charge" state during daylight hours or "Pause" state d
 Always start with "Charge" state when starting session.
 
 #### Pause
-Always start with "Pause" state when starting session. Enable this to start device in pause state to facilitate monitoring of available solar for resistive load that uses a lot of energy when switched on, eg. hot water.
+Always start with "Pause" state when starting session. Enable this to start device in pause state to facilitate monitoring of available solar for resistive load that uses a lot of energy when switched on, eg. hot water.  Not applicable when "[Supply cap](https://github.com/flashg1/SolarCharger/wiki/User-guide#supply-cap)" is on.
 
 ### Max charge speed
 This is used to calculate the time required to charge the device for just-in-time charge scheduling.
