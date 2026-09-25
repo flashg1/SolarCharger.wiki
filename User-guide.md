@@ -92,7 +92,7 @@ Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-interface#so
 Switch on to start charging, or switch off to stop charging.
 
 ### Run states
-Possible run states are: Start, Initialise, Charge (sub-state: Self-depower), Pause, Discharge, Tidy-up, End
+Possible run states are: Start, Initialise, Charge (sub-state: Self-depower), Discharge, Pause, Tidy-up, End
 
 #### Start
 Set up starting variables for the charger.
