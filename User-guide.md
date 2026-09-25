@@ -84,7 +84,7 @@ Note that power monitor duration is only read once at the start of a charge sess
 
 ## SolarCharger Controls & Sensors card
 
-<img width="382" height="372" alt="image" src="https://github.com/user-attachments/assets/a82547b5-5879-47b6-8a0f-73191ddafefa" />
+<img width="397" height="371" alt="image" src="https://github.com/user-attachments/assets/3b5e4ae7-57d0-4546-b234-4bbcbe35e861" />
 
 Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-interface#solarcharger-cards) on how to add the card.
 
