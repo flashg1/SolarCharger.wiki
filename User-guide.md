@@ -169,7 +169,7 @@ Share allocation is only relevant when instance count is 1.
 Shows the number of times the device reduced power consumption or turned off by itself today. This is only applicable to devices that do not allow the user to set current, eg. a water heater with a thermostat. The device must provide an on/off switch entity and get charge current entity for this to work. The counter is reset to zero at midnight.
 
 ### Stall charge
-The total number of pause or discharge occurrence per charge session.  The number is reset at the start of each charge session.
+The total number of pause or discharge occurrences per charge session.  The number is reset at the start of each charge session.
 
 ### Stall average duration
 Shows stall average duration per charge session.  The number is reset at the start of each charge session.
