@@ -152,10 +152,11 @@ Shows the estimated energy used to charge the device today. Value is in kWh, and
 ## SolarCharger Diagnostic card
 
 <img width="381" height="371" alt="image" src="https://github.com/user-attachments/assets/729fc0e1-74f0-4ac9-bfd7-42ea961e8aa8" />
+<img width="403" height="374" alt="image" src="https://github.com/user-attachments/assets/2a01de21-ed70-4631-a556-c73cfa79910d" />
 
 Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-interface#solarcharger-cards) on how to add the card.
 
-### Instance count
+### Instance
 1 = Charger is running.  
 0 = Charger stopped.  
 
@@ -168,14 +169,14 @@ Share allocation is only relevant when instance count is 1.
 ### Self-depower today
 Shows the number of times the device reduced power consumption or turned off by itself today. This is only applicable to devices that do not allow the user to set current, eg. a water heater with a thermostat. The device must provide an on/off switch entity and get charge current entity for this to work. The counter is reset to zero at midnight.
 
-### Pause count
-The total number of pauses per charge session.  The number is reset at the start of each charge session.
+### Stall charge
+The total number of pause or discharge per charge session.  The number is reset at the start of each charge session.
 
-### Average pause duration
-Average pause duration per charge session.  The number is reset at the start of each charge session.
+### Stall average duration
+Shows stall average duration per charge session.  The number is reset at the start of each charge session.
 
-### Last pause duration
-Shows running pause duration.  The number is reset at the start of each charge session.
+### Stall last duration
+Shows running stall duration.  The number is reset at the start of each charge session.
 
 ### Net allocated power sample size
 The number of net allocated power updates captured during the "Power monitor duration" window.
