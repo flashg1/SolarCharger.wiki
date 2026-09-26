@@ -73,7 +73,7 @@ This function requires "Min workable current" to be set to a value other than ze
 Net allocated power sample size = Round (Power monitor duration / net power update period)
 ```
 
-This device will stay in "Charge" state when any of the following conditions are true.
+The device will stay in "Charge" state when any of the following conditions are true.
 - "Fast charge mode" is on.
 - "Calibrate max charge speed" is on.
 - "Min current" is equal to "Max current".
