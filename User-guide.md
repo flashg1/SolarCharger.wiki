@@ -242,7 +242,7 @@ This is used to calculate the time required to charge the device for just-in-tim
 Charges at max current until there is a 4% increase in current state of charge (SOC).  The collected data will be used to set the max charge speed (%/hour).  Note that SOC sensor entity must be defined and its starting value must be less than 92% in order for this function to work.
 
 ### Supply cap
-Turn this on if you need to limit the power source's output power.  Power source can be a battery, a 2-way charger, a wind turbine, etc.  Requires the "Supply net power sensor" to be defined.
+Turn this on to limit the power source's output power by reducing power consumption for devices under management.  Power source can be a battery, a 2-way charger, a wind turbine, etc.  Requires the "Supply net power sensor" to be defined.
 
 ### Supply net power sensor
 Defines the power source net power entity ID.  The entity value in Watts is negative when power source is exporting power (eg. battery discharging), and positive when power source is importing power (eg. battery charging).
