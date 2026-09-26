@@ -68,7 +68,7 @@ Select the "SolarCharger Charger" card with width of 1 to display the "Global de
 ### Power monitor duration
 Power allocations captured during the power monitor duration is used to calculate the median net allocated power value, which is used to determine whether or not to stall charging when available current is below minimum workable current, or resume charging when available current is 10% above minimum workable current. Charger is switched off when in pause state. Power source is not switched off when in discharge state. The default power monitor duration is 10 minutes.  Set 0 minutes to disable this function and use realtime net allocated power instead (not recommended).
 
-This function requires "Min workable current" to be set to a value other than zero, and a large sample size for reliable pausing/unpausing of charger and charge/discharge of power source.
+This function requires "Min workable current" to be set to a value other than zero, and a large sample size for reliable pausing/unpausing of charger or charge/discharge of power source.
 ```
 Net allocated power sample size = Round (Power monitor duration / net power update period)
 ```
