@@ -43,11 +43,11 @@ State template:
 
 {% set t = now().strftime('%H:%M') %}
 {% if '23:00' <= t < '24:00' %}
-  {{ states('number.solarcharger_tesla_custom_tesla23m3_charger_max_current') }}
+  {{ states('number.sc_tesla_custom_tesla23m3_charger_max_current') }}
 {% elif '00:00' <= t < '01:00' %}
-  {{ states('number.solarcharger_tesla_custom_tesla23m3_charger_max_current') }}
+  {{ states('number.sc_tesla_custom_tesla23m3_charger_max_current') }}
 {% else %}
-  {{ states('number.solarcharger_tesla_custom_tesla23m3_charger_min_current') }}
+  {{ states('number.sc_tesla_custom_tesla23m3_charger_min_current') }}
 {% endif %}
 
 Unit of measurement: A
@@ -59,7 +59,7 @@ Another example: Charge to 40% between mid-night and 6am if forecast today is su
 ```
 {% set t = now().strftime('%H:%M') %}
 {% set soc = states('sensor.battery') | int %}
-{% set forecast = state_attr('sensor.solarcharger_global_defaults_weather_forecast', 'daily_forecast') %}
+{% set forecast = state_attr('sensor.sc_global_defaults_weather_forecast', 'daily_forecast') %}
 {% if forecast and forecast | length > 0 %}
   {% set forecast_today = forecast[0]['condition'] %}
 {% else %}
@@ -74,9 +74,9 @@ Another example: Charge to 40% between mid-night and 6am if forecast today is su
   {% set min_soc = min_soc + 10 %}
 {% endif %}
 {% if '00:00' <= t < '06:00' and soc < min_soc %}
-  {{ states('number.solarcharger_tesla_custom_tesla23m3_charger_max_current') }}
+  {{ states('number.sc_tesla_custom_tesla23m3_charger_max_current') }}
 {% else %}
-  {{ states('number.solarcharger_tesla_custom_tesla23m3_charger_min_current') }}
+  {{ states('number.sc_tesla_custom_tesla23m3_charger_min_current') }}
 {% endif %}
 ```
 
@@ -99,13 +99,13 @@ Settings > Devices & services > Helpers > Create helper > Template > Template a 
 Name: Hot water energy-based priority
 State template:
 
-{% set self_depower = states('sensor.solarcharger_custom_hot_water_self_depower_today') | int %}
-{% set consumed_energy = states('sensor.solarcharger_custom_hot_water_consumed_energy_today') | float %}
+{% set self_depower = states('sensor.sc_custom_hot_water_self_depower_today') | int %}
+{% set consumed_energy = states('sensor.sc_custom_hot_water_consumed_energy_today') | float %}
 {% set energy_limit = 9 %}
 {% if self_depower >= 1 or consumed_energy >= energy_limit %}
-  {{ states('number.solarcharger_tesla_custom_tesla23m3_charger_priority') | int + 1 }}
+  {{ states('number.sc_tesla_custom_tesla23m3_charger_priority') | int + 1 }}
 {% else %}
-  {{ states('number.solarcharger_custom_hot_water_charger_priority') }}
+  {{ states('number.sc_custom_hot_water_charger_priority') }}
 {% endif %}
 ```
 
@@ -119,7 +119,7 @@ Settings > Devices & services > Helpers > Create helper > Template > Template a 
 Name: Hot water exit condition
 State template:
 
-{% set self_depower = states('sensor.solarcharger_custom_hot_water_self_depower_today') | int %}
+{% set self_depower = states('sensor.sc_custom_hot_water_self_depower_today') | int %}
 {% if self_depower >= 1 %}
   {{ true }}
 {% else %}
@@ -187,9 +187,9 @@ State template:
 {% if '10:00' <= t < '16:00' %}
   {{ 0 }}
 {% elif '16:00' <= t < '24:00' %}
-  {{ states('number.solarcharger_custom_battery1_supply_power_limit') }}
+  {{ states('number.sc_custom_battery1_supply_power_limit') }}
 {% elif '00:00' <= t < '06:00' %}
-  {{ states('number.solarcharger_custom_battery1_supply_power_limit') }}
+  {{ states('number.sc_custom_battery1_supply_power_limit') }}
 {% elif '06:00' <= t < '09:00' %}
   {{ -1 }}
 {% else %}
