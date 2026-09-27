@@ -113,7 +113,7 @@ Applicable to power source device only. Turn off power source charging current a
 Applicable to charger device only. Turn off charger and wait until the median net allocated power is equal to or above the minimum workable power resume threshold before resuming charge.
 
 #### Tidy-up
-Turn off charger.
+Turn off charger or power source.
 
 #### End
 The end state.
