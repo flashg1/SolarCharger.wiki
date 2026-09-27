@@ -95,7 +95,7 @@ Switch on to start charging, or switch off to stop charging.
 Possible run states are: Start, Initialise, Charge (sub-state: Self-depower), Discharge, Pause, Tidy-up, End
 
 #### Start
-Set up starting variables for the charger.
+Set up starting variables for the charger or power source.
 
 #### Initialise
 Wake up device to be charged.
