@@ -18,7 +18,7 @@ entities:
     entity: sensor.envoy_[ID]_current_power_production
     display_zero_state: true
   individual:
-    - entity: sensor.solarcharger_tesla_custom_tesla23m3_consumed_power
+    - entity: sensor.sc_tesla_custom_tesla23m3_consumed_power
       name: Tesla23m3
       icon: mdi:car
       display_zero: true
@@ -37,7 +37,7 @@ entities:
       icon: mdi:heating-coil
       display_zero: false
       secondary_info:
-        entity: sensor.solarcharger_custom_vulcan_1500w_heater_consumed_power
+        entity: sensor.sc_custom_vulcan_1500w_heater_consumed_power
         display_zero: false
   home:
     secondary_info:
