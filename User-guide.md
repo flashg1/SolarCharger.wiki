@@ -76,7 +76,7 @@ Net allocated power sample size = Round (Power monitor duration / net power upda
 The device will stay in "Charge" state when any of the following conditions are true, provided that charge limit has not been reached.
 - "Fast charge mode" is on.
 - "Calibrate max charge speed" is on.
-- "Min current" is equal to "Max current" and "Min current" is greater than zero.
+- "Min current" is equal to "Max current" and "Max current" is greater than zero.
 - Charge schedule has charge end time set, and needs to charge at max current to achieve the required SOC at charge end time.
 
 Note that power monitor duration is only read once at the start of a charge session.  If setting value during a charge session, stop and restart charge for the new value to take effect.
