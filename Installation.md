@@ -99,7 +99,7 @@ where,
  - Device Name = tesla23m3
  - Entity Key = net_allocated_power
 
-The migration is not dependent on the "SolarChargerPrefix", but is dependent on the remaining 4 parameters staying the same.  So it should be possible to keep history and config if we are only changing "SolarChargerPrefix".
+The migration is not dependent on the "SolarCharger Prefix", but is dependent on the remaining 4 parameters staying the same.  So it should be possible to keep history and config if we are only changing "SolarCharger Prefix".
 
 In order to keep config and history, the migration steps must be carried out in the order specified.
 
