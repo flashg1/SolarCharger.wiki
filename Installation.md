@@ -82,15 +82,16 @@ solarcharger.tesla_custom_tesla23m3
 ```
 
 ## Keep current config and history
-The instructions here have not gone through thorough testing and might not work for all entities.
+The instructions here have not gone through thorough testing and might not work for all scenarios.
 
 A SolarCharger entity is made up of following parts,
 ```
 [HA Domain].[SolarCharger Prefix]_[Charger Domain]_[Device Name]_[Entity Key]
 ```
-For example, the entity ID for "Net allocated power is",
-
+For example, the entity ID for "Net allocated power" is,
+```
 sensor.sc_tesla_custom_tesla23m3_net_allocated_power
+```
 where,
  - HA Domain = sensor
  - SolarCharger Prefix = sc
@@ -98,12 +99,20 @@ where,
  - Device Name = tesla23m3
  - Entity Key = net_allocated_power
 
-
-
 The migration is not dependent on the "SolarChargerPrefix", but is dependent on the remaining 4 parameters staying the same.  So it should be possible to keep history and config if we are only changing "SolarChargerPrefix".
 
+In order to keep config and history, the migration steps must be carried out in the order specified.
 
-The migration will not work if "EntityKey" has changed, 
-- Enti
+### Step 1 - Update to latest version
+Just update SolarCharger to the latest version, and then restart HA. Do **NOT** manually delete the old version then reinstall the new version at this stage.
+
+### Step 2 - Check entities after update
+After the restart, you should see some entities are unavailable because they have been renamed. The history for those renamed entities cannot be migrated, but the config and history for the other available entities can be migrated.
+
+<img width="408" height="442" alt="image" src="https://github.com/user-attachments/assets/55f602e2-899b-440c-8923-574b9f1306ae" />
+
+### Step 3 - Migrate the entities to the new name
+
+
 
 
