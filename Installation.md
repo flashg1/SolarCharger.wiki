@@ -55,7 +55,7 @@ Please see [SolarCharger initial configuration](https://github.com/flashg1/Solar
 Please note down all your customised configs done via "SolarCharger > Settings (cog wheel)" before removing the integration so that you can manually put them back later if required.  Please see [SolarCharger config files](https://github.com/flashg1/SolarCharger/wiki/Installation#solarcharger-configuration-files) for more information.
 
 ### To delete the integration:
-Settings > Devices and services > Integration tab > Solar Charger > 3-dots next to cog wheel > Delete
+Settings > Devices and services > Integration tab > SolarCharger > 3-dots next to cog wheel > Delete
 
 <img width="1041" height="717" alt="image" src="https://github.com/user-attachments/assets/d5c7292d-5c2a-4715-81df-e1a4423a557b" />
 
@@ -113,6 +113,21 @@ After the restart, you should see some entities are unavailable because they hav
 
 ### Step 3 - Migrate the entities to the new name
 
+Settings > Devices and services > Integration tab > SolarCharger > Select your device
 
+<img width="415" height="535" alt="image" src="https://github.com/user-attachments/assets/a2c8b62b-e889-4c91-80e1-333dbb8de60e" />
+
+Click the 3-dots and select "Recreate entity IDs".
+
+<img width="405" height="649" alt="image" src="https://github.com/user-attachments/assets/4e7d400b-c999-495b-927b-1e71cd6a9997" />
+
+Inspect the entity IDs to be renamed, and then click "Update" to rename the IDs.
+
+Repeat this for all your SolarCharger devices, including the "Global defaults" device.
+
+### Step 4 - Migrate settings in SolarCharger config files
+Once completed all steps above, follow this procedure [here]() to delete and re-add the integration to update the SolarCharger config files. These config files are used to store the configs done via settings (cog wheel), ie.
+
+Settings > Devices and services > Integration tab > SolarCharger > cog wheel
 
 
