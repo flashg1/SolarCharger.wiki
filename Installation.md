@@ -117,7 +117,7 @@ Settings > Devices and services > Integration tab > SolarCharger > Select your d
 
 <img width="415" height="535" alt="image" src="https://github.com/user-attachments/assets/a2c8b62b-e889-4c91-80e1-333dbb8de60e" />
 
-Inspect the entity IDs to be renamed, noting that this will affect your existing automations and templates using the old name. Click "Update" if you are happy with this change.
+Inspect the entity IDs to be renamed, noting that you will need to change your automations and templates to use the new name later. Click "Update" to rename the IDs.
 
 <img width="405" height="649" alt="image" src="https://github.com/user-attachments/assets/4e7d400b-c999-495b-927b-1e71cd6a9997" />
 
