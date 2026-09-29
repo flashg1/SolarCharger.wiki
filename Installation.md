@@ -84,7 +84,7 @@ solarcharger.tesla_custom_tesla23m3
 ## Keep current config and history when updating SolarCharger
 The instructions here have not gone through thorough testing and might not work for all scenarios.
 
-A SolarCharger entity is made up of following parts,
+A SolarCharger entity ID is made up of following parts,
 ```
 [HA Domain].[SolarCharger Prefix]_[Charger Domain]_[Device Name]_[Entity Key]
 ```
