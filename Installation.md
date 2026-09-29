@@ -99,7 +99,6 @@ where,
  - Device Name = tesla23m3
  - Entity Key = net_allocated_power
 
-T
 A successful migration from the old name to the new name keeping history is not dependent on the "SolarCharger Prefix", but is dependent on the other 4 parameters staying the same.  So it should be possible to keep history and config if we are only changing "SolarCharger Prefix".
 
 In order to keep config and history for the SolarCharger entities, the migration steps must be carried out in the order specified.
