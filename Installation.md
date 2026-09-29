@@ -123,7 +123,7 @@ Click the 3-dots and select "Recreate entity IDs".
 
 Inspect the entity IDs to be renamed, and then click "Update" to rename the IDs.
 
-**Repeat this for all your SolarCharger devices, including the "Global defaults" device.**
+**Repeat this step for all your SolarCharger devices, including the "Global defaults" device.**
 
 ### Step 4 - Migrate settings in SolarCharger config files
 Once completed all steps above, follow this procedure [here](https://github.com/flashg1/SolarCharger/wiki/Installation#how-to-delete-and-re-add-the-solarcharger-integration) to delete and re-add the integration to update the SolarCharger config files. These config files are used to store the configs done via settings (cog wheel), ie.
