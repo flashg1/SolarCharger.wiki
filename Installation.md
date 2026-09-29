@@ -101,7 +101,7 @@ where,
 
 The migration is not dependent on the "SolarCharger Prefix", but is dependent on the remaining 4 parameters staying the same.  So it should be possible to keep history and config if we are only changing "SolarCharger Prefix".
 
-In order to keep config and history, the migration steps must be carried out in the order specified.
+In order to keep config and history for the SolarCharger entities, the migration steps must be carried out in the order specified.
 
 ### Step 1 - Update to latest version
 Just update SolarCharger to the latest version, and then restart HA. Do **NOT** manually delete the old version then reinstall the new version at this stage.
