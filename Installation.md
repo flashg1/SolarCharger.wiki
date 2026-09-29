@@ -107,7 +107,7 @@ In order to keep config and history for the SolarCharger entities, the migration
 Just update SolarCharger to the latest version, and then restart HA. Do **NOT** manually delete the old version then reinstall the new version at this stage.
 
 ### Step 2 - Check entities after update
-After the update and restart, you should see some entities are unavailable because they have been renamed. The history for those renamed entities cannot be migrated, but the config and history for the other available entities can be migrated.
+After the update and restart, you should see some entities are unavailable because their "Entity Key" have changed. The history for those entities cannot be migrated, but the config and history for the other available entities can be migrated.
 
 <img width="408" height="442" alt="image" src="https://github.com/user-attachments/assets/55f602e2-899b-440c-8923-574b9f1306ae" />
 
