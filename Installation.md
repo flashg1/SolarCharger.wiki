@@ -81,4 +81,29 @@ solarcharger.source
 solarcharger.tesla_custom_tesla23m3
 ```
 
+## Keep current config and history
+The instructions here have not gone through thorough testing and might not work for all entities.
+
+A SolarCharger entity is made up of following parts,
+```
+[HA Domain].[SolarCharger Prefix]_[Charger Domain]_[Device Name]_[Entity Key]
+```
+For example, the entity ID for "Net allocated power is",
+
+sensor.sc_tesla_custom_tesla23m3_net_allocated_power
+where,
+ - HA Domain = sensor
+ - SolarCharger Prefix = sc
+ - Charger Domain = tesla_custom
+ - Device Name = tesla23m3
+ - Entity Key = net_allocated_power
+
+
+
+The migration is not dependent on the "SolarChargerPrefix", but is dependent on the remaining 4 parameters staying the same.  So it should be possible to keep history and config if we are only changing "SolarChargerPrefix".
+
+
+The migration will not work if "EntityKey" has changed, 
+- Enti
+
 
