@@ -121,7 +121,7 @@ Click the 3-dots and select "Recreate entity IDs".
 
 <img width="405" height="649" alt="image" src="https://github.com/user-attachments/assets/4e7d400b-c999-495b-927b-1e71cd6a9997" />
 
-Inspect the entity IDs to be renamed, and then click "Update" to rename the IDs.
+Inspect the entity IDs to be renamed, noting that this will affect your existing automations and templates using the old name. Click "Update" if you are happy with this change.
 
 **Repeat this step for all your SolarCharger devices, including the "Global defaults" device.**
 
