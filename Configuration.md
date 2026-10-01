@@ -130,11 +130,14 @@ State template:
 2. Turn on "Exit condition trigger" switch.
 
 
-## Hot water SOC
+## Hot water heater SOC
 The hot water temperature is usually reported by a temperature sensor.  Create a sensor helper and use the following formula to normalise the temperature so that it can be represented by percentage SOC (state of charge).  Once created, assign the sensor helper to "Device state-of-charge sensor" in the SolarCharger device settings.
 ```
-Percentage SOC = (current temperature / max temperature) * 100
+Percentage SOC = (Current temperature / Max temperature) * 100
 ```
+where,
+ - Current temperature = Current water temperature inside boiler
+ - Max temperature = Maximum temperature of water that can be reached inside boiler
 
 
 ## Example config for a heater
