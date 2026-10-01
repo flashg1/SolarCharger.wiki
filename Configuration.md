@@ -131,7 +131,7 @@ State template:
 
 
 ## Hot water SOC
-The hot water temperature is usually reported by a temperature sensor.  Use the following formula to normalise the temperature so that it can be represented by percentage SOC (state of charge),
+The hot water temperature is usually reported by a temperature sensor.  Create a sensor helper and use the following formula to normalise the temperature so that it can be represented by percentage SOC (state of charge).  Once created, assign the sensor helper to "Device state-of-charge sensor" in the SolarCharger device settings.
 ```
 Percentage SOC = (current temperature / max temperature) * 100
 ```
