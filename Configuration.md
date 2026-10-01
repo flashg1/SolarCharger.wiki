@@ -130,6 +130,13 @@ State template:
 2. Turn on "Exit condition trigger" switch.
 
 
+## Hot water SOC
+The hot water temperature is usually reported by a temperature sensor.  Use the following formula to normalise the temperature so that it can be represented by percentage SOC (state of charge),
+```
+Percentage SOC = (current temperature / max temperature) * 100
+```
+
+
 ## Example config for a heater
 The following config is used to control a Vulcan 1500W heater plugged into a Matter-supported Tapo smart plug.  The heater is only turned on during the day when surplus solar is 1500W or more.  Here are the steps to create the SolarCharger device.
 
