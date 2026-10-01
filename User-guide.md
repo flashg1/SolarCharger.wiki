@@ -245,7 +245,7 @@ Charges at max current until there is a 4% increase in current state of charge (
 Turn this on to limit the power source's output power by reducing power consumption for devices under management.  Power source can be a battery, a 2-way charger, a wind turbine, solar panels, etc.  Requires the "Supply net power sensor" to be defined.  If power source cannot be charged (eg. a wind turbine) or has no entity to read input charge current, then set "Max current"=0 and "Min workable current"=1 to keep power source always in discharge state.
 
 ### Supply net power sensor
-Defines the power source net power entity ID.  The entity value in Watts is negative when power source is exporting power (eg. battery discharging), and positive when power source is importing power (eg. battery charging).  SolarCharger only uses the negative value to manage export power.
+Defines the power source net power entity ID.  The entity value in Watts is negative when power source is exporting power (eg. battery discharging), and positive when power source is importing power (eg. battery charging).  SolarCharger only uses the negative value from the sensor to manage export power.
 
 Please note that the power portion from the "Supply net power sensor" must already be included in the "[Net power sensor](https://github.com/flashg1/SolarCharger/wiki/Installation#net-power-sensor)".
 
