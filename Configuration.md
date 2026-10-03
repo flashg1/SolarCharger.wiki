@@ -111,7 +111,7 @@ State template:
 
 
 ## What to do if there is not enough solar to heat water?
-To ensure hot water is heated everyday even on low surplus, reduce "Min workable current" in order to top up from grid starting around mid-day. The steps are,
+To ensure hot water is heated everyday even on low surplus, reduce "Min workable current" so as to top up from grid starting around mid-day. The steps are,
 
  - Change "Min workable current" to the minimum solar surplus current to activate the hot water heater, eg. 4 A.  The remaining current will be drawn from the grid.
  - Template a time-based min workable current sensor and use it to override the "Min workable current" entity in your charger, ie.
