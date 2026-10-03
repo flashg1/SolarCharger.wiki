@@ -109,6 +109,26 @@ State template:
 {% endif %}
 ```
 
+For example, to ensure hot water is heated everyday even on low surplus, top up from grid starting around mid-day ...
+
+```
+Settings > Devices & services > Helpers > Create helper > Template > Template a sensor >
+Name: Hot water time-based min workable current
+State template:
+
+{% set t = now().strftime('%H:%M') %}
+{% set self_depower = states('sensor.sc_custom_hot_water_self_depower_today') | int %}
+{% set consumed_energy = states('sensor.sc_custom_hot_water_consumed_energy_today') | float %}
+{% set energy_limit = 5 %}
+{% if '11:00' <= t < '14:00' and self_depower < 1 and consumed_energy < energy_limit %}
+  {{ states('number.sc_custom_hot_water_charger_min_workable_current') }}
+{% elif '14:00' <= t < '16:00' and self_depower < 1 and consumed_energy < energy_limit %}
+  {{ states('number.sc_custom_hot_water_charger_min_workable_current') | float / 2 | round }}
+{% else %}
+  {{ states('number.sc_custom_hot_water_charger_max_current') }}
+{% endif %}
+```
+
 
 ## How to end charge session using exit-condition-trigger switch?
 The exit-condition-trigger switch can be used to end a charging session when the exit condition sensor evaluates to true.  The steps are,
