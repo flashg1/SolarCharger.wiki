@@ -109,7 +109,15 @@ State template:
 {% endif %}
 ```
 
-For example, to ensure hot water is heated everyday even on low surplus, top up from grid starting around mid-day ...
+
+## What to do if there is not enough solar to heat water?
+To ensure hot water is heated everyday even on low surplus, reduce "Min workable current" in order to top up from grid starting around mid-day. The steps are,
+
+ 1 Set Min workable current = 4
+ 1 Template a time-based min workable current sensor and use it to override the "Min workable current" entity in your charger, ie.
+
+Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your charger > Override "Min workable current" with template sensor > Submit
+
 
 ```
 Settings > Devices & services > Helpers > Create helper > Template > Template a sensor >
@@ -127,8 +135,6 @@ State template:
 {% else %}
   {{ states('number.sc_custom_hot_water_charger_max_current') }}
 {% endif %}
-
-Note:  Min workable current = 4
 ```
 
 
