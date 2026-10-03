@@ -127,6 +127,8 @@ State template:
 {% else %}
   {{ states('number.sc_custom_hot_water_charger_max_current') }}
 {% endif %}
+
+Note:  Min workable current = 4
 ```
 
 
