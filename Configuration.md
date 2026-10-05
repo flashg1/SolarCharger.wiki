@@ -87,6 +87,44 @@ If you don't want to write your own automation to start and stop charge, you can
 Starting 1/July/2026 for households with smart meters in NSW and South East Queensland, the proposed free period is from 11am to 2pm.  See [Reference](https://www.solarquotes.com.au/blog/regulator-details-solar-sharer-offer/).
 
 
+## How to configure a water heater?
+The following config is used to control a water heater via Shelly relay and contactor.  The heater is only turned on during the day when surplus solar is 3600W or more.  Here are the steps to create the SolarCharger device.
+
+1. Add custom device
+
+Settings > Devices & services > SolarCharger > Add custom device > Name your device, eg. "Hot water" > Submit
+
+2. Define charge control entities
+
+Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your custom device > Select your charge control entities (see below example) > Submit
+
+3. Configure the device
+
+See below example.
+
+```
+Charge control entities
+-----------------------
+Charger effective voltage:	sensor.shellyproem50_[ID]_em1_voltage
+Charger on/off switch:		switch.shellyproem50_[ID]_switch_0
+Charger get charge current:	sensor.hot_water_current
+
+Device configuration
+--------------------
+Priority		7
+Exit condition trigger	Off
+Exit condition sensor	
+max current		15
+min current		0
+min workable current	4
+pause threshold %	-10
+resume threshold %	-5
+Power factor		1
+Start state		Pause
+Sun trigger		On
+```
+
+
 ## How to change charger priority on reaching energy limit or SOC?
 To change charger priority after reaching a certain consumed energy limit or SOC, template a energy-based or SOC-based priority sensor and use it to override the "Charger priority" entity in your charger, ie.
 
