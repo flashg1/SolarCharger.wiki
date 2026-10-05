@@ -107,7 +107,7 @@ Charge control entities
 -----------------------
 Charger effective voltage:	sensor.shellyproem50_[ID]_em1_voltage
 Charger on/off switch:		switch.shellyproem50_[ID]_switch_0
-Charger get charge current:	sensor.hot_water_current
+Charger get charge current:	sensor.shellyproem50_[ID]_em1_current
 
 Device configuration
 --------------------
