@@ -88,7 +88,7 @@ Starting 1/July/2026 for households with smart meters in NSW and South East Quee
 
 
 ## How to configure a water heater?
-The following config is used to control a water heater via Shelly relay and contactor.  The heater is only turned on during the day when surplus solar is 3600W or more.  Here are the steps to create the SolarCharger device.
+The following config is used to control a water heater via Shelly relay and contactor.  The heater is only turned on during the day when surplus solar is 3600W or more, or top up from grid for rainy days when there is not enough solar.  Here are the steps to create the SolarCharger device.
 
 1. Add custom device
 
