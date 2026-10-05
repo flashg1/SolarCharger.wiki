@@ -199,7 +199,7 @@ State template:
 ### Hot water heater SOC
 If you would like to control the hot water heater using state-of-charge (SOC) entity, here is a way to do it provided you have the hot water temperature entity.
 
-The hot water temperature is usually reported by a temperature sensor.  Create a sensor helper and use the following formula to normalise the temperature so that it can be represented by percentage SOC (state of charge).  Once created, assign the sensor helper to "Device state-of-charge sensor" in the SolarCharger device settings.
+The hot water temperature is usually reported by a temperature sensor.  Create a sensor helper and use the following formula to normalise the temperature so that it can be represented by percentage SOC.  Once created, assign the sensor helper to "Device state-of-charge sensor" in the SolarCharger device settings.
 ```
 Percentage SOC = (Current temperature / Max temperature) * 100
 ```
