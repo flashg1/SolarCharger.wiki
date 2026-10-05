@@ -112,8 +112,8 @@ Charger get charge current:	sensor.shellyproem50_[ID]_em1_current
 Device configuration
 --------------------
 Priority		7
-Exit condition trigger	Off
-Exit condition sensor	
+Exit condition trigger	ON
+Exit condition sensor	binary_sensor.hot_water_exit_condition
 max current		15
 min current		0
 min workable current	4
@@ -125,7 +125,7 @@ Sun trigger		On
 ```
 
 
-## How to change charger priority on reaching energy limit or SOC?
+### How to change charger priority on reaching energy limit or SOC?
 To change charger priority after reaching a certain consumed energy limit or SOC, template a energy-based or SOC-based priority sensor and use it to override the "Charger priority" entity in your charger, ie.
 
 Settings > Devices & services > SolarCharger > Settings (cog wheel) > Select your charger > Override "Charger priority" with template sensor > Submit
@@ -148,7 +148,7 @@ State template:
 ```
 
 
-## What to do if there is not enough solar to heat water?
+### What to do if there is not enough solar to heat water?
 To ensure hot water is heated everyday even on low surplus, reduce "Min workable current" so as to top up from grid starting around mid-day. The steps are,
 
  - Change "Min workable current" to the minimum solar surplus current that can activate the hot water heater, eg. 4 A.  The remaining current will be drawn from the grid.
@@ -176,7 +176,7 @@ State template:
 ```
 
 
-## How to end charge session using exit-condition-trigger switch?
+### How to end charge session using exit-condition-trigger switch?
 The exit-condition-trigger switch can be used to end a charging session when the exit condition sensor evaluates to true.  The steps are,
 
 1. Template a binary sensor and assign it to "Exit condition sensor", eg.
@@ -196,7 +196,7 @@ State template:
 2. Turn on "Exit condition trigger" switch.
 
 
-## Hot water heater SOC
+### Hot water heater SOC
 The hot water temperature is usually reported by a temperature sensor.  Create a sensor helper and use the following formula to normalise the temperature so that it can be represented by percentage SOC (state of charge).  Once created, assign the sensor helper to "Device state-of-charge sensor" in the SolarCharger device settings.
 ```
 Percentage SOC = (Current temperature / Max temperature) * 100
