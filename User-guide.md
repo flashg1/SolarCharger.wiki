@@ -110,7 +110,7 @@ The "Self-depower" state is a sub-state of the "Charge" state.  It is used to in
 Applicable to charger device only. Turn off charger and wait until the median net allocated power is equal to or above the minimum workable power resume threshold before resuming charge.
 
 #### Supply
-Applicable to power source device only. Turn off power source charging current and begin to supply power when power source is at or above charge limit, or when there is no surplus power for charging. It will wait until the median net allocated power is equal to or above the minimum workable power resume threshold before resuming charge. Requires "[Supply cap](https://github.com/flashg1/SolarCharger/wiki/User-guide#supply-cap)" to be on. Power source can only switch between "Charge" and "Supply"states.
+Applicable to power source device only. Turn off power source charging current and begin to supply power when power source is at or above charge limit, or when there is no surplus power for charging. It will wait until the median net allocated power is equal to or above the minimum workable power resume threshold before resuming charge. Requires "[Supply cap](https://github.com/flashg1/SolarCharger/wiki/User-guide#supply-cap)" to be on. Power source can only switch between "Charge" and "Supply" states.
 
 #### Tidy-up
 Turn off charger or power source.
