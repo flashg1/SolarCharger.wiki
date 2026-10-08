@@ -92,7 +92,7 @@ Please see [here](https://github.com/flashg1/SolarCharger/wiki/User-interface#so
 Switch on to start charging, or switch off to stop charging.
 
 ### Run states
-Possible run states are: Start, Initialise, Charge (sub-state: Self-depower), Discharge, Pause, Tidy-up, End
+Possible run states are: Start, Initialise, Charge (sub-state: Self-depower), Pause, Supply, Tidy-up, End
 
 #### Start
 Set up starting variables for the charger or power source.
@@ -106,11 +106,11 @@ Turn on charger or power source and start charging.
 #### Self-depower
 The "Self-depower" state is a sub-state of the "Charge" state.  It is used to indicate the device reduced power consumption or turned off by itself while charging, eg. water heater turned off by a thermostat. Please see [Self-depower today](https://github.com/flashg1/SolarCharger/wiki/User-guide#self-depower-today) counter for more information.
 
-#### Discharge
-Applicable to power source device only. Turn off power source charging current and begin to discharge when power source is at or above charge limit, or when there is no surplus power for charging. It will wait until the median net allocated power is equal to or above the minimum workable power resume threshold before resuming charge. Requires "[Supply cap](https://github.com/flashg1/SolarCharger/wiki/User-guide#supply-cap)" to be on. Power source can only switch between charge and discharge states.
-
 #### Pause
 Applicable to charger device only. Turn off charger and wait until the median net allocated power is equal to or above the minimum workable power resume threshold before resuming charge.
+
+#### Supply
+Applicable to power source device only. Turn off power source charging current and begin to supply power when power source is at or above charge limit, or when there is no surplus power for charging. It will wait until the median net allocated power is equal to or above the minimum workable power resume threshold before resuming charge. Requires "[Supply cap](https://github.com/flashg1/SolarCharger/wiki/User-guide#supply-cap)" to be on. Power source can only switch between "Charge" and "Supply"states.
 
 #### Tidy-up
 Turn off charger or power source.
