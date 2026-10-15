@@ -282,7 +282,19 @@ Set charge end time to midnight (ie. 12:00:00 AM) to disable scheduling for the 
 Note that your HA login profile has configuration for time format, ie. either 24 or 12 hour time format.
 
 ### Schedule charge
-Enable or disable the use of weekly schedule and charge limit settings.  This is used in conjunction with "Plug-in trigger" and "Sun trigger" to set charge limit and schedule charge according to weekly schedule.  If disabled, the charger will use existing charge limit already set for the device, and charges from solar only unless "Fast charger mode" is set.  See [weekly charge schedule](https://github.com/flashg1/SolarCharger/wiki/User-guide#charge-limit-7-days-schedule).
+Turns the weekly charge schedule and per-day charge limits on or off. It works together with "Plug-in trigger" and "Sun trigger" to apply each day's charge limit and scheduled charge times. See [weekly charge schedule](https://github.com/flashg1/SolarCharger/wiki/User-guide#charge-limit-7-days-schedule).
+
+- **Enabled:** The charger follows the weekly schedule and uses that day's charge limit.
+- **Disabled:** The charger keeps the charge limit already set on the device. It charges from solar only, unless "Fast charge mode" is on.
+
+#### Midnight charge limit check
+If "Schedule charge" is enabled and the charger isn't running, the charger starts at midnight to check the new day's charge limit:
+
+- **SOC at or above the new limit:** The charger does not start.
+- **SOC below the new limit:** The charger starts. With "Start state" set to "Auto" and "Fast charge mode" off, it starts in the "Pause" state and waits for solar.
+
+> [!IMPORTANT]
+> To avoid unexpected charging at midnight, set "Start state" to "Auto" and turn off "Fast charge mode". If you don't need the midnight check, turn off "Schedule charge".
 
 ### Sun trigger
 Enable or disable the use of sunrise start elevation to trigger start of charge session, and sunset end elevation trigger to stop the session. If disabled, SolarCharger will run irrespective of time of day once started until charge limit is reached. The start and end elevations are defined in global defaults.
