@@ -40,6 +40,8 @@
 
 * briancmpbll's [home_assistant_custom_envoy](https://github.com/briancmpbll/home_assistant_custom_envoy)
 
+* jasonacox's [pypowerwall-server](https://github.com/jasonacox/pypowerwall-server)
+
 * Charge HQ [app](https://chargehq.net/)
 
 * [MySkoda](https://github.com/skodaconnect/homeassistant-myskoda)
