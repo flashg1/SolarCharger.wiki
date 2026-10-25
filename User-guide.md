@@ -207,7 +207,7 @@ Set the charger minimum current. The charge current will not fall below this val
 
 For chargers with large minimum workable current (eg. OCPP), there will be instances when available solar is below minimum workable current, which will cause SC to switch from 6A to 0A.  You can avoid this by setting minimum current = 6A to allow it to draw from grid when there is not enough solar.
 
-The pause state will only be invoked when net allocated power is less than minimum workable power for a prolonged period of time.
+The pause state will only be invoked when net allocated power is less than minimum workable power for a prolonged period of time (set by monitor window duration).
 
 ### Step current list
 Step current list is required for chargers that do not support 1A incremental steps.  Instead, the charger can only adjust current in predefined steps, eg. [0, 6, 10, 15, 30], in which case please ensure "Max current", "Min current" and "Min workable current" are valid steps in the list.  Default blank list (ie. []) is used to indicate 1A incremental steps.
