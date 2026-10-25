@@ -205,7 +205,7 @@ Set the charger maximum current.  The maximum current is required to determine t
 ### Min current
 Set the charger minimum current. The charge current will not fall below this value. Entity can be overridden in Settings (cog wheel), please see [example](https://github.com/flashg1/SolarCharger/wiki/Configuration#to-charge-at-maximum-current-between-specific-times).
 
-For chargers with large minimum workable current (eg. OCPP), there will be instances when available solar is below minimum workable current, which will cause SC to switch from 6A to 0A.  You can avoid this by setting minimum current = 6A to allow it to draw from grid during those moments when there is not enough solar.
+For chargers with large minimum workable current (eg. OCPP), there will be instances when available solar is below minimum workable current, which will cause SC to switch from 6A to 0A.  You can avoid this by setting minimum current = 6A to allow it to draw from grid when there is not enough solar.
 
 The pause state will only be invoked when net allocated power is less than minimum workable power for a prolonged period of time.
 
