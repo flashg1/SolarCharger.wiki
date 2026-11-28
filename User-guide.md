@@ -24,8 +24,8 @@ entities:
       display_zero: true
       secondary_info:
         template: >-
-          {{ states('sensor.battery') | round(0) }} / {{
-          states('number.charge_limit') | round(0) }} %
+          {{ states('sensor.battery') | round(0, default=0) }}/{{
+          states('number.charge_limit') | round(0, default=0) }}%
     - entity: sensor.hot_water_power
       name: Hot water
       icon: mdi:water-boiler
