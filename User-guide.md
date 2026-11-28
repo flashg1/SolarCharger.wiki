@@ -23,8 +23,9 @@ entities:
       icon: mdi:car
       display_zero: true
       secondary_info:
-        entity: sensor.battery
-        unit_of_measurement: '%'
+        template: >-
+          {{ states('sensor.battery') | round(0) }} / {{
+          states('number.charge_limit') | round(0) }} %
     - entity: sensor.hot_water_power
       name: Hot water
       icon: mdi:water-boiler
@@ -39,11 +40,7 @@ entities:
       secondary_info:
         entity: sensor.sc_custom_vulcan_1500w_heater_consumed_power
         display_zero: false
-  home:
-    secondary_info:
-      entity: number.charge_limit
-      unit_of_measurement: '%'
-      display_zero: true
+  home: null
 clickable_entities: true
 display_zero_lines: true
 use_new_flow_rate_model: true
