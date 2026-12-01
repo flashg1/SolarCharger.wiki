@@ -326,7 +326,7 @@ The Tesla triggers and conditions are slow to update unless car is polled often.
 Possible work-arounds:
 
 - Plug in the charger and then press the "Wake up" button follow by the "Force data update" button.
-- Install the "Ping" integration to ping car, then assign the ping entity to "Device presence sensor" and turn on "Device presence trigger" in local device config.  This will wake up car and force update HA on first ping response.
+- Use external utility for presence detection since integration's internal presence detection cannot be trusted. Install the "Ping" integration to ping car or NMap integration to detect the MAC address, then assign the ping or NMap entity to "Device presence sensor" and turn on "Device presence trigger" in local device config.  This will wake up car and force update HA on first ping or NMap response.
 
 Please see [this](https://github.com/alandtse/tesla/wiki/Polling-policy) for more info.
 
