@@ -303,20 +303,20 @@ Enable or disable the use of sunrise start elevation to trigger start of charge 
 ### Plugin trigger
 Enable or disable the act of plugging in the charger to trigger start of charge session.
 
-### Device presence sensor
-Select the ping ICMP entity for detecting presence of device.  Please see [setup instructions](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-update-ha-to-get-latest-status) and [this](https://github.com/flashg1/SolarCharger/issues/19) for other possible entities that can be used.
+### Reduce charge limit difference
+Look ahead to reduce charge limit difference between days.  Automatically charge more today if next 3 days have much higher charge limit and today has no charge end time, or if today has charge end time and SOC is just 1% below the required charge limit. See [Daily car charge limit settings](https://github.com/flashg1/SolarCharger/wiki/Configuration#daily-car-charge-limit-settings).
 
 ### Device presence trigger
 Enable or disable the use of ping ICMP entity to detect presence of device and update HA with latest data.  Device presence sensor must have been defined before enabling this trigger.
 
-### Exit condition sensor
-Binary sensor helper used by "Exit condition trigger" switch to end charging session if binary sensor template evaluates to true. For example, end session if "Consumed energy today" >= 9kWh, or "Self-depower today" >= 1.
+### Device presence sensor
+Select the ping ICMP entity for detecting presence of device.  Please see [setup instructions](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-update-ha-to-get-latest-status) and [this](https://github.com/flashg1/SolarCharger/issues/19) for other possible entities that can be used.
 
 ### Exit condition trigger
 If toggled on, charging session will end if "Exit condition sensor" evaluates to true. See [example](https://github.com/flashg1/SolarCharger/wiki/Configuration#how-to-end-charge-session-using-exit-condition-trigger-switch).
 
-### Reduce charge limit difference
-Look ahead to reduce charge limit difference between days.  Automatically charge more today if next 3 days have much higher charge limit and today has no charge end time, or if today has charge end time and SOC is just 1% below the required charge limit. See [Daily car charge limit settings](https://github.com/flashg1/SolarCharger/wiki/Configuration#daily-car-charge-limit-settings).
+### Exit condition sensor
+Binary sensor helper used by "Exit condition trigger" switch to end charging session if binary sensor template evaluates to true. For example, end session if "Consumed energy today" >= 9kWh, or "Self-depower today" >= 1.
 
 
 # Automation cannot be triggered
