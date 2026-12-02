@@ -310,7 +310,7 @@ Look ahead to reduce charge limit difference between days.  Automatically charge
 Enable or disable the use of ping ICMP entity to detect presence of device and update HA with latest data.  Device presence sensor must have been defined before enabling this trigger.
 
 ### Device presence sensor
-Select the ping ICMP entity for detecting presence of device.  Please see [setup instructions](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-update-ha-to-get-latest-status) and [this](https://github.com/flashg1/SolarCharger/issues/19) for other possible entities that can be used.
+Select the ping ICMP or NMap entity for detecting presence of device.  Please see [setup instructions](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-update-ha-to-get-latest-status) and [this](https://github.com/flashg1/SolarCharger/issues/19) for other possible entities that can be used.
 
 ### Exit condition trigger
 If toggled on, charging session will end if "Exit condition sensor" evaluates to true. See [example](https://github.com/flashg1/SolarCharger/wiki/Configuration#how-to-end-charge-session-using-exit-condition-trigger-switch).
