@@ -17,7 +17,7 @@ With Tesla BLE, the car might have left too quickly before BLE can register the 
 The situation can be improved by,
 - Before leaving garage, unplug cable first before doing anything else in order to give time for cable unplugged state to register.
 - On entering garage, do everything else before plugging in the cable as the last step just in case the cable unplugged state was not registered previously.
-- Increase the presence detection frequency.
+- Increase the presence detection frequency. See [here](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-update-ha-to-get-latest-status) for reference.
 
 For Tesla BLE, cable connection state is updated by the "Update charge" button.
 
