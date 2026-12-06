@@ -10,7 +10,7 @@ See this [thread](https://github.com/flashg1/TeslaSolarCharger/issues/18).
 Please see [this](https://github.com/flashg1/SolarCharger/discussions/9#discussioncomment-16657462), [this](https://github.com/flashg1/SolarCharger/issues/13) and [this](https://github.com/flashg1/SolarCharger/issues/26#issuecomment-4740353988) for reference.
 
 ## Update HA 15 times on presence detection
-This will try to update HA to ensure charge cable connection state is correct. The objective is for plugged-in state to trigger the charge session, or to register the unplugged state on car exiting garage.  Please note that a charge session is triggered when cable changes from unplugged to plugged-in state.
+This will try to update HA to ensure charge cable connection state is correct. The objective is for plugged-in state to trigger the charge session, or to register the unplugged state on car leaving garage.  Please note that a charge session is triggered when cable changes from unplugged to plugged-in state.
 
 With Tesla BLE, the car might have left too quickly before BLE can register the charge cable unplugged state. In that case, the next charge session cannot be triggered when the cable is connected again. So on re-entering garage, give some time for presence detection and cable unplugged state to register before plugging in the cable again.
 
