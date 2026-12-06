@@ -334,7 +334,7 @@ Please see [this](https://github.com/alandtse/tesla/wiki/Polling-policy) for mor
 # Use "Ping" to detect car and update HA to get latest status
 Install the "Ping (ICMP)" integration, and then configure it to ping the static IP address of your car.  Don't use the car host name since HA can take up to 10 minutes to resolve the host name.  Assign the ping entity to "Device presence sensor" and turn on "Device presence trigger" in local device config.  The first ping response will wake up car and force update HA on latest status.  Car will respond to ping as long as car is awake.  It will only retry 15 times to update HA to see if the charger is connected or switched on, sleeping 60 seconds plus "Wait update HA" time before each retry.
 
-Use NMap integration if car does not respond to ping for security reason. Assign the NMap device tracker entity to "Device presence sensor".
+Use NMap integration if car does not respond to ping for security reason. Suggest to set NMap scan interval to 60 seconds, and wait 90 seconds after not seeing device before marking device as not home. Assign the NMap device tracker entity to "Device presence sensor".
 
 The following automation is no longer required and is here for your information only.  It has been replaced by the "Device presence trigger".
 ```
