@@ -9,6 +9,18 @@ See this [thread](https://github.com/flashg1/TeslaSolarCharger/issues/18).
 ## Working with battery
 Please see [this](https://github.com/flashg1/SolarCharger/discussions/9#discussioncomment-16657462), [this](https://github.com/flashg1/SolarCharger/issues/13) and [this](https://github.com/flashg1/SolarCharger/issues/26#issuecomment-4740353988) for reference.
 
+## Update HA 15 times on presence detection
+This will try to update HA to ensure charge cable connection state is correct. The objective is for plugged-in state to trigger the charge session, or to register the unplugged state on car exiting garage.  Please note that a charge session is triggered when cable changes from unplugged to plugged-in state.
+
+With Tesla BLE, the car might have left too quickly before BLE can register the charge cable unplugged state. In that case, the next charge session cannot be triggered when the cable is connected again. So on re-entering garage, give some time for presence detection and cable unplugged state to register before plugging in the cable again.
+
+The situation can be improved by,
+- Before leaving garage, unplug cable first before doing anything else in order to give time for cable unplugged state to register.
+- On entering garage, do everything else before plugging in the cable as the last step just in case the cable unplugged state was not registered previously.
+- Increase the presence detection frequency.
+
+For Tesla BLE, cable connection state is updated by the "Update charge" button.
+
 
 # Tesla BLE MQTT
 
@@ -25,18 +37,6 @@ Please enable the hidden entity in device diagnostic section. It is more efficie
 Set "Wait update HA" to 25 seconds if using "Tesla BLE MQTT" device.  Also check responsiveness of the device, ie. check BLE communication lacks.  Try longer waiting time if 25 seconds is not long enough.
 
 Note that BLE connections from phones can also interfere with connection from "Tesla BLE MQTT" device.  May be try disabling Bluetooth on phones to see if it makes any difference.
-
-## Update HA 15 times on presence detection
-This will try to update HA to ensure charge cable connection state is correct. The objective is for plugged-in state to trigger the charge session, or to register the unplugged state on car exiting garage.  Please note that a charge session is triggered when cable changes from unplugged to plugged-in state.
-
-With Tesla BLE, the car might have left too quickly before BLE can register the charge cable unplugged state. In that case, the next charge session cannot be triggered when the cable is connected again. So on re-entering garage, give some time for presence detection and cable unplugged state to register before plugging in the cable again.
-
-The situation can be improved by,
-- Before leaving garage, unplug cable first before doing anything else in order to give time for cable unplugged state to register.
-- On entering garage, do everything else before plugging in the cable as the last step just in case the cable unplugged state was not registered previously.
-- Increase the presence detection frequency.
-
-For Tesla BLE, cable connection state is updated by the "Update charge" button.
 
 # ESPHome Tesla BLE
 
