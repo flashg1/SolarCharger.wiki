@@ -19,7 +19,7 @@ The situation can be improved by,
 - On entering garage, do everything else before plugging in the cable as the last step just in case the cable unplugged state was not registered previously.
 - Increase the presence detection frequency. See [here](https://github.com/flashg1/SolarCharger/wiki/User-guide#use-ping-to-detect-car-and-update-ha-to-get-latest-status) for reference.
 
-For Tesla BLE, cable connection state is updated by the "Update charge" button.
+For Tesla BLE, cable connection state is updated by the "Force update charge" button.
 
 
 # Tesla BLE MQTT
