@@ -55,7 +55,7 @@ Device class: Current
 State class: Measurement
 ```
 
-Another example: Charge to 40% between mid-night and 6am if forecast today is sunny, otherwise 50% (eg. clear-night). If bad weather, then 60%.
+Another example: Charge to 40% between mid-night and 6am if forecast today is clear-night or sunny, otherwise 50%. If bad weather, then 60%.
 ```
 {% set t = now().strftime('%H:%M') %}
 {% set soc = states('sensor.battery') | int %}
@@ -67,7 +67,7 @@ Another example: Charge to 40% between mid-night and 6am if forecast today is su
 {% endif %}
 {% set bad_weather = forecast_today in ['rainy', 'pouring', 'lightning', 'lightning-rainy', 'hail', 'snowy', 'snowy-rainy'] %}
 {% set min_soc = 40 %}
-{% if forecast_today != 'sunny' %}
+{% if forecast_today not in ['clear-night', 'sunny'] %}
   {% set min_soc = min_soc + 10 %}
 {% endif %}
 {% if bad_weather %}
