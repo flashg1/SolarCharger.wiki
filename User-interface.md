@@ -18,3 +18,6 @@
 Please see below for sample layout.
 
 <img width="1008" height="757" alt="image" src="https://github.com/user-attachments/assets/94dd8d9e-78d1-42f8-af95-4dda21f699cd" />
+
+<img width="1024" height="798" alt="image" src="https://github.com/user-attachments/assets/11978763-42f9-439f-8ceb-37b63ee6f273" />
+
